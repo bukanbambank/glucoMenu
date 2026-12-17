@@ -1,0 +1,78 @@
+# ==============================================================================
+# GlucoMenu — Root .gitignore (Public Repository Safe)
+# ==============================================================================
+
+# --- Environment & Secrets (NEVER commit!) ---
+.env
+.env.*
+!.env.example
+backend/.env
+backend/.env.*
+!backend/.env.example
+
+# --- Python & Testing ---
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+.coverage
+htmlcov/
+venv/
+.venv/
+env/
+
+# --- SQLite Database & Runtime Files ---
+# DB dibangun ulang via: python backend/data/preprocess_tkpi.py
+*.db
+*.db-wal
+*.db-shm
+*.sqlite
+*.sqlite3
+backend/data/archive/
+backend/time_offset.json
+
+# --- Generated Media (keep directory structure only) ---
+backend/media/images/*
+!backend/media/images/.gitkeep
+
+# --- Dokumen Skripsi, Laporan & Data Pasien (Lokal saja, tidak masuk GitHub) ---
+data_bab4/
+laporan.md
+rekap_rekomendasi_10_pasien.md
+generate_article.py
+*.docx
+update_data.ps1
+backend/data/data_pasien_dm.xlsx
+backend/data/rekap_rekomendasi_10_pasien.csv
+backend/data/export_rekap.py
+backend/data/import_pasien.py
+backend/data/restore_rekap_to_db.py
+backend/data/seed_user_history.py
+
+# --- Konfigurasi AI, Dokumen Internal & Mockup Lama (Lokal saja) ---
+.agents/
+AGENTS.md
+prd.md
+RUNBOOK.md
+design/
+mobile/README.md
+
+# --- Platform Flutter Non-Android (Fokus Android) ---
+mobile/ios/
+mobile/linux/
+mobile/macos/
+mobile/web/
+mobile/windows/
+
+# --- Flutter / Android / IDE / OS ---
+mobile/build/
+mobile/.dart_tool/
+mobile/android/build/
+mobile/android/.gradle/
+mobile/android/local.properties
+.idea/
+*.iml
+.vscode/
+.DS_Store
+Thumbs.db

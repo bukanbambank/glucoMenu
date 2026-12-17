@@ -1,0 +1,1147 @@
+Kode_Bahan;Nama_Bahan;Kelompok_Pangan;Jenis_Pangan;tag_filter_keslan
+AP001;Nasi;Serealia;Olahan/Produk;tidak_dibatasi
+AP002;Nasi tim;Serealia;Olahan/Produk;tidak_dibatasi
+AP003;Beras, tapai;Serealia;Olahan/Produk;tidak_dibatasi
+AP004;Beras, tepung, mentah;Serealia;Olahan/Produk;tepung_olahan
+AP005;Beras merah, Nasi;Serealia;Olahan/Produk;tidak_dibatasi
+AP006;Bihun, mentah;Serealia;Olahan/Produk;tidak_dibatasi
+AP007;Bihun goreng instan;Serealia;Olahan/Produk;gorengan
+AP008;Bihun Jagung, mentah;Serealia;Olahan/Produk;tidak_dibatasi
+AP009;Jagung nasi, mentah;Serealia;Olahan/Produk;tidak_dibatasi
+AP010;Jagung muda, rebus;Serealia;Olahan/Produk;tidak_dibatasi
+AP011;Jagung kuning, tepung;Serealia;Olahan/Produk;tepung_olahan
+AP012;Jagung kuning pipil,;Serealia;Olahan/Produk;tidak_dibatasi
+AP013;Jagung, tepung putih;Serealia;Olahan/Produk;tepung_olahan
+AP014;Ketan, ketupat;Serealia;Olahan/Produk;tidak_dibatasi
+AP015;Ketan hitam, matang;Serealia;Olahan/Produk;tidak_dibatasi
+AP016;Ketan hitam, tapai;Serealia;Olahan/Produk;tidak_dibatasi
+AP017;Ketan putih, matang;Serealia;Olahan/Produk;tidak_dibatasi
+AP018;Ketan putih, tapai;Serealia;Olahan/Produk;tidak_dibatasi
+AP019;Maizena, tepung;Serealia;Olahan/Produk;tepung_olahan
+AP020;Makaroni, mentah;Serealia;Olahan/Produk;tidak_dibatasi
+AP021;Mi basah;Serealia;Olahan/Produk;tidak_dibatasi
+AP022;Mi kering;Serealia;Olahan/Produk;tidak_dibatasi
+AP023;Misoa;Serealia;Olahan/Produk;tidak_dibatasi
+AP024;Roti putih;Serealia;Olahan/Produk;tidak_dibatasi
+AP025;Tepung terigu;Serealia;Olahan/Produk;tepung_olahan
+AP026;Amparan tatak;Serealia;Olahan/Produk;tidak_dibatasi
+AP027;Apang kukus, kue;Serealia;Olahan/Produk;gula_manis
+AP028;Apem, kue;Serealia;Olahan/Produk;gula_manis
+AP029;Biskuit;Serealia;Olahan/Produk;gula_manis
+AP030;Bakpia, kue;Serealia;Olahan/Produk;gula_manis
+AP031;Bakwan;Serealia;Olahan/Produk;tidak_dibatasi
+AP032;Bantal;Serealia;Olahan/Produk;tidak_dibatasi
+AP033;Baruasa;Serealia;Olahan/Produk;tidak_dibatasi
+AP034;Batar daan;Serealia;Olahan/Produk;tidak_dibatasi
+AP035;Bika ambon;Serealia;Olahan/Produk;tidak_dibatasi
+AP036;Bingka;Serealia;Olahan/Produk;tidak_dibatasi
+AP037;Bobengka;Serealia;Olahan/Produk;tidak_dibatasi
+AP038;Bolu peca;Serealia;Olahan/Produk;gula_manis
+AP039;Brem;Serealia;Olahan/Produk;tidak_dibatasi
+AP040;Bubur tinotuan;Serealia;Olahan/Produk;tidak_dibatasi
+AP041;Cake tape;Serealia;Olahan/Produk;gula_manis
+AP042;Cangkuning;Serealia;Olahan/Produk;tidak_dibatasi
+AP043;Dodol bali;Serealia;Olahan/Produk;gula_manis
+AP044;Dodol galamai;Serealia;Olahan/Produk;gula_manis
+AP045;Dodol kedondong;Serealia;Olahan/Produk;gula_manis
+AP046;Dodol manado;Serealia;Olahan/Produk;gula_manis
+AP047;Emping beras;Serealia;Olahan/Produk;tidak_dibatasi
+AP048;Gemblong;Serealia;Olahan/Produk;tidak_dibatasi
+AP049;Gendar goreng;Serealia;Olahan/Produk;gorengan
+AP050;Intip goreng;Serealia;Olahan/Produk;gorengan
+AP051;Jagung gerontol;Serealia;Olahan/Produk;tidak_dibatasi
+AP052;Jagung titi;Serealia;Olahan/Produk;tidak_dibatasi
+AP053;Japilus;Serealia;Olahan/Produk;tidak_dibatasi
+AP054;Kakicak;Serealia;Olahan/Produk;tidak_dibatasi
+AP055;Kambose;Serealia;Olahan/Produk;tidak_dibatasi
+AP056;Kapusa;Serealia;Olahan/Produk;tidak_dibatasi
+AP057;Keddo bodong;Serealia;Olahan/Produk;tidak_dibatasi
+AP058;Kelepon, kue;Serealia;Olahan/Produk;gula_manis
+AP059;Kereput;Serealia;Olahan/Produk;tidak_dibatasi
+AP060;Ketoprak;Serealia;Olahan/Produk;tidak_dibatasi
+AP061;Ketupat kandangan;Serealia;Olahan/Produk;tidak_dibatasi
+AP062;Koya;Serealia;Olahan/Produk;tidak_dibatasi
+AP063;Koya mirasa;Serealia;Olahan/Produk;tidak_dibatasi
+AP064;Koyabu;Serealia;Olahan/Produk;tidak_dibatasi
+AP065;Kue ali;Serealia;Olahan/Produk;gula_manis
+AP066;Kue bangen;Serealia;Olahan/Produk;gula_manis
+AP067;Kue gelang;Serealia;Olahan/Produk;gula_manis
+AP068;Kue jahe;Serealia;Olahan/Produk;gula_manis
+AP069;Kue kelapa;Serealia;Olahan/Produk;gula_manis
+AP070;Kue koa;Serealia;Olahan/Produk;gula_manis
+AP071;Kue ku temu;Serealia;Olahan/Produk;gula_manis
+AP072;Kue lumpur;Serealia;Olahan/Produk;gula_manis
+AP073;Kue pelita;Serealia;Olahan/Produk;gula_manis
+AP074;Kue putu cangkir;Serealia;Olahan/Produk;gula_manis
+AP075;Kue sus;Serealia;Olahan/Produk;gula_manis
+AP076;Kue thipan;Serealia;Olahan/Produk;gula_manis
+AP077;Laksa/Putu mayang;Serealia;Olahan/Produk;tidak_dibatasi
+AP078;Lapis legit;Serealia;Olahan/Produk;tidak_dibatasi
+AP079;Lupis ketan;Serealia;Olahan/Produk;tidak_dibatasi
+AP080;Manan samin;Serealia;Olahan/Produk;tidak_dibatasi
+AP081;Martabak india;Serealia;Olahan/Produk;tidak_dibatasi
+AP082;Martabak mesir;Serealia;Olahan/Produk;tidak_dibatasi
+AP083;Masekat;Serealia;Olahan/Produk;tidak_dibatasi
+AP084;Mie aceh rebus;Serealia;Olahan/Produk;tidak_dibatasi
+AP085;Mie ayam;Serealia;Olahan/Produk;tidak_dibatasi
+AP086;Mie bakso;Serealia;Olahan/Produk;tidak_dibatasi
+AP087;Mie celon;Serealia;Olahan/Produk;tidak_dibatasi
+AP088;Mie pangsit basah;Serealia;Olahan/Produk;tidak_dibatasi
+AP089;Nasi gemuk;Serealia;Olahan/Produk;tidak_dibatasi
+AP090;Nasi gurih;Serealia;Olahan/Produk;tidak_dibatasi
+AP091;Nasi minyak;Serealia;Olahan/Produk;tidak_dibatasi
+AP092;Nasi rames;Serealia;Olahan/Produk;tidak_dibatasi
+AP093;Nopia spesial;Serealia;Olahan/Produk;tidak_dibatasi
+AP094;Onde-onde;Serealia;Olahan/Produk;tidak_dibatasi
+AP095;Padamaran;Serealia;Olahan/Produk;tidak_dibatasi
+AP096;Pastel;Serealia;Olahan/Produk;tidak_dibatasi
+AP097;Pulut;Serealia;Olahan/Produk;tidak_dibatasi
+AP098;Pundut nasi;Serealia;Olahan/Produk;tidak_dibatasi
+AP099;Putri hijau;Serealia;Olahan/Produk;tidak_dibatasi
+AP100;Putri selat;Serealia;Olahan/Produk;tidak_dibatasi
+AP101;Putu sopa;Serealia;Olahan/Produk;tidak_dibatasi
+AP102;Renggi goreng;Serealia;Olahan/Produk;gorengan
+AP103;Roti boong;Serealia;Olahan/Produk;tidak_dibatasi
+AP104;Roti warna sawo;Serealia;Olahan/Produk;tidak_dibatasi
+AP105;Sarimuka;Serealia;Olahan/Produk;tidak_dibatasi
+AP106;Spaghetti;Serealia;Olahan/Produk;tidak_dibatasi
+AP107;Srikaya ketan;Serealia;Olahan/Produk;tidak_dibatasi
+AP108;Sunduk lawang;Serealia;Olahan/Produk;tidak_dibatasi
+AP109;Suwir-suwir;Serealia;Olahan/Produk;tidak_dibatasi
+AP110;Tipa-tipa;Serealia;Olahan/Produk;tidak_dibatasi
+AP111;Wajit camilan;Serealia;Olahan/Produk;tidak_dibatasi
+AP112;Widaran;Serealia;Olahan/Produk;tidak_dibatasi
+AP113;Wingko babat;Serealia;Olahan/Produk;tidak_dibatasi
+AP114;Yangko;Serealia;Olahan/Produk;tidak_dibatasi
+BP001;Batatas kelapa, ubi,;Umbi Berpati;Olahan/Produk;tidak_dibatasi
+BP002;Batatas kelapa, ubi,;Umbi Berpati;Olahan/Produk;tidak_dibatasi
+BP003;Batatas tali, ubi, rebus;Umbi Berpati;Olahan/Produk;tidak_dibatasi
+BP004;Belitung, talas, kukus;Umbi Berpati;Olahan/Produk;tidak_dibatasi
+BP005;Bentul, talas, kukus;Umbi Berpati;Olahan/Produk;tidak_dibatasi
+BP006;Gadung, ubi, kukus;Umbi Berpati;Olahan/Produk;tidak_dibatasi
+BP007;Ganyong, rebus;Umbi Berpati;Olahan/Produk;tidak_dibatasi
+BP008;Ketela pohon/;Umbi Berpati;Olahan/Produk;tidak_dibatasi
+BP009;Suweg, talas, kukus;Umbi Berpati;Olahan/Produk;tidak_dibatasi
+BP010;Talas bogor, kukus;Umbi Berpati;Olahan/Produk;tidak_dibatasi
+BP011;Ubi jalar, kuning,;Umbi Berpati;Olahan/Produk;tidak_dibatasi
+BP012;Ubi jalar tinta/kemayung;Umbi Berpati;Olahan/Produk;tidak_dibatasi
+BP013;Bagea kelapa asin;Umbi Berpati;Olahan/Produk;tidak_dibatasi
+BP014;Bagea kelapa manis;Umbi Berpati;Olahan/Produk;tidak_dibatasi
+BP015;Bagea kenari asin;Umbi Berpati;Olahan/Produk;tidak_dibatasi
+BP016;Bagea kenari manis;Umbi Berpati;Olahan/Produk;tidak_dibatasi
+BP017;Bagea kw 1;Umbi Berpati;Olahan/Produk;tidak_dibatasi
+BP018;Bagea kw 2;Umbi Berpati;Olahan/Produk;tidak_dibatasi
+BP019;Beras Cerdas;Umbi Berpati;Olahan/Produk;tidak_dibatasi
+BP020;Beras ganyong;Umbi Berpati;Olahan/Produk;tidak_dibatasi
+BP021;Beras Siger;Umbi Berpati;Olahan/Produk;tidak_dibatasi
+BP022;Biji nangka/Biji salak;Umbi Berpati;Olahan/Produk;buah_tinggi_gula
+BP023;Bubur sagu;Umbi Berpati;Olahan/Produk;tidak_dibatasi
+BP024;Cassavastick;Umbi Berpati;Olahan/Produk;tidak_dibatasi
+BP025;Ceriping getuk singkong;Umbi Berpati;Olahan/Produk;tidak_dibatasi
+BP026;Gatot;Umbi Berpati;Olahan/Produk;tidak_dibatasi
+BP027;Geblek;Umbi Berpati;Olahan/Produk;tidak_dibatasi
+BP028;Getuk goreng;Umbi Berpati;Olahan/Produk;gorengan
+BP029;Getuk singkong;Umbi Berpati;Olahan/Produk;tidak_dibatasi
+BP030;Gurandil;Umbi Berpati;Olahan/Produk;tidak_dibatasi
+BP031;Kabuto;Umbi Berpati;Olahan/Produk;tidak_dibatasi
+BP032;Kapurung;Umbi Berpati;Olahan/Produk;tidak_dibatasi
+BP033;Kecimpring singkong;Umbi Berpati;Olahan/Produk;tidak_dibatasi
+BP034;Keremes;Umbi Berpati;Olahan/Produk;tidak_dibatasi
+BP035;Keripik gadung;Umbi Berpati;Olahan/Produk;tidak_dibatasi
+BP036;Keripik kentang;Umbi Berpati;Olahan/Produk;tidak_dibatasi
+BP037;Keripik singkong;Umbi Berpati;Olahan/Produk;tidak_dibatasi
+BP038;Keripik singkong berbumbu;Umbi Berpati;Olahan/Produk;tidak_dibatasi
+BP039;Keripik ubi;Umbi Berpati;Olahan/Produk;tidak_dibatasi
+BP040;Kerupuk cumi goreng;Umbi Berpati;Olahan/Produk;gorengan
+BP041;Kerupuk kemplang (ikan) mentah;Umbi Berpati;Olahan/Produk;tidak_dibatasi
+BP042;Kerupuk kemplang goreng;Umbi Berpati;Olahan/Produk;gorengan
+BP043;Kerupuk kemplang panggang;Umbi Berpati;Olahan/Produk;tidak_dibatasi
+BP044;Kerupuk mie kuning goreng;Umbi Berpati;Olahan/Produk;gorengan
+BP045;Kerupuk udang goreng;Umbi Berpati;Olahan/Produk;gorengan
+BP046;Kue bangket;Umbi Berpati;Olahan/Produk;gula_manis
+BP047;Kue putu singkong;Umbi Berpati;Olahan/Produk;gula_manis
+BP048;Lanting getuk;Umbi Berpati;Olahan/Produk;tidak_dibatasi
+BP049;Mi golosor;Umbi Berpati;Olahan/Produk;tidak_dibatasi
+BP050;Mie Bendo;Umbi Berpati;Olahan/Produk;tidak_dibatasi
+BP051;Mie Sagu;Umbi Berpati;Olahan/Produk;tidak_dibatasi
+BP052;Ongol-ongol sagu;Umbi Berpati;Olahan/Produk;tidak_dibatasi
+BP053;Oyek;Umbi Berpati;Olahan/Produk;tidak_dibatasi
+BP054;Papeda;Umbi Berpati;Olahan/Produk;tidak_dibatasi
+BP055;Rasbi (Beras Ubi);Umbi Berpati;Olahan/Produk;tidak_dibatasi
+BP056;Rasi (Beras Singkong);Umbi Berpati;Olahan/Produk;tidak_dibatasi
+BP057;Sagu forno;Umbi Berpati;Olahan/Produk;tidak_dibatasi
+BP058;Sagu Lemak (Kue Sagon);Umbi Berpati;Olahan/Produk;gula_manis
+BP059;Sagu manis;Umbi Berpati;Olahan/Produk;tidak_dibatasi
+BP060;Sagu Rendang;Umbi Berpati;Olahan/Produk;tidak_dibatasi
+BP061;Sagu sinole;Umbi Berpati;Olahan/Produk;tidak_dibatasi
+BP062;Serimping talas kebumen;Umbi Berpati;Olahan/Produk;tidak_dibatasi
+BP063;Tapai singkong;Umbi Berpati;Olahan/Produk;tidak_dibatasi
+BP064;Tepung Arrowroot;Umbi Berpati;Olahan/Produk;tepung_olahan
+BP065;Tepung Ganyong;Umbi Berpati;Olahan/Produk;tepung_olahan
+BP066;Tepung Gaplek;Umbi Berpati;Olahan/Produk;tepung_olahan
+BP067;Tepung kentang, kering;Umbi Berpati;Olahan/Produk;tepung_olahan
+BP068;Tepung Mocaf;Umbi Berpati;Olahan/Produk;tepung_olahan
+BP069;Tepung Sente;Umbi Berpati;Olahan/Produk;tepung_olahan
+BP070;Tepung singkong/ Tapioka;Umbi Berpati;Olahan/Produk;tepung_olahan
+BP071;Tepung Tales Beneng;Umbi Berpati;Olahan/Produk;tepung_olahan
+BP072;Tepung Ubi Ungu;Umbi Berpati;Olahan/Produk;tepung_olahan
+BP073;Tiwul;Umbi Berpati;Olahan/Produk;tidak_dibatasi
+BP074;Tiwul Instan;Umbi Berpati;Olahan/Produk;tidak_dibatasi
+BP075;Ubi Cilembu;Umbi Berpati;Olahan/Produk;tidak_dibatasi
+BP076;Uli batatas;Umbi Berpati;Olahan/Produk;tidak_dibatasi
+CP001;Kacang belimbing, rebus;Kacang, Biji, Bean;Olahan/Produk;tidak_dibatasi
+CP002;Kacang bogor, goreng;Kacang, Biji, Bean;Olahan/Produk;gorengan
+CP003;Kacang bogor, rebus;Kacang, Biji, Bean;Olahan/Produk;tidak_dibatasi
+CP004;Kacang gude, rebus;Kacang, Biji, Bean;Olahan/Produk;tidak_dibatasi
+CP005;kacang hijau, rebus;Kacang, Biji, Bean;Olahan/Produk;tidak_dibatasi
+CP006;Kacang kedelai, goreng;Kacang, Biji, Bean;Olahan/Produk;gorengan
+CP007;Kacang kedelai, rebus;Kacang, Biji, Bean;Olahan/Produk;tidak_dibatasi
+CP008;Kacang merah kering, rebus;Kacang, Biji, Bean;Olahan/Produk;tidak_dibatasi
+CP009;Kacang merah segar, rebus;Kacang, Biji, Bean;Olahan/Produk;tidak_dibatasi
+CP010;Kacang mete/biji jambu monyet, segar;Kacang, Biji, Bean;Olahan/Produk;tidak_dibatasi
+CP011;Kacang tanah rebus dg kulit;Kacang, Biji, Bean;Olahan/Produk;tidak_dibatasi
+CP012;Kacang tanah, goreng;Kacang, Biji, Bean;Olahan/Produk;gorengan
+CP013;Kacang tanah, rebus;Kacang, Biji, Bean;Olahan/Produk;tidak_dibatasi
+CP014;Kacang tolo, rebus;Kacang, Biji, Bean;Olahan/Produk;tidak_dibatasi
+CP015;Ampas kacang hijau;Kacang, Biji, Bean;Olahan/Produk;tidak_dibatasi
+CP016;Ampas tahu, mentah;Kacang, Biji, Bean;Olahan/Produk;tidak_dibatasi
+CP017;Ampas tahu kukus;Kacang, Biji, Bean;Olahan/Produk;tidak_dibatasi
+CP018;Ampas tahu, kering;Kacang, Biji, Bean;Olahan/Produk;tidak_dibatasi
+CP019;Pepea oncom ampas tahu;Kacang, Biji, Bean;Olahan/Produk;tidak_dibatasi
+CP020;Bungkil biji karet;Kacang, Biji, Bean;Olahan/Produk;tidak_dibatasi
+CP021;Bungkil kacang tanah;Kacang, Biji, Bean;Olahan/Produk;tidak_dibatasi
+CP022;Bungkil kelapa;Kacang, Biji, Bean;Olahan/Produk;tidak_dibatasi
+CP023;Dodol banjarmasin;Kacang, Biji, Bean;Olahan/Produk;gula_manis
+CP024;Emping (kerupuk melinjo);Kacang, Biji, Bean;Olahan/Produk;tidak_dibatasi
+CP025;Emping komak;Kacang, Biji, Bean;Olahan/Produk;tidak_dibatasi
+CP026;Enting-enting gepuk hello kity;Kacang, Biji, Bean;Olahan/Produk;tidak_dibatasi
+CP027;Enting-enting gepuk kacang tanah;Kacang, Biji, Bean;Olahan/Produk;tidak_dibatasi
+CP028;Enting-enting wijen;Kacang, Biji, Bean;Olahan/Produk;tidak_dibatasi
+CP029;Geplak;Kacang, Biji, Bean;Olahan/Produk;tidak_dibatasi
+CP030;Geplak jahe;Kacang, Biji, Bean;Olahan/Produk;tidak_dibatasi
+CP031;Kacang atom;Kacang, Biji, Bean;Olahan/Produk;tidak_dibatasi
+CP032;Kacang goyang;Kacang, Biji, Bean;Olahan/Produk;tidak_dibatasi
+CP033;Kacang negara;Kacang, Biji, Bean;Olahan/Produk;tidak_dibatasi
+CP034;Kacang sukro;Kacang, Biji, Bean;Olahan/Produk;tidak_dibatasi
+CP035;Kacang tanah sari;Kacang, Biji, Bean;Olahan/Produk;tidak_dibatasi
+CP036;Keju kacang tanah (peanut butter);Kacang, Biji, Bean;Olahan/Produk;tidak_dibatasi
+CP037;Kembang tahu;Kacang, Biji, Bean;Olahan/Produk;tidak_dibatasi
+CP038;Kembang tahu rebus;Kacang, Biji, Bean;Olahan/Produk;tidak_dibatasi
+CP039;Keripik oncom;Kacang, Biji, Bean;Olahan/Produk;tidak_dibatasi
+CP040;Keripik tempe;Kacang, Biji, Bean;Olahan/Produk;tidak_dibatasi
+CP041;Keripik tempe abadi besar;Kacang, Biji, Bean;Olahan/Produk;tidak_dibatasi
+CP042;Keripik tempe abadi murni;Kacang, Biji, Bean;Olahan/Produk;tidak_dibatasi
+CP043;Keripik tempe abadi sedang;Kacang, Biji, Bean;Olahan/Produk;tidak_dibatasi
+CP044;Keripik tempe abadi telur;Kacang, Biji, Bean;Olahan/Produk;tidak_dibatasi
+CP045;Kerupik tempe abadi prima;Kacang, Biji, Bean;Olahan/Produk;tidak_dibatasi
+CP046;Kwaci;Kacang, Biji, Bean;Olahan/Produk;tidak_dibatasi
+CP047;Melinjo emping tebal goreng manis;Kacang, Biji, Bean;Olahan/Produk;gorengan
+CP048;Melinjo emping tebal, goreng asin;Kacang, Biji, Bean;Olahan/Produk;gorengan
+CP049;Melinjo emping tipis goreng;Kacang, Biji, Bean;Olahan/Produk;gorengan
+CP050;Moon tahu;Kacang, Biji, Bean;Olahan/Produk;tidak_dibatasi
+CP051;Oncom;Kacang, Biji, Bean;Olahan/Produk;tidak_dibatasi
+CP052;Oncom ampas kacang hijau;Kacang, Biji, Bean;Olahan/Produk;tidak_dibatasi
+CP053;Oncom kacang hijau + singkong;Kacang, Biji, Bean;Olahan/Produk;tidak_dibatasi
+CP054;Oncom kacang tanah pepes;Kacang, Biji, Bean;Olahan/Produk;tidak_dibatasi
+CP055;Rempeyek kacang tanah;Kacang, Biji, Bean;Olahan/Produk;tidak_dibatasi
+CP056;Rempeyek kacang tolo;Kacang, Biji, Bean;Olahan/Produk;tidak_dibatasi
+CP057;Rempeyek kacang uci;Kacang, Biji, Bean;Olahan/Produk;tidak_dibatasi
+CP058;Sayur lebui;Kacang, Biji, Bean;Olahan/Produk;tidak_dibatasi
+CP059;Saridele, bubuk;Kacang, Biji, Bean;Olahan/Produk;tidak_dibatasi
+CP060;Susu kedelai;Kacang, Biji, Bean;Olahan/Produk;tidak_dibatasi
+CP061;Tahu, mentah;Kacang, Biji, Bean;Olahan/Produk;tidak_dibatasi
+CP062;Tahu goreng;Kacang, Biji, Bean;Olahan/Produk;gorengan
+CP063;Tahu telur;Kacang, Biji, Bean;Olahan/Produk;tidak_dibatasi
+CP064;Takwa;Kacang, Biji, Bean;Olahan/Produk;tidak_dibatasi
+CP065;Tauco;Kacang, Biji, Bean;Olahan/Produk;tidak_dibatasi
+CP066;Tauco cap beruang, cake;Kacang, Biji, Bean;Olahan/Produk;tidak_dibatasi
+CP067;Tauco cap DAS, cake;Kacang, Biji, Bean;Olahan/Produk;tidak_dibatasi
+CP068;Tauco cap meong;Kacang, Biji, Bean;Olahan/Produk;tidak_dibatasi
+CP069;Tauji cap singa;Kacang, Biji, Bean;Olahan/Produk;tidak_dibatasi
+CP070;Tempe bongkrek;Kacang, Biji, Bean;Olahan/Produk;tidak_dibatasi
+CP071;Tempe gembus P3G;Kacang, Biji, Bean;Olahan/Produk;tidak_dibatasi
+CP072;Tempe gembus yogya;Kacang, Biji, Bean;Olahan/Produk;tidak_dibatasi
+CP073;Tempe kacang babi;Kacang, Biji, Bean;Olahan/Produk;tidak_dibatasi
+CP074;Tempe kacang belimbing;Kacang, Biji, Bean;Olahan/Produk;tidak_dibatasi
+CP075;Tempe kedelai + jagung;Kacang, Biji, Bean;Olahan/Produk;tidak_dibatasi
+CP076;Tempe kedelai murni, goreng;Kacang, Biji, Bean;Olahan/Produk;gorengan
+CP077;Tempe kedelai murni, mentah;Kacang, Biji, Bean;Olahan/Produk;tidak_dibatasi
+CP078;Tempe koro benguk;Kacang, Biji, Bean;Olahan/Produk;tidak_dibatasi
+CP079;Tempe lamtoro;Kacang, Biji, Bean;Olahan/Produk;tidak_dibatasi
+CP080;Tempe lamtoro var, gung dengan kulit;Kacang, Biji, Bean;Olahan/Produk;tidak_dibatasi
+CP081;Tempe lamtoro var, gung dengan kulit;Kacang, Biji, Bean;Olahan/Produk;tidak_dibatasi
+CP082;Tempe pasar;Kacang, Biji, Bean;Olahan/Produk;tidak_dibatasi
+CP083;Tempe pasar goreng;Kacang, Biji, Bean;Olahan/Produk;gorengan
+CP084;Tepung hunkwe (pati kacang ijo);Kacang, Biji, Bean;Olahan/Produk;tepung_olahan
+CP085;Tepung Jalejo;Kacang, Biji, Bean;Olahan/Produk;tepung_olahan
+CP086;Tepung kacang kedelai;Kacang, Biji, Bean;Olahan/Produk;tepung_olahan
+DP001;Bayam, kukus;Sayuran;Olahan/Produk;tidak_dibatasi
+DP002;Bayam ,rebus;Sayuran;Olahan/Produk;tidak_dibatasi
+DP003;Buncis, rebus;Sayuran;Olahan/Produk;tidak_dibatasi
+DP004;Daun kacang panjang, kukus;Sayuran;Olahan/Produk;tidak_dibatasi
+DP005;Daun katuk, rebus;Sayuran;Olahan/Produk;tidak_dibatasi
+DP006;Daun kelor, rebus;Sayuran;Olahan/Produk;tidak_dibatasi
+DP007;Daun mengkudu, kukus;Sayuran;Olahan/Produk;tidak_dibatasi
+DP008;Daun singkong, rebus;Sayuran;Olahan/Produk;tidak_dibatasi
+DP009;Daun talas, rebus;Sayuran;Olahan/Produk;tidak_dibatasi
+DP010;Daun ubi merah, kukus;Sayuran;Olahan/Produk;tidak_dibatasi
+DP011;Kacang panjang, kukus;Sayuran;Olahan/Produk;tidak_dibatasi
+DP012;Kacang panjang, rebus;Sayuran;Olahan/Produk;tidak_dibatasi
+DP013;Kangkung, kukus;Sayuran;Olahan/Produk;tidak_dibatasi
+DP014;Kangkung, rebus;Sayuran;Olahan/Produk;tidak_dibatasi
+DP015;Paria putih, kukus;Sayuran;Olahan/Produk;tidak_dibatasi
+DP016;Selada, rebus;Sayuran;Olahan/Produk;tidak_dibatasi
+DP017;Taoge, goreng;Sayuran;Olahan/Produk;gorengan
+DP018;Taoge, seduh;Sayuran;Olahan/Produk;tidak_dibatasi
+DP019;Terung panjang, kukus;Sayuran;Olahan/Produk;tidak_dibatasi
+DP020;Wortel, rebus;Sayuran;Olahan/Produk;tidak_dibatasi
+DP021;Wortel, kukus;Sayuran;Olahan/Produk;tidak_dibatasi
+DP022;Asinan Bogor, sayuran;Sayuran;Olahan/Produk;tidak_dibatasi
+DP023;Anyang, sayur;Sayuran;Olahan/Produk;tidak_dibatasi
+DP024;Ares, sayur;Sayuran;Olahan/Produk;tidak_dibatasi
+DP025;Arwan sirsir;Sayuran;Olahan/Produk;tidak_dibatasi
+DP026;Beberuk;Sayuran;Olahan/Produk;tidak_dibatasi
+DP027;Botok lamtoro;Sayuran;Olahan/Produk;tidak_dibatasi
+DP028;Buntil daun talas;Sayuran;Olahan/Produk;tidak_dibatasi
+DP029;Cammetutu;Sayuran;Olahan/Produk;tidak_dibatasi
+DP030;Cap cai, sayur;Sayuran;Olahan/Produk;tidak_dibatasi
+DP031;Gado-gado;Sayuran;Olahan/Produk;tidak_dibatasi
+DP032;Gudeg, sayur;Sayuran;Olahan/Produk;tidak_dibatasi
+DP033;Gulai pakis;Sayuran;Olahan/Produk;tidak_dibatasi
+DP034;Gulai pliek;Sayuran;Olahan/Produk;tidak_dibatasi
+DP035;Kadada katembe;Sayuran;Olahan/Produk;tidak_dibatasi
+DP036;Kaparende, sayur;Sayuran;Olahan/Produk;tidak_dibatasi
+DP037;Karedok, sayur;Sayuran;Olahan/Produk;tidak_dibatasi
+DP038;Keripik bayam;Sayuran;Olahan/Produk;tidak_dibatasi
+DP039;Kotiu hinela tawang nggole;Sayuran;Olahan/Produk;tidak_dibatasi
+DP040;Lema/ Rebung asam;Sayuran;Olahan/Produk;tidak_dibatasi
+DP041;Lilin bungkus gedi;Sayuran;Olahan/Produk;tidak_dibatasi
+DP042;Olah-olah;Sayuran;Olahan/Produk;tidak_dibatasi
+DP043;Paku hinela wulelenggapaya;Sayuran;Olahan/Produk;tidak_dibatasi
+DP044;Pelecing kangkung;Sayuran;Olahan/Produk;tidak_dibatasi
+DP045;Purundawa;Sayuran;Olahan/Produk;tidak_dibatasi
+DP046;Rujak cingur;Sayuran;Olahan/Produk;tidak_dibatasi
+DP047;Sayur asem;Sayuran;Olahan/Produk;tidak_dibatasi
+DP048;Sayur bunga pepaya;Sayuran;Olahan/Produk;tidak_dibatasi
+DP049;Sayur garu;Sayuran;Olahan/Produk;tidak_dibatasi
+DP050;Sayur kohu-kohu;Sayuran;Olahan/Produk;tidak_dibatasi
+DP051;Sayur lilin-terubuk;Sayuran;Olahan/Produk;tidak_dibatasi
+DP052;Sayur ndusuk;Sayuran;Olahan/Produk;tidak_dibatasi
+DP053;Sayur sop;Sayuran;Olahan/Produk;tidak_dibatasi
+DP054;Sayur umbut kelapa;Sayuran;Olahan/Produk;tidak_dibatasi
+DP055;Sayur umbut rotan;Sayuran;Olahan/Produk;tidak_dibatasi
+DP056;Shabu-shabu;Sayuran;Olahan/Produk;tidak_dibatasi
+DP057;Semur jengkol;Sayuran;Olahan/Produk;tidak_dibatasi
+DP058;Tinira ninahu nggaluku;Sayuran;Olahan/Produk;tidak_dibatasi
+DP059;Tumis bayam bersantan;Sayuran;Olahan/Produk;tidak_dibatasi
+DP060;Waluh balamak;Sayuran;Olahan/Produk;tidak_dibatasi
+DP061;Woku ubi;Sayuran;Olahan/Produk;tidak_dibatasi
+EP001;Barongko;Buah;Olahan/Produk;tidak_dibatasi
+EP002;Dodol nanas;Buah;Olahan/Produk;buah_tinggi_gula|gula_manis
+EP003;Getuk pisang;Buah;Olahan/Produk;buah_tinggi_gula
+EP004;Keripik lampung;Buah;Olahan/Produk;tidak_dibatasi
+EP005;Ledre pisang;Buah;Olahan/Produk;buah_tinggi_gula
+EP006;Lempog durian;Buah;Olahan/Produk;buah_tinggi_gula
+EP007;Loka anjoro;Buah;Olahan/Produk;tidak_dibatasi
+EP008;Rica-rica taipa;Buah;Olahan/Produk;tidak_dibatasi
+EP009;Rujak aceh;Buah;Olahan/Produk;tidak_dibatasi
+EP010;Sale kesemek;Buah;Olahan/Produk;tidak_dibatasi
+EP011;Sale pisang siam;Buah;Olahan/Produk;buah_tinggi_gula
+EP012;Sale pisang, cilacap;Buah;Olahan/Produk;buah_tinggi_gula
+EP013;Sanggara belanda;Buah;Olahan/Produk;tidak_dibatasi
+EP014;Tepung Pisang;Buah;Olahan/Produk;buah_tinggi_gula|tepung_olahan
+EP015;Tepung Sukun;Buah;Olahan/Produk;tepung_olahan
+FP001;Ayam, ampela, goreng;Daging, Unggas;Olahan/Produk;gorengan|hewani_olahan
+FP002;Ayam, usus, goreng;Daging, Unggas;Olahan/Produk;gorengan|hewani_olahan
+FP003;Bebek, daging, goreng;Daging, Unggas;Olahan/Produk;gorengan
+FP004;Buaya, daging, dendeng;Daging, Unggas;Olahan/Produk;hewani_olahan
+FP005;Ham;Daging, Unggas;Olahan/Produk;tidak_dibatasi
+FP006;Itik alabio, daging, dendeng, mentah;Daging, Unggas;Olahan/Produk;hewani_olahan
+FP007;Kerupuk urat;Daging, Unggas;Olahan/Produk;tidak_dibatasi
+FP008;Menjangan, daging, dendeng, mentah;Daging, Unggas;Olahan/Produk;hewani_olahan
+FP009;Punai, daging, goreng;Daging, Unggas;Olahan/Produk;gorengan
+FP010;Rusa, daging, dendeng, mentah;Daging, Unggas;Olahan/Produk;hewani_olahan
+FP011;Sapi, abon;Daging, Unggas;Olahan/Produk;hewani_olahan
+FP012;Sapi, abon, asli;Daging, Unggas;Olahan/Produk;hewani_olahan
+FP013;Sapi, daging, asap;Daging, Unggas;Olahan/Produk;hewani_olahan
+FP014;Sapi, daging, dendeng, mentah;Daging, Unggas;Olahan/Produk;hewani_olahan
+FP015;Sapi, daging, kornet;Daging, Unggas;Olahan/Produk;hewani_olahan
+FP016;Sapi, daging, sosis (worst);Daging, Unggas;Olahan/Produk;hewani_olahan
+FP017;Sapi, hati, sosis(liverworst);Daging, Unggas;Olahan/Produk;hewani_olahan
+FP018;Sapi, paru, dendeng, mentah;Daging, Unggas;Olahan/Produk;hewani_olahan
+FP019;Sapi, paru, goreng;Daging, Unggas;Olahan/Produk;gorengan|hewani_olahan
+FP020;Ulat sagu, panggang;Daging, Unggas;Olahan/Produk;tidak_dibatasi
+FP021;Ayam goreng church texas, dada;Daging, Unggas;Olahan/Produk;gorengan
+FP022;Ayam goreng church,texas paha;Daging, Unggas;Olahan/Produk;gorengan
+FP023;Ayam goreng church texas, sayap;Daging, Unggas;Olahan/Produk;gorengan
+FP024;Ayam goreng kalasan, paha;Daging, Unggas;Olahan/Produk;gorengan
+FP025;Ayam goreng kentucky, dada;Daging, Unggas;Olahan/Produk;gorengan
+FP026;Ayam goreng Kentucky, paha;Daging, Unggas;Olahan/Produk;gorengan
+FP027;Ayam goreng Kentucky,sayap;Daging, Unggas;Olahan/Produk;gorengan
+FP028;Ayam goreng mbok berek dada;Daging, Unggas;Olahan/Produk;gorengan
+FP029;Ayam goreng pasundan, dada;Daging, Unggas;Olahan/Produk;gorengan
+FP030;Ayam goreng pasundan, paha;Daging, Unggas;Olahan/Produk;gorengan
+FP031;Ayam goreng pioneer, dada;Daging, Unggas;Olahan/Produk;gorengan
+FP032;Ayam goreng sukabumi, dada;Daging, Unggas;Olahan/Produk;gorengan
+FP033;Ayam goreng sukabumi, paha;Daging, Unggas;Olahan/Produk;gorengan
+FP034;Ayam taliwang, masakan;Daging, Unggas;Olahan/Produk;tidak_dibatasi
+FP035;Babi hutan masak rica, masakan;Daging, Unggas;Olahan/Produk;tidak_dibatasi
+FP036;Beef burger;Daging, Unggas;Olahan/Produk;tidak_dibatasi
+FP037;Beef teriyaki, masakan;Daging, Unggas;Olahan/Produk;tidak_dibatasi
+FP038;Beef yakiniku, masakan;Daging, Unggas;Olahan/Produk;tidak_dibatasi
+FP039;Brongkos;Daging, Unggas;Olahan/Produk;tidak_dibatasi
+FP040;Bulgogi, masakan;Daging, Unggas;Olahan/Produk;tidak_dibatasi
+FP041;Chicken teriyaki,masakan;Daging, Unggas;Olahan/Produk;tidak_dibatasi
+FP042;Chikiniku, masakan;Daging, Unggas;Olahan/Produk;tidak_dibatasi
+FP043;Coto mangkasara, kuda, masakan;Daging, Unggas;Olahan/Produk;tidak_dibatasi
+FP044;Coto mangkasara, sapi, masakan;Daging, Unggas;Olahan/Produk;tidak_dibatasi
+FP045;Djibokum, masakan;Daging, Unggas;Olahan/Produk;tidak_dibatasi
+FP046;Empal (daging) Goreng, masakan;Daging, Unggas;Olahan/Produk;gorengan
+FP047;Gulai kambing;Daging, Unggas;Olahan/Produk;tidak_dibatasi
+FP048;Jangang bintatoeng, masakan;Daging, Unggas;Olahan/Produk;tidak_dibatasi
+FP049;Kalio ayam, masakan;Daging, Unggas;Olahan/Produk;tidak_dibatasi
+FP050;Kalio jeroan, masakan;Daging, Unggas;Olahan/Produk;hewani_olahan
+FP051;Kalio kikil (tunjang), masakan;Daging, Unggas;Olahan/Produk;tidak_dibatasi
+FP052;Kalio otak, masakan;Daging, Unggas;Olahan/Produk;hewani_olahan
+FP053;Lawar babi, masakan;Daging, Unggas;Olahan/Produk;tidak_dibatasi
+FP054;Lawar penyu, masakan;Daging, Unggas;Olahan/Produk;tidak_dibatasi
+FP055;Lawara jangang, masakan;Daging, Unggas;Olahan/Produk;tidak_dibatasi
+FP056;Naan maran sapi, masakan;Daging, Unggas;Olahan/Produk;tidak_dibatasi
+FP057;Nasu likku, masakan;Daging, Unggas;Olahan/Produk;tidak_dibatasi
+FP058;Oramu ninahu ndawa olaho, masakan;Daging, Unggas;Olahan/Produk;tidak_dibatasi
+FP059;Paniki masak santan, masakan;Daging, Unggas;Olahan/Produk;bumbu_tinggi_lemak_natrium
+FP060;Pelolah manuk, masakan;Daging, Unggas;Olahan/Produk;tidak_dibatasi
+FP061;Rawon, masakan;Daging, Unggas;Olahan/Produk;tidak_dibatasi
+FP062;Rendang sapi,masakan;Daging, Unggas;Olahan/Produk;tidak_dibatasi
+FP063;RW, anjing, masakan;Daging, Unggas;Olahan/Produk;tidak_dibatasi
+FP064;Sate, penyu, masakan;Daging, Unggas;Olahan/Produk;tidak_dibatasi
+FP065;Sate pusut, masakan;Daging, Unggas;Olahan/Produk;tidak_dibatasi
+FP066;Penyu, serapah, masakan;Daging, Unggas;Olahan/Produk;tidak_dibatasi
+FP067;Sie reuboh, masakan;Daging, Unggas;Olahan/Produk;tidak_dibatasi
+FP068;Sop buntut, masakan;Daging, Unggas;Olahan/Produk;tidak_dibatasi
+FP069;Sop daging sapi, masakan;Daging, Unggas;Olahan/Produk;tidak_dibatasi
+FP070;Sop kaki sapi, masakan;Daging, Unggas;Olahan/Produk;tidak_dibatasi
+FP071;Sop kambing,m masakan;Daging, Unggas;Olahan/Produk;tidak_dibatasi
+FP072;Sop konro, masakan;Daging, Unggas;Olahan/Produk;tidak_dibatasi
+FP073;Sop saudara, masakan;Daging, Unggas;Olahan/Produk;tidak_dibatasi
+FP074;Soto bandung, masakan;Daging, Unggas;Olahan/Produk;tidak_dibatasi
+FP075;Soto banjar, masakan;Daging, Unggas;Olahan/Produk;tidak_dibatasi
+FP076;Soto betawi, masakan;Daging, Unggas;Olahan/Produk;tidak_dibatasi
+FP077;Soto jeroan, masakan;Daging, Unggas;Olahan/Produk;hewani_olahan
+FP078;Soto kudus, masakan;Daging, Unggas;Olahan/Produk;tidak_dibatasi
+FP079;Soto madura, masakan;Daging, Unggas;Olahan/Produk;tidak_dibatasi
+FP080;Soto padang, masakan;Daging, Unggas;Olahan/Produk;tidak_dibatasi
+FP081;Soto pekalongan, masakan;Daging, Unggas;Olahan/Produk;tidak_dibatasi
+FP082;Soto pemalang, masakan;Daging, Unggas;Olahan/Produk;tidak_dibatasi
+FP083;Soto sukaraja, masakan;Daging, Unggas;Olahan/Produk;tidak_dibatasi
+FP084;Soto sulung, masakan;Daging, Unggas;Olahan/Produk;tidak_dibatasi
+FP085;Sukiyaki, masakan;Daging, Unggas;Olahan/Produk;tidak_dibatasi
+FP086;Tedong pallu basa, masakan;Daging, Unggas;Olahan/Produk;tidak_dibatasi
+FP087;Tikus rica, masakan;Daging, Unggas;Olahan/Produk;tidak_dibatasi
+FP088;Tinoransa, masakan;Daging, Unggas;Olahan/Produk;tidak_dibatasi
+GP001;Bekicot, dendeng, mentah;Ikan, Kerang, Udang;Olahan/Produk;hewani_olahan
+GP002;Belut, goreng;Ikan, Kerang, Udang;Olahan/Produk;gorengan
+GP003;Cumi-cumi, goreng;Ikan, Kerang, Udang;Olahan/Produk;gorengan
+GP004;Ikan asin, kering;Ikan, Kerang, Udang;Olahan/Produk;hewani_olahan
+GP005;Ikan bandeng presto, masakan;Ikan, Kerang, Udang;Olahan/Produk;tidak_dibatasi
+GP006;Ikan baung bakar;Ikan, Kerang, Udang;Olahan/Produk;tidak_dibatasi
+GP007;Ikan Belida bakar;Ikan, Kerang, Udang;Olahan/Produk;tidak_dibatasi
+GP008;Ikan cakalang asap,mentah;Ikan, Kerang, Udang;Olahan/Produk;hewani_olahan
+GP009;Ikan cakalang asin, mentah;Ikan, Kerang, Udang;Olahan/Produk;hewani_olahan
+GP010;Ikan calo/ peda, mentah;Ikan, Kerang, Udang;Olahan/Produk;tidak_dibatasi
+GP011;Ikan Gabus asap, mentah;Ikan, Kerang, Udang;Olahan/Produk;hewani_olahan
+GP012;Ikan Gabus, kering;Ikan, Kerang, Udang;Olahan/Produk;tidak_dibatasi
+GP013;Ikan gete, goreng;Ikan, Kerang, Udang;Olahan/Produk;gorengan
+GP014;Ikan hiu, kering;Ikan, Kerang, Udang;Olahan/Produk;tidak_dibatasi
+GP015;Ikan katombo, asin;Ikan, Kerang, Udang;Olahan/Produk;hewani_olahan
+GP016;Ikan kayu, kering;Ikan, Kerang, Udang;Olahan/Produk;tidak_dibatasi
+GP017;Ikan Lais bakar;Ikan, Kerang, Udang;Olahan/Produk;tidak_dibatasi
+GP018;Ikan lomak asin, mentah;Ikan, Kerang, Udang;Olahan/Produk;hewani_olahan
+GP019;Ikan Mas pepes;Ikan, Kerang, Udang;Olahan/Produk;tidak_dibatasi
+GP020;Ikan mujahir goreng;Ikan, Kerang, Udang;Olahan/Produk;gorengan
+GP021;Ikan Mujahir pepes;Ikan, Kerang, Udang;Olahan/Produk;tidak_dibatasi
+GP022;Ikan mujahir, dendeng, mentah;Ikan, Kerang, Udang;Olahan/Produk;hewani_olahan
+GP023;Ikan Papuyu, bakar;Ikan, Kerang, Udang;Olahan/Produk;tidak_dibatasi
+GP024;Ikan Patin, bakar;Ikan, Kerang, Udang;Olahan/Produk;tidak_dibatasi
+GP025;Ikan peda banjar, mentah;Ikan, Kerang, Udang;Olahan/Produk;tidak_dibatasi
+GP026;Ikan pepetek, mentah;Ikan, Kerang, Udang;Olahan/Produk;tidak_dibatasi
+GP027;Ikan Pindang banjar, mentah;Ikan, Kerang, Udang;Olahan/Produk;tidak_dibatasi
+GP028;Ikan Pindang benggol, mentah;Ikan, Kerang, Udang;Olahan/Produk;tidak_dibatasi
+GP029;Ikan Pindang layang, mentah;Ikan, Kerang, Udang;Olahan/Produk;tidak_dibatasi
+GP030;Ikan Pindang selar, mentah;Ikan, Kerang, Udang;Olahan/Produk;tidak_dibatasi
+GP031;Ikan sale, mentah;Ikan, Kerang, Udang;Olahan/Produk;tidak_dibatasi
+GP032;Ikan sale lais, mentah;Ikan, Kerang, Udang;Olahan/Produk;tidak_dibatasi
+GP033;Ikan saluang, kering, mentah;Ikan, Kerang, Udang;Olahan/Produk;tidak_dibatasi
+GP034;Ikan sanggang, masakan;Ikan, Kerang, Udang;Olahan/Produk;tidak_dibatasi
+GP035;Ikan selar kuning, cue, mentah;Ikan, Kerang, Udang;Olahan/Produk;tidak_dibatasi
+GP036;Ikan selar, kering, mentah;Ikan, Kerang, Udang;Olahan/Produk;tidak_dibatasi
+GP037;Ikan sepat, kering, mentah;Ikan, Kerang, Udang;Olahan/Produk;tidak_dibatasi
+GP038;Ikan sunu, asin, mentah;Ikan, Kerang, Udang;Olahan/Produk;hewani_olahan
+GP039;Ikan, tepung, mentah;Ikan, Kerang, Udang;Olahan/Produk;tepung_olahan
+GP040;Ikan Teri nasi, kering, mentah;Ikan, Kerang, Udang;Olahan/Produk;tidak_dibatasi
+GP041;Ikan Teri, bubuk, mentah;Ikan, Kerang, Udang;Olahan/Produk;tidak_dibatasi
+GP042;Ikan teri, kering, mentah;Ikan, Kerang, Udang;Olahan/Produk;tidak_dibatasi
+GP043;Ikan Teri, kering, tawar, mentah;Ikan, Kerang, Udang;Olahan/Produk;tidak_dibatasi
+GP044;Ikan Teri, tepung, mentah;Ikan, Kerang, Udang;Olahan/Produk;tepung_olahan
+GP045;Kerang, asap, mentah;Ikan, Kerang, Udang;Olahan/Produk;hewani_olahan
+GP046;Kerang, dendeng, mentah;Ikan, Kerang, Udang;Olahan/Produk;hewani_olahan
+GP047;Rebon, kering, mentah;Ikan, Kerang, Udang;Olahan/Produk;tidak_dibatasi
+GP048;Rebung laut, mentah;Ikan, Kerang, Udang;Olahan/Produk;tidak_dibatasi
+GP049;Sardines dalam kaleng;Ikan, Kerang, Udang;Olahan/Produk;tidak_dibatasi
+GP050;Teripang, dendeng, mentah;Ikan, Kerang, Udang;Olahan/Produk;hewani_olahan
+GP051;Udang kering, mentah;Ikan, Kerang, Udang;Olahan/Produk;tidak_dibatasi
+GP052;Udang papay, mentah;Ikan, Kerang, Udang;Olahan/Produk;tidak_dibatasi
+GP053;Abon haruwan;Ikan, Kerang, Udang;Olahan/Produk;hewani_olahan
+GP054;Abon ikan;Ikan, Kerang, Udang;Olahan/Produk;hewani_olahan
+GP055;Betok wadi, masakan;Ikan, Kerang, Udang;Olahan/Produk;tidak_dibatasi
+GP056;Bou ninahu ndamate, masakan;Ikan, Kerang, Udang;Olahan/Produk;tidak_dibatasi
+GP057;Bouiki ninahu nggaluku, masakan;Ikan, Kerang, Udang;Olahan/Produk;tidak_dibatasi
+GP058;Cakalang asar (asap);Ikan, Kerang, Udang;Olahan/Produk;hewani_olahan
+GP059;Dendeng belut, goreng, masakan;Ikan, Kerang, Udang;Olahan/Produk;gorengan|hewani_olahan
+GP060;Dendeng mujahir, goreng, masakan;Ikan, Kerang, Udang;Olahan/Produk;gorengan|hewani_olahan
+GP061;Fillet o-fish;Ikan, Kerang, Udang;Olahan/Produk;tidak_dibatasi
+GP062;Gete kuah asam,masakan;Ikan, Kerang, Udang;Olahan/Produk;tidak_dibatasi
+GP063;Gulai asam keueung, masakan;Ikan, Kerang, Udang;Olahan/Produk;tidak_dibatasi
+GP064;Gulai ikan paya, masakan;Ikan, Kerang, Udang;Olahan/Produk;tidak_dibatasi
+GP065;Gulai ikan, masakan;Ikan, Kerang, Udang;Olahan/Produk;tidak_dibatasi
+GP066;Gulai keumamah, masakan;Ikan, Kerang, Udang;Olahan/Produk;tidak_dibatasi
+GP067;Gulai tiram, masakan;Ikan, Kerang, Udang;Olahan/Produk;tidak_dibatasi
+GP068;Gurame asem manis, masakan;Ikan, Kerang, Udang;Olahan/Produk;tidak_dibatasi
+GP069;Ikan asar merah, masakan;Ikan, Kerang, Udang;Olahan/Produk;tidak_dibatasi
+GP070;Jambal goreng, masakan;Ikan, Kerang, Udang;Olahan/Produk;gorengan
+GP071;Jukku pallu kaloa, masakan;Ikan, Kerang, Udang;Olahan/Produk;tidak_dibatasi
+GP072;Kaholeo, masakan;Ikan, Kerang, Udang;Olahan/Produk;tidak_dibatasi
+GP073;Lawara penjah;Ikan, Kerang, Udang;Olahan/Produk;tidak_dibatasi
+GP074;Model, masakan;Ikan, Kerang, Udang;Olahan/Produk;tidak_dibatasi
+GP075;Mujahir acar kuning, masakan;Ikan, Kerang, Udang;Olahan/Produk;tidak_dibatasi
+GP076;Parede baleh, masakan;Ikan, Kerang, Udang;Olahan/Produk;tidak_dibatasi
+GP077;Pempek adaan, masakan;Ikan, Kerang, Udang;Olahan/Produk;tidak_dibatasi
+GP078;Pempek belida, masakan;Ikan, Kerang, Udang;Olahan/Produk;tidak_dibatasi
+GP079;Pempek kapal selam, masakan;Ikan, Kerang, Udang;Olahan/Produk;tidak_dibatasi
+GP080;Pempek kelesan, masakan;Ikan, Kerang, Udang;Olahan/Produk;tidak_dibatasi
+GP081;Pempek kulit, masakan;Ikan, Kerang, Udang;Olahan/Produk;tidak_dibatasi
+GP082;Pempek telur, masakan;Ikan, Kerang, Udang;Olahan/Produk;tidak_dibatasi
+GP083;Pempek tenggiri, masakan;Ikan, Kerang, Udang;Olahan/Produk;tidak_dibatasi
+GP084;Pencok lele, masakan;Ikan, Kerang, Udang;Olahan/Produk;tidak_dibatasi
+GP085;Pinda;Ikan, Kerang, Udang;Olahan/Produk;tidak_dibatasi
+GP086;Pindang kenari, masakan;Ikan, Kerang, Udang;Olahan/Produk;tidak_dibatasi
+GP087;Saboko gurita, masakan;Ikan, Kerang, Udang;Olahan/Produk;tidak_dibatasi
+GP088;Saboko saltan, masakan;Ikan, Kerang, Udang;Olahan/Produk;tidak_dibatasi
+GP089;Saboko sardin, masakan;Ikan, Kerang, Udang;Olahan/Produk;tidak_dibatasi
+GP090;Sate Bandeng;Ikan, Kerang, Udang;Olahan/Produk;tidak_dibatasi
+GP091;Sepi, masakan;Ikan, Kerang, Udang;Olahan/Produk;tidak_dibatasi
+GP092;Tekwan, masakan;Ikan, Kerang, Udang;Olahan/Produk;tidak_dibatasi
+GP093;Teri belado, masakan;Ikan, Kerang, Udang;Olahan/Produk;tidak_dibatasi
+GP094;Tumis bandeng, masakan;Ikan, Kerang, Udang;Olahan/Produk;tidak_dibatasi
+GP095;Tumis keumamah;Ikan, Kerang, Udang;Olahan/Produk;tidak_dibatasi
+HP001;Telur ayam, dadar, masakan;Telur;Olahan/Produk;tidak_dibatasi
+HP002;Telur bebek, asin, mentah;Telur;Olahan/Produk;hewani_olahan
+HP003;Telur bebek, dadar, masakan;Telur;Olahan/Produk;tidak_dibatasi
+HP004;Ikan, telur, asin, mentah;Telur;Olahan/Produk;hewani_olahan
+HP005;Bayau mi balu, masakan;Telur;Olahan/Produk;tidak_dibatasi
+HP006;Cucuru bayau, masakan;Telur;Olahan/Produk;tidak_dibatasi
+HP007;Kalio telur, masakan;Telur;Olahan/Produk;tidak_dibatasi
+JP001;Es krim;Susu;Olahan/Produk;gula_manis
+JP002;Hangop;Susu;Olahan/Produk;tidak_dibatasi
+JP003;Keju;Susu;Olahan/Produk;tidak_dibatasi
+JP004;Kwark (Quark);Susu;Olahan/Produk;tidak_dibatasi
+JP005;Susu asam untuk bayi, bubuk;Susu;Olahan/Produk;tidak_dibatasi
+JP006;Susu bubuk;Susu;Olahan/Produk;tidak_dibatasi
+JP007;Susu kental manis;Susu;Olahan/Produk;gula_manis
+JP008;Susu kental tak manis;Susu;Olahan/Produk;tidak_dibatasi
+JP009;Susu skim, bubuk;Susu;Olahan/Produk;tidak_dibatasi
+JP010;Susu skim, segar;Susu;Olahan/Produk;tidak_dibatasi
+JP011;Yoghurt, segar;Susu;Olahan/Produk;tidak_dibatasi
+NP001;Balichong;Bumbu;Olahan/Produk;tidak_dibatasi
+NP002;Bekasam;Bumbu;Olahan/Produk;tidak_dibatasi
+NP003;Bekasang;Bumbu;Olahan/Produk;tidak_dibatasi
+NP004;Cuka;Bumbu;Olahan/Produk;tidak_dibatasi
+NP005;Kecap;Bumbu;Olahan/Produk;bumbu_tinggi_lemak_natrium
+NP006;Petis ikan;Bumbu;Olahan/Produk;tidak_dibatasi
+NP007;Petis udang kering;Bumbu;Olahan/Produk;tidak_dibatasi
+NP008;Petis udang pasta;Bumbu;Olahan/Produk;tidak_dibatasi
+NP009;Saos tomat;Bumbu;Olahan/Produk;tidak_dibatasi
+NP010;Tempoya;Bumbu;Olahan/Produk;tidak_dibatasi
+NP011;Terasi;Bumbu;Olahan/Produk;tidak_dibatasi
+NP012;Terasi dobo;Bumbu;Olahan/Produk;tidak_dibatasi
+NP013;Terasi merah;Bumbu;Olahan/Produk;tidak_dibatasi
+AR001;Beras giling, mentah;Serealia;Tunggal/Single;tidak_dibatasi
+AR002;Beras giling var pelita, mentah;Serealia;Tunggal/Single;tidak_dibatasi
+AR003;Beras giling var rojolele, mentah;Serealia;Tunggal/Single;tidak_dibatasi
+AR004;Beras hitam, mentah;Serealia;Tunggal/Single;tidak_dibatasi
+AR005;Beras jagung kuning, kering, mentah;Serealia;Tunggal/Single;tidak_dibatasi
+AR006;Beras jagung putih,kering, mentah;Serealia;Tunggal/Single;tidak_dibatasi
+AR007;Beras ketan hitam tumbuk, mentah;Serealia;Tunggal/Single;tidak_dibatasi
+AR008;Beras ketan putih tumbuk;Serealia;Tunggal/Single;tidak_dibatasi
+AR009;Beras ladang, mentah;Serealia;Tunggal/Single;tidak_dibatasi
+AR010;Beras menir, mentah;Serealia;Tunggal/Single;tidak_dibatasi
+AR011;Beras parboiled;Serealia;Tunggal/Single;tidak_dibatasi
+AR012;Beras tumbuk, mentah;Serealia;Tunggal/Single;tidak_dibatasi
+AR013;Beras tumbuk merah,;Serealia;Tunggal/Single;tidak_dibatasi
+AR014;Cantel, mentah;Serealia;Tunggal/Single;tidak_dibatasi
+AR015;Jagung muda, kuning,;Serealia;Tunggal/Single;tidak_dibatasi
+AR016;Jagung kuning pipil, kering;Serealia;Tunggal/Single;tidak_dibatasi
+AR017;Jagung pipil var, harapan, kering;Serealia;Tunggal/Single;tidak_dibatasi
+AR018;Jagung pipil var, metro, kering;Serealia;Tunggal/Single;tidak_dibatasi
+AR019;Jali, mentah;Serealia;Tunggal/Single;tidak_dibatasi
+AR020;Jawawut, mentah;Serealia;Tunggal/Single;tidak_dibatasi
+AR021;Jampang huma,;Serealia;Tunggal/Single;tidak_dibatasi
+BR001;Arrowroot, segar;Umbi Berpati;Tunggal/Single;tidak_dibatasi
+BR002;Batatas gembili, segar;Umbi Berpati;Tunggal/Single;tidak_dibatasi
+BR003;Batatas kelapa, ubi,;Umbi Berpati;Tunggal/Single;tidak_dibatasi
+BR004;Belitung, talas, segar;Umbi Berpati;Tunggal/Single;tidak_dibatasi
+BR005;Bengkuang, segar;Umbi Berpati;Tunggal/Single;tidak_dibatasi
+BR006;Bentul (Komba), talas,;Umbi Berpati;Tunggal/Single;tidak_dibatasi
+BR007;Gadeng/Gadung,;Umbi Berpati;Tunggal/Single;tidak_dibatasi
+BR008;Gadung, ubi, segar;Umbi Berpati;Tunggal/Single;tidak_dibatasi
+BR009;Ganyong, segar;Umbi Berpati;Tunggal/Single;tidak_dibatasi
+BR010;Gembili, ubi, segar;Umbi Berpati;Tunggal/Single;tidak_dibatasi
+BR011;Hofa/Ubi hutan, segar;Umbi Berpati;Tunggal/Single;tidak_dibatasi
+BR012;Kaburan, ubi, segar;Umbi Berpati;Tunggal/Single;tidak_dibatasi
+BR013;Kentang, segar;Umbi Berpati;Tunggal/Single;tidak_dibatasi
+BR014;Kentang hitam, segar;Umbi Berpati;Tunggal/Single;tidak_dibatasi
+BR015;Keribang, ubi, segar;Umbi Berpati;Tunggal/Single;tidak_dibatasi
+BR016;Ketela pohon/singkong;Umbi Berpati;Tunggal/Single;tidak_dibatasi
+BR017;Lepok/Ubi rumput;Umbi Berpati;Tunggal/Single;tidak_dibatasi
+BR018;Sagu aren, kering;Umbi Berpati;Tunggal/Single;tidak_dibatasi
+BR019;Sagu aren, segar;Umbi Berpati;Tunggal/Single;tidak_dibatasi
+BR020;Sagu kasbi segar;Umbi Berpati;Tunggal/Single;tidak_dibatasi
+BR021;Sagu lempeng;Umbi Berpati;Tunggal/Single;tidak_dibatasi
+BR022;Sagu singkong, kering;Umbi Berpati;Tunggal/Single;tidak_dibatasi
+BR023;Sente, talas, segar;Umbi Berpati;Tunggal/Single;tidak_dibatasi
+BR024;Suweg, talas, segar;Umbi Berpati;Tunggal/Single;tidak_dibatasi
+BR025;Talas bogor, segar;Umbi Berpati;Tunggal/Single;tidak_dibatasi
+BR026;Talas pontianak, segar;Umbi Berpati;Tunggal/Single;tidak_dibatasi
+BR027;Talas viqueque, segar;Umbi Berpati;Tunggal/Single;tidak_dibatasi
+BR028;Ubi jalar, kuning, segar;Umbi Berpati;Tunggal/Single;tidak_dibatasi
+BR029;Ubi jalar manis, segar;Umbi Berpati;Tunggal/Single;tidak_dibatasi
+BR030;Ubi jalar merah, segar;Umbi Berpati;Tunggal/Single;tidak_dibatasi
+BR031;Ubi jalar putih, segar;Umbi Berpati;Tunggal/Single;tidak_dibatasi
+BR032;Ubi jalar tinta/kemayung;Umbi Berpati;Tunggal/Single;tidak_dibatasi
+BR033;Umbi Uwi, segar;Umbi Berpati;Tunggal/Single;tidak_dibatasi
+CR001;Kacang arab, kering;Kacang, Biji, Bean;Tunggal/Single;tidak_dibatasi
+CR002;Kacang babi, kering;Kacang, Biji, Bean;Tunggal/Single;tidak_dibatasi
+CR003;Kacang belimbing kecipir, kering;Kacang, Biji, Bean;Tunggal/Single;tidak_dibatasi
+CR004;Kacang beracun, segar;Kacang, Biji, Bean;Tunggal/Single;tidak_dibatasi
+CR005;Kacang bogor, kering;Kacang, Biji, Bean;Tunggal/Single;tidak_dibatasi
+CR006;Kacang bogor, segar;Kacang, Biji, Bean;Tunggal/Single;tidak_dibatasi
+CR007;Kacang endel, biji, kering;Kacang, Biji, Bean;Tunggal/Single;tidak_dibatasi
+CR008;Kacang ercis, segar;Kacang, Biji, Bean;Tunggal/Single;tidak_dibatasi
+CR009;kacang galing, segar;Kacang, Biji, Bean;Tunggal/Single;tidak_dibatasi
+CR010;Kacang gude, biji, kering;Kacang, Biji, Bean;Tunggal/Single;tidak_dibatasi
+CR011; Kacang gude, biji, segar;Kacang, Biji, Bean;Tunggal/Single;tidak_dibatasi
+CR012;Kacang hijau var, bakti, kering;Kacang, Biji, Bean;Tunggal/Single;tidak_dibatasi
+CR013;Kacang hijau var, siwalik, kering;Kacang, Biji, Bean;Tunggal/Single;tidak_dibatasi
+CR014;Kacang hijau, kering;Kacang, Biji, Bean;Tunggal/Single;tidak_dibatasi
+CR015;Kacang hitam, kering;Kacang, Biji, Bean;Tunggal/Single;tidak_dibatasi
+CR016;Kacang kapri, segar;Kacang, Biji, Bean;Tunggal/Single;tidak_dibatasi
+CR017;Kacang kedelai, kering;Kacang, Biji, Bean;Tunggal/Single;tidak_dibatasi
+CR018;Kacang kedelai, segar;Kacang, Biji, Bean;Tunggal/Single;tidak_dibatasi
+CR019;Kacang kincai, kering;Kacang, Biji, Bean;Tunggal/Single;tidak_dibatasi
+CR020;Kacang komak, segar;Kacang, Biji, Bean;Tunggal/Single;tidak_dibatasi
+CR021;Kacang kuning, kering;Kacang, Biji, Bean;Tunggal/Single;tidak_dibatasi
+CR022;Kacang lebui /iris, kering;Kacang, Biji, Bean;Tunggal/Single;tidak_dibatasi
+CR023;Kacang mentega, kering;Kacang, Biji, Bean;Tunggal/Single;tidak_dibatasi
+CR024;Kacang merah /banda, kering;Kacang, Biji, Bean;Tunggal/Single;tidak_dibatasi
+CR025;Kacang merah tua, kering;Kacang, Biji, Bean;Tunggal/Single;tidak_dibatasi
+CR026;Kacang merah, kering;Kacang, Biji, Bean;Tunggal/Single;tidak_dibatasi
+CR027;Kacang merah, segar;Kacang, Biji, Bean;Tunggal/Single;tidak_dibatasi
+CR028;Kacang mete/biji jambu monyet, segar;Kacang, Biji, Bean;Tunggal/Single;tidak_dibatasi
+CR029;Kacang panjang, biji, kering;Kacang, Biji, Bean;Tunggal/Single;tidak_dibatasi
+CR030;Kacang tanah sangan;Kacang, Biji, Bean;Tunggal/Single;tidak_dibatasi
+CR031;Kacang tanah sangan tangan selaput;Kacang, Biji, Bean;Tunggal/Single;tidak_dibatasi
+CR032;Kacang tanah, kering;Kacang, Biji, Bean;Tunggal/Single;tidak_dibatasi
+CR033;Kacang tolo / tunggak, kering;Kacang, Biji, Bean;Tunggal/Single;tidak_dibatasi
+CR034;Kacang tunis, kering;Kacang, Biji, Bean;Tunggal/Single;tidak_dibatasi
+CR035;Kacang uci, kering;Kacang, Biji, Bean;Tunggal/Single;tidak_dibatasi
+CR036;Kacang urei, kering;Kacang, Biji, Bean;Tunggal/Single;tidak_dibatasi
+CR037;Kenari banda, kering;Kacang, Biji, Bean;Tunggal/Single;tidak_dibatasi
+CR038;Kenari, kering;Kacang, Biji, Bean;Tunggal/Single;tidak_dibatasi
+CR039;Komak polong, segar;Kacang, Biji, Bean;Tunggal/Single;tidak_dibatasi
+CR040;Koro andong, kering;Kacang, Biji, Bean;Tunggal/Single;tidak_dibatasi
+CR041;Koro benguk, biji, kering;Kacang, Biji, Bean;Tunggal/Single;tidak_dibatasi
+CR042;Koro kerupuk, biji, segar;Kacang, Biji, Bean;Tunggal/Single;tidak_dibatasi
+CR043;Koro loke, biji, segar;Kacang, Biji, Bean;Tunggal/Single;tidak_dibatasi
+CR044;Koro roay, kering;Kacang, Biji, Bean;Tunggal/Single;tidak_dibatasi
+CR045;Koro wedus, biji, kering;Kacang, Biji, Bean;Tunggal/Single;tidak_dibatasi
+CR046;Lamtoro biji, muda, segar;Kacang, Biji, Bean;Tunggal/Single;tidak_dibatasi
+CR047;Lamtoro biji, tua, segar;Kacang, Biji, Bean;Tunggal/Single;tidak_dibatasi
+CR048;Lamtoro var, gung tanpa kulit;Kacang, Biji, Bean;Tunggal/Single;tidak_dibatasi
+CR049;Lamtoro var, lokal dengan kulit;Kacang, Biji, Bean;Tunggal/Single;tidak_dibatasi
+CR050;Nangka, biji, segar;Kacang, Biji, Bean;Tunggal/Single;buah_tinggi_gula
+CR051;Saga merah terkupas, mentah;Kacang, Biji, Bean;Tunggal/Single;tidak_dibatasi
+CR052;Wijen, mentah;Kacang, Biji, Bean;Tunggal/Single;tidak_dibatasi
+DR001;Akar tonjong, segar;Sayuran;Tunggal/Single;tidak_dibatasi
+DR002;Ale,toge, segar;Sayuran;Tunggal/Single;tidak_dibatasi
+DR003;Andaliman, segar;Sayuran;Tunggal/Single;tidak_dibatasi
+DR004;Andewi, segar;Sayuran;Tunggal/Single;tidak_dibatasi
+DR005;Bakung, segar;Sayuran;Tunggal/Single;tidak_dibatasi
+DR006;Baligo, segar;Sayuran;Tunggal/Single;tidak_dibatasi
+DR007;Bawang bombay, segar;Sayuran;Tunggal/Single;tidak_dibatasi
+DR008;Bayam, segar;Sayuran;Tunggal/Single;tidak_dibatasi
+DR009;Bayam merah, segar;Sayuran;Tunggal/Single;tidak_dibatasi
+DR010;Bit, segar;Sayuran;Tunggal/Single;tidak_dibatasi
+DR011;Buah kelor;Sayuran;Tunggal/Single;tidak_dibatasi
+DR012;Buah merah;Sayuran;Tunggal/Single;tidak_dibatasi
+DR013;Buncis, segar;Sayuran;Tunggal/Single;tidak_dibatasi
+DR014;Bunga pepaya, segar;Sayuran;Tunggal/Single;tidak_dibatasi
+DR015;Bunga turi, segar;Sayuran;Tunggal/Single;tidak_dibatasi
+DR016;Caisin, segar;Sayuran;Tunggal/Single;tidak_dibatasi
+DR017;Daun bangun-bangun, segar;Sayuran;Tunggal/Single;tidak_dibatasi
+DR018;Daun bawang merah, segar;Sayuran;Tunggal/Single;tidak_dibatasi
+DR019;Daun bebuas, segar;Sayuran;Tunggal/Single;tidak_dibatasi
+DR020;Daun belem, segar;Sayuran;Tunggal/Single;tidak_dibatasi
+DR021;Daun bluntas, segar;Sayuran;Tunggal/Single;tidak_dibatasi
+DR022;Daun gandaria, segar;Sayuran;Tunggal/Single;tidak_dibatasi
+DR023;Daun gedi besar, segar;Sayuran;Tunggal/Single;tidak_dibatasi
+DR024;Daun gedi kecil, segar;Sayuran;Tunggal/Single;tidak_dibatasi
+DR025;Daun gelang, segar;Sayuran;Tunggal/Single;tidak_dibatasi
+DR026;Daun gunda bali, segar;Sayuran;Tunggal/Single;tidak_dibatasi
+DR027;Daun gunda serang, segar;Sayuran;Tunggal/Single;tidak_dibatasi
+DR028;Daun jambu mete muda, segar;Sayuran;Tunggal/Single;tidak_dibatasi
+DR029;Daun jampang, segar;Sayuran;Tunggal/Single;tidak_dibatasi
+DR030;Daun jawaw seluang, segar;Sayuran;Tunggal/Single;tidak_dibatasi
+DR031;Daun jonghe, segar;Sayuran;Tunggal/Single;tidak_dibatasi
+DR032;Daun kacang ma, segar;Sayuran;Tunggal/Single;tidak_dibatasi
+DR033;Daun kacang panjang, segar;Sayuran;Tunggal/Single;tidak_dibatasi
+DR034;Daun kasbi/singkong karet ,segar;Sayuran;Tunggal/Single;tidak_dibatasi
+DR035;Daun katuk, segar;Sayuran;Tunggal/Single;tidak_dibatasi
+DR036;Daun kecipir, segar;Sayuran;Tunggal/Single;tidak_dibatasi
+DR037;Daun kedondong, segar;Sayuran;Tunggal/Single;tidak_dibatasi
+DR038;Daun kelor, segar;Sayuran;Tunggal/Single;tidak_dibatasi
+DR039;Daun kemang, segar;Sayuran;Tunggal/Single;tidak_dibatasi
+DR040;Daun kenikir, segar;Sayuran;Tunggal/Single;tidak_dibatasi
+DR041;Daun kesum, segar;Sayuran;Tunggal/Single;tidak_dibatasi
+DR042;Daun kol sawi, segar;Sayuran;Tunggal/Single;tidak_dibatasi
+DR043;Daun koro, segar;Sayuran;Tunggal/Single;tidak_dibatasi
+DR044;Daun kubis, segar;Sayuran;Tunggal/Single;tidak_dibatasi
+DR045;Daun kumak, segar;Sayuran;Tunggal/Single;tidak_dibatasi
+DR046;Daun labu siam, segar;Sayuran;Tunggal/Single;tidak_dibatasi
+DR047;Daun labu waluh/kuning, segar;Sayuran;Tunggal/Single;tidak_dibatasi
+DR048;Daun lamtoro, segar;Sayuran;Tunggal/Single;tidak_dibatasi
+DR049;Daun leilem, segar;Sayuran;Tunggal/Single;tidak_dibatasi
+DR050;Daun leunca, segar;Sayuran;Tunggal/Single;tidak_dibatasi
+DR051;Daun lobak, segar;Sayuran;Tunggal/Single;tidak_dibatasi
+DR052;Daun lompong talas, segar;Sayuran;Tunggal/Single;tidak_dibatasi
+DR053;Daun mangkokan, segar;Sayuran;Tunggal/Single;tidak_dibatasi
+DR054;Daun matel ambon, segar;Sayuran;Tunggal/Single;tidak_dibatasi
+DR055;Daun melinjo, segar;Sayuran;Tunggal/Single;tidak_dibatasi
+DR056;Daun mengkudu, segar;Sayuran;Tunggal/Single;tidak_dibatasi
+DR057;Daun ndusuk, segar;Sayuran;Tunggal/Single;tidak_dibatasi
+DR058;Daun oyong, segar;Sayuran;Tunggal/Single;tidak_dibatasi
+DR059;Daun pakis, segar;Sayuran;Tunggal/Single;tidak_dibatasi
+DR060;Daun pakis longgiho, segar;Sayuran;Tunggal/Single;tidak_dibatasi
+DR061;Daun pakis wambateu, segar;Sayuran;Tunggal/Single;tidak_dibatasi
+DR062;Daun paku, segar;Sayuran;Tunggal/Single;tidak_dibatasi
+DR063;Daun pangi,segar;Sayuran;Tunggal/Single;tidak_dibatasi
+DR064;Daun pare, segar;Sayuran;Tunggal/Single;tidak_dibatasi
+DR065;Daun pepaya, segar;Sayuran;Tunggal/Single;tidak_dibatasi
+DR066;Daun pohpohan, segar;Sayuran;Tunggal/Single;tidak_dibatasi
+DR067;Daun selasih, segar;Sayuran;Tunggal/Single;tidak_dibatasi
+DR068;Daun semanggi, segar;Sayuran;Tunggal/Single;tidak_dibatasi
+DR069;Daun simpur, segar;Sayuran;Tunggal/Single;tidak_dibatasi
+DR070;Daun singkil, segar;Sayuran;Tunggal/Single;tidak_dibatasi
+DR071;Daun singkong, segar;Sayuran;Tunggal/Single;tidak_dibatasi
+DR072;Daun singkong ambon, segar;Sayuran;Tunggal/Single;tidak_dibatasi
+DR073;Daun singkong ampenan, segar;Sayuran;Tunggal/Single;tidak_dibatasi
+DR074;Daun singkong kopang, segar;Sayuran;Tunggal/Single;tidak_dibatasi
+DR075;Daun sintrong, segar;Sayuran;Tunggal/Single;tidak_dibatasi
+DR076;Daun talas, segar;Sayuran;Tunggal/Single;tidak_dibatasi
+DR077;Daun tespong, segar;Sayuran;Tunggal/Single;tidak_dibatasi
+DR078;Daun ubi kuning, segar;Sayuran;Tunggal/Single;tidak_dibatasi
+DR079;Daun ubi merah, segar;Sayuran;Tunggal/Single;tidak_dibatasi
+DR080;Daun ubi putih, segar;Sayuran;Tunggal/Single;tidak_dibatasi
+DR081;Daun ubi tinta, segar;Sayuran;Tunggal/Single;tidak_dibatasi
+DR082;Eceng, segar;Sayuran;Tunggal/Single;tidak_dibatasi
+DR083;Gambas (oyong), segar;Sayuran;Tunggal/Single;tidak_dibatasi
+DR084;Genjer, segar;Sayuran;Tunggal/Single;tidak_dibatasi
+DR085;Jagung muda / semi, segar;Sayuran;Tunggal/Single;tidak_dibatasi
+DR086;Jamur encik;Sayuran;Tunggal/Single;tidak_dibatasi
+DR087;Jamur kuping, kering;Sayuran;Tunggal/Single;tidak_dibatasi
+DR088;Jamur kuping, segar;Sayuran;Tunggal/Single;tidak_dibatasi
+DR089;Jamur merang, segar;Sayuran;Tunggal/Single;tidak_dibatasi
+DR090;Jamur tiram, segar;Sayuran;Tunggal/Single;tidak_dibatasi
+DR091;Jamur sagu;Sayuran;Tunggal/Single;tidak_dibatasi
+DR092;Jantung pisang, segar;Sayuran;Tunggal/Single;tidak_dibatasi
+DR093;Jengkol, segar;Sayuran;Tunggal/Single;tidak_dibatasi
+DR094;Jotang, segar;Sayuran;Tunggal/Single;tidak_dibatasi
+DR095;Kabau, segar;Sayuran;Tunggal/Single;tidak_dibatasi
+DR096;Kacang mekah, polong, segar;Sayuran;Tunggal/Single;tidak_dibatasi
+DR097;Kacang panjang, segar;Sayuran;Tunggal/Single;tidak_dibatasi
+DR098;Kacang ranti polong;Sayuran;Tunggal/Single;tidak_dibatasi
+DR099;Kalakai, segar;Sayuran;Tunggal/Single;tidak_dibatasi
+DR100;Kangkung, segar;Sayuran;Tunggal/Single;tidak_dibatasi
+DR101;Kangkung tondano;Sayuran;Tunggal/Single;tidak_dibatasi
+DR102;Kapri muda, segar;Sayuran;Tunggal/Single;tidak_dibatasi
+DR103;Karawila;Sayuran;Tunggal/Single;tidak_dibatasi
+DR104;Kecipir muda, segar;Sayuran;Tunggal/Single;tidak_dibatasi
+DR105;Kecombrang, segar;Sayuran;Tunggal/Single;tidak_dibatasi
+DR106;Kelawi,kluwih, segar;Sayuran;Tunggal/Single;tidak_dibatasi
+DR107;Kembang turi, segar;Sayuran;Tunggal/Single;tidak_dibatasi
+DR108;Kerokot, segar;Sayuran;Tunggal/Single;tidak_dibatasi
+DR109;Ketimun, segar;Sayuran;Tunggal/Single;tidak_dibatasi
+DR110;Ketimun krai, segar;Sayuran;Tunggal/Single;tidak_dibatasi
+DR111;Ketimun madura, segar;Sayuran;Tunggal/Single;tidak_dibatasi
+DR112;Komak, segar;Sayuran;Tunggal/Single;tidak_dibatasi
+DR113;Kool kembang;Sayuran;Tunggal/Single;tidak_dibatasi
+DR114;Kool merah,kool putih;Sayuran;Tunggal/Single;tidak_dibatasi
+DR115;Koro kerupuk, polong;Sayuran;Tunggal/Single;tidak_dibatasi
+DR116;Koro wedus, polong;Sayuran;Tunggal/Single;tidak_dibatasi
+DR117;Kucai, segar;Sayuran;Tunggal/Single;tidak_dibatasi
+DR118;Kucai muda (Lokio), segar;Sayuran;Tunggal/Single;tidak_dibatasi
+DR119;Kulit melinjo;Sayuran;Tunggal/Single;tidak_dibatasi
+DR120;Kundur, segar;Sayuran;Tunggal/Single;tidak_dibatasi
+DR121;Labu air, segar;Sayuran;Tunggal/Single;tidak_dibatasi
+DR122;Labu kuning, segar;Sayuran;Tunggal/Single;tidak_dibatasi
+DR123;Labu siam, segar;Sayuran;Tunggal/Single;tidak_dibatasi
+DR124;Labu waluh, segar;Sayuran;Tunggal/Single;tidak_dibatasi
+DR125;Lantar, segar;Sayuran;Tunggal/Single;tidak_dibatasi
+DR126;Lobak, segar;Sayuran;Tunggal/Single;tidak_dibatasi
+DR127;Lumai/Leunca, segar;Sayuran;Tunggal/Single;tidak_dibatasi
+DR128;Melinjo, segar;Sayuran;Tunggal/Single;tidak_dibatasi
+DR129;Mostarda metan -sawi;Sayuran;Tunggal/Single;tidak_dibatasi
+DR130;Nangka muda, segar;Sayuran;Tunggal/Single;tidak_dibatasi
+DR131;Paria putih, segar;Sayuran;Tunggal/Single;tidak_dibatasi
+DR132;Pepare ular, segar;Sayuran;Tunggal/Single;tidak_dibatasi
+DR133;Pepaya muda, segar;Sayuran;Tunggal/Single;tidak_dibatasi
+DR134;Petai, segar;Sayuran;Tunggal/Single;tidak_dibatasi
+DR135;Peterseli, segar;Sayuran;Tunggal/Single;tidak_dibatasi
+DR136;Pucuk lumai/daun leunca, segar;Sayuran;Tunggal/Single;tidak_dibatasi
+DR137;Putri malu, segar;Sayuran;Tunggal/Single;tidak_dibatasi
+DR138;Rebung, segar;Sayuran;Tunggal/Single;tidak_dibatasi
+DR139;Rimbang, segar;Sayuran;Tunggal/Single;tidak_dibatasi
+DR140;Rumput laut;Sayuran;Tunggal/Single;tidak_dibatasi
+DR141;Sawi, segar;Sayuran;Tunggal/Single;tidak_dibatasi
+DR142;Sawi putih / pecai, segar;Sayuran;Tunggal/Single;tidak_dibatasi
+DR143;Sawi taiwan, segar;Sayuran;Tunggal/Single;tidak_dibatasi
+DR144;Sawi tanah, segar;Sayuran;Tunggal/Single;tidak_dibatasi
+DR145;Selada, segar;Sayuran;Tunggal/Single;tidak_dibatasi
+DR146;Selada air, segar;Sayuran;Tunggal/Single;tidak_dibatasi
+DR147;Seledri, segar;Sayuran;Tunggal/Single;tidak_dibatasi
+DR148;Taoge, segar;Sayuran;Tunggal/Single;tidak_dibatasi
+DR149;Taoge kacang kedelai, segar;Sayuran;Tunggal/Single;tidak_dibatasi
+DR150;Taoge kacang tunggak, segar;Sayuran;Tunggal/Single;tidak_dibatasi
+DR151;Tebu terubuk (lilin), segar;Sayuran;Tunggal/Single;tidak_dibatasi
+DR152;Tekokak, segar;Sayuran;Tunggal/Single;tidak_dibatasi
+DR153;Tekokak, kering;Sayuran;Tunggal/Single;tidak_dibatasi
+DR154;Terong, segar;Sayuran;Tunggal/Single;tidak_dibatasi
+DR155;Terong asam, segar;Sayuran;Tunggal/Single;tidak_dibatasi
+DR156;Terung belanda, segar;Sayuran;Tunggal/Single;tidak_dibatasi
+DR157;Terung bengkulu, segar;Sayuran;Tunggal/Single;tidak_dibatasi
+DR158;Terong hintalo, segar;Sayuran;Tunggal/Single;tidak_dibatasi
+DR159;Terung panjang;Sayuran;Tunggal/Single;tidak_dibatasi
+DR160;Tomat, air (sari), segar;Sayuran;Tunggal/Single;tidak_dibatasi
+DR161;Tomat merah, segar;Sayuran;Tunggal/Single;tidak_dibatasi
+DR162;Tomat muda, segar;Sayuran;Tunggal/Single;tidak_dibatasi
+DR163;Uceng/ bunga melinjo, segar;Sayuran;Tunggal/Single;tidak_dibatasi
+DR164;Umbut kelapa, segar;Sayuran;Tunggal/Single;tidak_dibatasi
+DR165;Umbut rotan;Sayuran;Tunggal/Single;tidak_dibatasi
+DR166;Wortel, segar;Sayuran;Tunggal/Single;tidak_dibatasi
+ER001;Alpukat, segar;Buah;Tunggal/Single;buah_tinggi_gula
+ER002;Anggur hutan, segar;Buah;Tunggal/Single;buah_tinggi_gula
+ER003;Apel malang, segar;Buah;Tunggal/Single;tidak_dibatasi
+ER004;Apel, segar;Buah;Tunggal/Single;tidak_dibatasi
+ER005;Arbai, segar;Buah;Tunggal/Single;tidak_dibatasi
+ER006;Belimbing, segar;Buah;Tunggal/Single;tidak_dibatasi
+ER007;Biwah, segar;Buah;Tunggal/Single;tidak_dibatasi
+ER008;Buah atung, segar;Buah;Tunggal/Single;tidak_dibatasi
+ER009;Buah kelenting, segar;Buah;Tunggal/Single;tidak_dibatasi
+ER010;Buah kom, segar;Buah;Tunggal/Single;tidak_dibatasi
+ER011;Buah mentega (Bisbul), segar;Buah;Tunggal/Single;tidak_dibatasi
+ER012;Buah Naga Merah, segar;Buah;Tunggal/Single;tidak_dibatasi
+ER013;Buah Naga Putih, segar;Buah;Tunggal/Single;tidak_dibatasi
+ER014;Buah negri, segar;Buah;Tunggal/Single;tidak_dibatasi
+ER015;Buah nona, segar;Buah;Tunggal/Single;tidak_dibatasi
+ER016;Buah rotan, segar;Buah;Tunggal/Single;tidak_dibatasi
+ER017;Buah rukam, segar;Buah;Tunggal/Single;tidak_dibatasi
+ER018;Buah ruruhi, segar;Buah;Tunggal/Single;tidak_dibatasi
+ER019;Buah tuppa, segar;Buah;Tunggal/Single;tidak_dibatasi
+ER020;Carica papaya, segar;Buah;Tunggal/Single;tidak_dibatasi
+ER021;Cempedak, segar;Buah;Tunggal/Single;tidak_dibatasi
+ER022;Duku, segar;Buah;Tunggal/Single;tidak_dibatasi
+ER023;Durian, segar;Buah;Tunggal/Single;buah_tinggi_gula
+ER024;Duwet, segar;Buah;Tunggal/Single;tidak_dibatasi
+ER025;Embacang, segar;Buah;Tunggal/Single;tidak_dibatasi
+ER026;Encung asam, segar;Buah;Tunggal/Single;tidak_dibatasi
+ER027;Erbis, segar;Buah;Tunggal/Single;tidak_dibatasi
+ER028;Gandaria masak;Buah;Tunggal/Single;tidak_dibatasi
+ER029;Gatep, segar;Buah;Tunggal/Single;tidak_dibatasi
+ER030;Jambu air, segar;Buah;Tunggal/Single;tidak_dibatasi
+ER031;Jambu biji;Buah;Tunggal/Single;tidak_dibatasi
+ER032;Jambu putih tdk berbiji;Buah;Tunggal/Single;tidak_dibatasi
+ER033;Jambu bol, segar;Buah;Tunggal/Single;tidak_dibatasi
+ER034;Jambu monyet, segar;Buah;Tunggal/Single;tidak_dibatasi
+ER035;Jeruk bali, segar;Buah;Tunggal/Single;tidak_dibatasi
+ER036;Jeruk banjar, segar;Buah;Tunggal/Single;tidak_dibatasi
+ER037;Jeruk garut-keprok;Buah;Tunggal/Single;tidak_dibatasi
+ER038;Jeruk Kalamansi, segar;Buah;Tunggal/Single;tidak_dibatasi
+ER039;Jeruk manis, segar;Buah;Tunggal/Single;tidak_dibatasi
+ER040;Jeruk nipis, segar;Buah;Tunggal/Single;tidak_dibatasi
+ER041;Jeruk ragi, segar;Buah;Tunggal/Single;tidak_dibatasi
+ER042;Kawista, segar;Buah;Tunggal/Single;tidak_dibatasi
+ER043;Kedondong masak, segar;Buah;Tunggal/Single;tidak_dibatasi
+ER044;Kedondong, segar;Buah;Tunggal/Single;tidak_dibatasi
+ER045;Kelapa hutan, kering;Buah;Tunggal/Single;tidak_dibatasi
+ER046;Kelapa muda, daging, segar;Buah;Tunggal/Single;tidak_dibatasi
+ER047;Kemang, segar;Buah;Tunggal/Single;tidak_dibatasi
+ER048;Kesemek, segar;Buah;Tunggal/Single;tidak_dibatasi
+ER049;Kokosan, segar;Buah;Tunggal/Single;tidak_dibatasi
+ER050;Kranji, segar;Buah;Tunggal/Single;tidak_dibatasi
+ER051;Langsat, segar;Buah;Tunggal/Single;tidak_dibatasi
+ER052;Lemon, segar;Buah;Tunggal/Single;tidak_dibatasi
+ER053;Lontar, segar;Buah;Tunggal/Single;tidak_dibatasi
+ER054;Mangga, segar;Buah;Tunggal/Single;buah_tinggi_gula
+ER055;Mangga benggala, segar;Buah;Tunggal/Single;buah_tinggi_gula
+ER056;Mangga gedung, segar;Buah;Tunggal/Single;buah_tinggi_gula
+ER057;Mangga golek, segar;Buah;Tunggal/Single;buah_tinggi_gula
+ER058;Mangga harumanis, segar;Buah;Tunggal/Single;buah_tinggi_gula
+ER059;Mangga indramayu, segar;Buah;Tunggal/Single;buah_tinggi_gula
+ER060;Mangga kopek, segar;Buah;Tunggal/Single;buah_tinggi_gula
+ER061;Mangga kwini, segar;Buah;Tunggal/Single;buah_tinggi_gula
+ER062;Mangga manalagi, segar;Buah;Tunggal/Single;buah_tinggi_gula
+ER063;Mangga muda, segar;Buah;Tunggal/Single;buah_tinggi_gula
+ER064;Manggis, segar;Buah;Tunggal/Single;tidak_dibatasi
+ER065;Markisa, segar;Buah;Tunggal/Single;tidak_dibatasi
+ER066;Matoa, segar;Buah;Tunggal/Single;tidak_dibatasi
+ER067;Melon, segar;Buah;Tunggal/Single;tidak_dibatasi
+ER068;Menteng, segar;Buah;Tunggal/Single;tidak_dibatasi
+ER069;Nanas palembang, segar;Buah;Tunggal/Single;buah_tinggi_gula
+ER070;Nanas, segar;Buah;Tunggal/Single;buah_tinggi_gula
+ER071;Nangka masak pohon, segar;Buah;Tunggal/Single;buah_tinggi_gula
+ER072;Pala, daging, segar;Buah;Tunggal/Single;tidak_dibatasi
+ER073;Pepaya, segar;Buah;Tunggal/Single;tidak_dibatasi
+ER074;Pisang ambon, segar;Buah;Tunggal/Single;buah_tinggi_gula
+ER075;Pisang angleng (pisang ampyang), segar;Buah;Tunggal/Single;buah_tinggi_gula
+ER076;Pisang ayam, segar;Buah;Tunggal/Single;buah_tinggi_gula
+ER077;Pisang gapi, segar;Buah;Tunggal/Single;buah_tinggi_gula
+ER078;Pisang goroho, segar;Buah;Tunggal/Single;buah_tinggi_gula
+ER079;Pisang hijau, segar;Buah;Tunggal/Single;buah_tinggi_gula
+ER080;Pisang kayu, segar;Buah;Tunggal/Single;buah_tinggi_gula
+ER081;Pisang kepok, segar;Buah;Tunggal/Single;buah_tinggi_gula
+ER082;Pisang ketip, segar;Buah;Tunggal/Single;buah_tinggi_gula
+ER083;Pisang kidang, segar;Buah;Tunggal/Single;buah_tinggi_gula
+ER084;Pisang lampung, segar;Buah;Tunggal/Single;buah_tinggi_gula
+ER085;Pisang mas bali ampenan, segar;Buah;Tunggal/Single;buah_tinggi_gula
+ER086;Pisang mas bali kopang, segar;Buah;Tunggal/Single;buah_tinggi_gula
+ER087;Pisang mas, segar;Buah;Tunggal/Single;buah_tinggi_gula
+ER088;Pisang raja sereh, segar;Buah;Tunggal/Single;buah_tinggi_gula
+ER089;Pisang raja, segar;Buah;Tunggal/Single;buah_tinggi_gula
+ER090;Pisang rotan, segar;Buah;Tunggal/Single;buah_tinggi_gula
+ER091;Pisang talas, segar;Buah;Tunggal/Single;buah_tinggi_gula
+ER092;Pisang tujuh bulan;Buah;Tunggal/Single;buah_tinggi_gula
+ER093;Pisang ua, segar;Buah;Tunggal/Single;buah_tinggi_gula
+ER094;Pisang uli, segar;Buah;Tunggal/Single;buah_tinggi_gula
+ER095;Purut, segar;Buah;Tunggal/Single;tidak_dibatasi
+ER096;Rambutan binjai, segar;Buah;Tunggal/Single;tidak_dibatasi
+ER097;Rambutan, segar;Buah;Tunggal/Single;tidak_dibatasi
+ER098;Salak bali, segar;Buah;Tunggal/Single;tidak_dibatasi
+ER099;Salak medan, segar;Buah;Tunggal/Single;tidak_dibatasi
+ER100;Salak pondoh, segar;Buah;Tunggal/Single;tidak_dibatasi
+ER101;Salak, segar;Buah;Tunggal/Single;tidak_dibatasi
+ER102;Sawo duren, segar;Buah;Tunggal/Single;buah_tinggi_gula
+ER103;Sawo kecik, segar;Buah;Tunggal/Single;buah_tinggi_gula
+ER104;Sawo Manila, segar;Buah;Tunggal/Single;buah_tinggi_gula
+ER105;Semangka, segar;Buah;Tunggal/Single;buah_tinggi_gula
+ER106;Sirsak, segar;Buah;Tunggal/Single;buah_tinggi_gula
+ER107;Sowa, segar;Buah;Tunggal/Single;tidak_dibatasi
+ER108;Srikaya, segar;Buah;Tunggal/Single;tidak_dibatasi
+ER109;Sukun muda, segar;Buah;Tunggal/Single;tidak_dibatasi
+ER110;Sukun tua, segar;Buah;Tunggal/Single;tidak_dibatasi
+ER111;Vigus, segar;Buah;Tunggal/Single;tidak_dibatasi
+ER112;Wani, segar;Buah;Tunggal/Single;tidak_dibatasi
+FR001;Anak sapi, daging, gemuk, segar;Daging, Unggas;Tunggal/Single;tidak_dibatasi
+FR002;Anak sapi, daging, kurus, segar;Daging, Unggas;Tunggal/Single;tidak_dibatasi
+FR003;Anak sapi, daging, sedang, segar;Daging, Unggas;Tunggal/Single;tidak_dibatasi
+FR004;Angsa, daging, segar;Daging, Unggas;Tunggal/Single;tidak_dibatasi
+FR005;Ayam, daging, segar;Daging, Unggas;Tunggal/Single;tidak_dibatasi
+FR006;Ayam, dideh/darah, segar;Daging, Unggas;Tunggal/Single;tidak_dibatasi
+FR007;Ayam, hati, segar;Daging, Unggas;Tunggal/Single;hewani_olahan
+FR008;Babi, daging, gemuk,segar;Daging, Unggas;Tunggal/Single;tidak_dibatasi
+FR009;Babi, daging, kurus, segar;Daging, Unggas;Tunggal/Single;tidak_dibatasi
+FR010;Babi, ginjal, segar;Daging, Unggas;Tunggal/Single;tidak_dibatasi
+FR011;Babi, hati, segar;Daging, Unggas;Tunggal/Single;hewani_olahan
+FR012;Bebek (itik), daging, segar;Daging, Unggas;Tunggal/Single;tidak_dibatasi
+FR013;Bebek alabio, daging, segar;Daging, Unggas;Tunggal/Single;tidak_dibatasi
+FR014;Belibis, daging, segar;Daging, Unggas;Tunggal/Single;tidak_dibatasi
+FR015;Burung, sarang, segar;Daging, Unggas;Tunggal/Single;tidak_dibatasi
+FR016;Domba, daging, gemuk segar;Daging, Unggas;Tunggal/Single;tidak_dibatasi
+FR017;Domba, daging, kurus, segar;Daging, Unggas;Tunggal/Single;tidak_dibatasi
+FR018;Domba, ginjal, segar;Daging, Unggas;Tunggal/Single;tidak_dibatasi
+FR019;Kambing, daging, segar;Daging, Unggas;Tunggal/Single;tidak_dibatasi
+FR020;Kelinci, daging, segar;Daging, Unggas;Tunggal/Single;tidak_dibatasi
+FR021;Kerbau, daging, segar;Daging, Unggas;Tunggal/Single;tidak_dibatasi
+FR022;Kuda, daging, segar;Daging, Unggas;Tunggal/Single;tidak_dibatasi
+FR023;Sapi, babat, segar;Daging, Unggas;Tunggal/Single;hewani_olahan
+FR024;Sapi, daging, gemuk, segar;Daging, Unggas;Tunggal/Single;tidak_dibatasi
+FR025;Sapi, daging, kurus, segar;Daging, Unggas;Tunggal/Single;tidak_dibatasi
+FR026;Sapi, daging, lemak sedang, segar;Daging, Unggas;Tunggal/Single;tidak_dibatasi
+FR027;Sapi, daleman, segar;Daging, Unggas;Tunggal/Single;tidak_dibatasi
+FR028;Sapi, dideh/darah;Daging, Unggas;Tunggal/Single;tidak_dibatasi
+FR029;Sapi, ginjal, segar;Daging, Unggas;Tunggal/Single;tidak_dibatasi
+FR030;Sapi, keleponan, segar;Daging, Unggas;Tunggal/Single;tidak_dibatasi
+FR031;Sapi, liver, segar;Daging, Unggas;Tunggal/Single;tidak_dibatasi
+FR032;Sapi, otak, segar;Daging, Unggas;Tunggal/Single;hewani_olahan
+FR033;Sapi, usus, segar;Daging, Unggas;Tunggal/Single;hewani_olahan
+FR034;Ulat sagu segar;Daging, Unggas;Tunggal/Single;tidak_dibatasi
+GR001;Belut, segar;Ikan, Kerang, Udang;Tunggal/Single;tidak_dibatasi
+GR002;Belut,laut, segar;Ikan, Kerang, Udang;Tunggal/Single;tidak_dibatasi
+GR003;Cumi-cumi, segar;Ikan, Kerang, Udang;Tunggal/Single;tidak_dibatasi
+GR004;Ikan bader, segar;Ikan, Kerang, Udang;Tunggal/Single;tidak_dibatasi
+GR005;Ikan balong, segar;Ikan, Kerang, Udang;Tunggal/Single;tidak_dibatasi
+GR006;Ikan bambangan, segar;Ikan, Kerang, Udang;Tunggal/Single;tidak_dibatasi
+GR007;Ikan bandeng, segar;Ikan, Kerang, Udang;Tunggal/Single;tidak_dibatasi
+GR008;Ikan banjar, segar;Ikan, Kerang, Udang;Tunggal/Single;tidak_dibatasi
+GR009;Ikan baronang, segar;Ikan, Kerang, Udang;Tunggal/Single;tidak_dibatasi
+GR010;Ikan batung, segar;Ikan, Kerang, Udang;Tunggal/Single;tidak_dibatasi
+GR011;Ikan baung, segar;Ikan, Kerang, Udang;Tunggal/Single;tidak_dibatasi
+GR012;Ikan bawal, segar;Ikan, Kerang, Udang;Tunggal/Single;tidak_dibatasi
+GR013;Ikan Belida, segar;Ikan, Kerang, Udang;Tunggal/Single;tidak_dibatasi
+GR014;Ikan beunteur, segar;Ikan, Kerang, Udang;Tunggal/Single;tidak_dibatasi
+GR015;Ikan biawan, segar;Ikan, Kerang, Udang;Tunggal/Single;tidak_dibatasi
+GR016;Ikan bili, segar;Ikan, Kerang, Udang;Tunggal/Single;tidak_dibatasi
+GR017;Ikan bubara, segar;Ikan, Kerang, Udang;Tunggal/Single;tidak_dibatasi
+GR018;Ikan bulan-bulan, segar;Ikan, Kerang, Udang;Tunggal/Single;tidak_dibatasi
+GR019;Ikan cakalang, segar;Ikan, Kerang, Udang;Tunggal/Single;tidak_dibatasi
+GR020;Ikan cakalang, hati, segar;Ikan, Kerang, Udang;Tunggal/Single;hewani_olahan
+GR021;Ikan cakalang, jantung, segar;Ikan, Kerang, Udang;Tunggal/Single;tidak_dibatasi
+GR022;Ikan cakalang, perut, segar;Ikan, Kerang, Udang;Tunggal/Single;tidak_dibatasi
+GR023;Ikan daun, segar;Ikan, Kerang, Udang;Tunggal/Single;tidak_dibatasi
+GR024;Ikan ekor kuning, segar;Ikan, Kerang, Udang;Tunggal/Single;tidak_dibatasi
+GR025;Ikan gabus, segar;Ikan, Kerang, Udang;Tunggal/Single;tidak_dibatasi
+GR026;Ikan heu, segar;Ikan, Kerang, Udang;Tunggal/Single;tidak_dibatasi
+GR027;Ikan hitam, segar;Ikan, Kerang, Udang;Tunggal/Single;tidak_dibatasi
+GR028;Ikan hiu, segar;Ikan, Kerang, Udang;Tunggal/Single;tidak_dibatasi
+GR029;Ikan kacangan, segar;Ikan, Kerang, Udang;Tunggal/Single;tidak_dibatasi
+GR030;Ikan kakap, segar;Ikan, Kerang, Udang;Tunggal/Single;tidak_dibatasi
+GR031;Ikan kakatua, segar;Ikan, Kerang, Udang;Tunggal/Single;tidak_dibatasi
+GR032;Ikan kalaban, segar;Ikan, Kerang, Udang;Tunggal/Single;tidak_dibatasi
+GR033;Ikan kamera (kakap merah), segar;Ikan, Kerang, Udang;Tunggal/Single;tidak_dibatasi
+GR034;Ikan kapar, segar;Ikan, Kerang, Udang;Tunggal/Single;tidak_dibatasi
+GR035;Ikan kawalinya, segar;Ikan, Kerang, Udang;Tunggal/Single;tidak_dibatasi
+GR036;Ikan keru-keru, segar;Ikan, Kerang, Udang;Tunggal/Single;tidak_dibatasi
+GR037;Ikan kima, segar;Ikan, Kerang, Udang;Tunggal/Single;tidak_dibatasi
+GR038;Ikan lais, segar;Ikan, Kerang, Udang;Tunggal/Single;tidak_dibatasi
+GR039;Ikan layang, segar;Ikan, Kerang, Udang;Tunggal/Single;tidak_dibatasi
+GR040;Ikan layur, segar;Ikan, Kerang, Udang;Tunggal/Single;tidak_dibatasi
+GR041;Ikan lehoma, segar;Ikan, Kerang, Udang;Tunggal/Single;tidak_dibatasi
+GR042;Ikan lemuru, segar;Ikan, Kerang, Udang;Tunggal/Single;tidak_dibatasi
+GR043;Ikan lidah, segar;Ikan, Kerang, Udang;Tunggal/Single;tidak_dibatasi
+GR044;Ikan malalugis, segar;Ikan, Kerang, Udang;Tunggal/Single;tidak_dibatasi
+GR045;Ikan mamar merah, segar;Ikan, Kerang, Udang;Tunggal/Single;tidak_dibatasi
+GR046;Ikan mas, segar;Ikan, Kerang, Udang;Tunggal/Single;tidak_dibatasi
+GR047;Ikan mayong, segar;Ikan, Kerang, Udang;Tunggal/Single;tidak_dibatasi
+GR048;Ikan mujahir, segar;Ikan, Kerang, Udang;Tunggal/Single;tidak_dibatasi
+GR049;Ikan nasu metti, segar;Ikan, Kerang, Udang;Tunggal/Single;tidak_dibatasi
+GR050;Ikan oci, kembung, segar;Ikan, Kerang, Udang;Tunggal/Single;tidak_dibatasi
+GR051;Ikan paling, segar;Ikan, Kerang, Udang;Tunggal/Single;tidak_dibatasi
+GR052;Ikan papuyu/ betok, segar;Ikan, Kerang, Udang;Tunggal/Single;tidak_dibatasi
+GR053;Ikan patin, segar;Ikan, Kerang, Udang;Tunggal/Single;tidak_dibatasi
+GR054;Ikan pomo, segar;Ikan, Kerang, Udang;Tunggal/Single;tidak_dibatasi
+GR055;Ikan puntin, segar;Ikan, Kerang, Udang;Tunggal/Single;tidak_dibatasi
+GR056;Ikan saluang, segar;Ikan, Kerang, Udang;Tunggal/Single;tidak_dibatasi
+GR057;Ikan sarden, segar;Ikan, Kerang, Udang;Tunggal/Single;hewani_olahan
+GR058;Ikan selar, segar;Ikan, Kerang, Udang;Tunggal/Single;tidak_dibatasi
+GR059;Ikan sepat, segar;Ikan, Kerang, Udang;Tunggal/Single;tidak_dibatasi
+GR060;Ikan sidat, segar;Ikan, Kerang, Udang;Tunggal/Single;tidak_dibatasi
+GR061;Ikan sunu, segar;Ikan, Kerang, Udang;Tunggal/Single;tidak_dibatasi
+GR062;Ikan tahuman, segar;Ikan, Kerang, Udang;Tunggal/Single;tidak_dibatasi
+GR063;Ikan tarmon, segar;Ikan, Kerang, Udang;Tunggal/Single;tidak_dibatasi
+GR064;Ikan telan, segar;Ikan, Kerang, Udang;Tunggal/Single;tidak_dibatasi
+GR065;Ikan tembang, segar;Ikan, Kerang, Udang;Tunggal/Single;tidak_dibatasi
+GR066;Ikan tempahas, segar;Ikan, Kerang, Udang;Tunggal/Single;tidak_dibatasi
+GR067;Ikan terbang, segar;Ikan, Kerang, Udang;Tunggal/Single;tidak_dibatasi
+GR068;Ikan teri, segar;Ikan, Kerang, Udang;Tunggal/Single;tidak_dibatasi
+GR069;Ikan titang, segar;Ikan, Kerang, Udang;Tunggal/Single;tidak_dibatasi
+GR070;Ikan tongkol, segar;Ikan, Kerang, Udang;Tunggal/Single;tidak_dibatasi
+GR071;Ikan turi, segar;Ikan, Kerang, Udang;Tunggal/Single;tidak_dibatasi
+GR072;Keong, segar;Ikan, Kerang, Udang;Tunggal/Single;tidak_dibatasi
+GR073;Kepiting, segar;Ikan, Kerang, Udang;Tunggal/Single;tidak_dibatasi
+GR074;Kerang, segar;Ikan, Kerang, Udang;Tunggal/Single;tidak_dibatasi
+GR075;Kodok, segar;Ikan, Kerang, Udang;Tunggal/Single;tidak_dibatasi
+GR076;Kura-kura, segar;Ikan, Kerang, Udang;Tunggal/Single;tidak_dibatasi
+GR077;Kuro, segar;Ikan, Kerang, Udang;Tunggal/Single;tidak_dibatasi
+GR078;Lokan, segar;Ikan, Kerang, Udang;Tunggal/Single;tidak_dibatasi
+GR079;Rajungan, segar;Ikan, Kerang, Udang;Tunggal/Single;tidak_dibatasi
+GR080;Rebon, udang kecil, segar;Ikan, Kerang, Udang;Tunggal/Single;tidak_dibatasi
+GR081;Rusip;Ikan, Kerang, Udang;Tunggal/Single;tidak_dibatasi
+GR082;Udang galah, segar;Ikan, Kerang, Udang;Tunggal/Single;tidak_dibatasi
+GR083;Udang, besar, segar;Ikan, Kerang, Udang;Tunggal/Single;tidak_dibatasi
+GR084;Udang, segar;Ikan, Kerang, Udang;Tunggal/Single;tidak_dibatasi
+HR001;Telur ayam kampung, segar;Telur;Tunggal/Single;tidak_dibatasi
+HR002;Telur ayam ras, segar;Telur;Tunggal/Single;tidak_dibatasi
+HR003;Telur ayam ras, bagian kuning, segar;Telur;Tunggal/Single;tidak_dibatasi
+HR004;Telur Ayam ras, bagian putih, segar;Telur;Tunggal/Single;tidak_dibatasi
+HR005;Telur bebek alabio, segar;Telur;Tunggal/Single;tidak_dibatasi
+HR006;Telur bebek, bagian  kuning, segar;Telur;Tunggal/Single;tidak_dibatasi
+HR007;Telur bebek, bagian putih, segar;Telur;Tunggal/Single;tidak_dibatasi
+HR008;Telur bebek tambak, segar;Telur;Tunggal/Single;tidak_dibatasi
+HR009;Telur burung maleo, segar;Telur;Tunggal/Single;tidak_dibatasi
+HR010;Telur penyu, segar;Telur;Tunggal/Single;tidak_dibatasi
+HR011;Telur burung puyuh, segar;Telur;Tunggal/Single;tidak_dibatasi
+JR001;Kepala susu - krim, segar;Susu;Tunggal/Single;tidak_dibatasi
+JR002;Susu ibu - ASI;Susu;Tunggal/Single;tidak_dibatasi
+JR003;Susu kambing, segar;Susu;Tunggal/Single;tidak_dibatasi
+JR004;Susu kerbau, segar;Susu;Tunggal/Single;tidak_dibatasi
+JR005;Susu kuda, segar;Susu;Tunggal/Single;tidak_dibatasi
+JR006;Susu sapi, segar;Susu;Tunggal/Single;tidak_dibatasi
+KP001;Margarin;Lemak Dan Minyak;Tunggal/Single;tidak_dibatasi
+KP002;Mentega;Lemak Dan Minyak;Tunggal/Single;tidak_dibatasi
+KP003;Santan (dengan air);Lemak Dan Minyak;Tunggal/Single;bumbu_tinggi_lemak_natrium
+KP004;Santan murni;Lemak Dan Minyak;Tunggal/Single;bumbu_tinggi_lemak_natrium
+KR001;Kelapa setengah tua, daging, segar;Lemak Dan Minyak;Tunggal/Single;tidak_dibatasi
+KR002;Kelapa tua, daging, segar;Lemak Dan Minyak;Tunggal/Single;tidak_dibatasi
+KR003;Lemak babi (lard);Lemak Dan Minyak;Tunggal/Single;tidak_dibatasi
+KR004;Lemak babi (bacon);Lemak Dan Minyak;Tunggal/Single;tidak_dibatasi
+KR005;Lemak ikan;Lemak Dan Minyak;Tunggal/Single;tidak_dibatasi
+KR006;Lemak kerbau (lemak sapi);Lemak Dan Minyak;Tunggal/Single;tidak_dibatasi
+KR007;Minyak hiu, hati;Lemak Dan Minyak;Tunggal/Single;hewani_olahan
+KR008;Minyak ikan;Lemak Dan Minyak;Tunggal/Single;tidak_dibatasi
+KR009;Minyak kacang tanah;Lemak Dan Minyak;Tunggal/Single;tidak_dibatasi
+KR010;Minyak kedelai;Lemak Dan Minyak;Tunggal/Single;tidak_dibatasi
+KR011;Minyak kelapa;Lemak Dan Minyak;Tunggal/Single;tidak_dibatasi
+KR012;Minyak kelapa sawit;Lemak Dan Minyak;Tunggal/Single;tidak_dibatasi
+KR013;Minyak wijen;Lemak Dan Minyak;Tunggal/Single;tidak_dibatasi
+KR014;Minyak zaitun;Lemak Dan Minyak;Tunggal/Single;tidak_dibatasi
+MP001;Coklat manis, batang;Gula, Sirup;Tunggal/Single;gula_manis
+MP002;Coklat pahit,batang;Gula, Sirup;Tunggal/Single;gula_manis
+MP003;Coklat susu, batang;Gula, Sirup;Tunggal/Single;gula_manis
+MP004;Coklat bubuk;Gula, Sirup;Tunggal/Single;gula_manis
+MP005;Gula aren;Gula, Sirup;Tunggal/Single;gula_manis
+MP006;Gula kelapa;Gula, Sirup;Tunggal/Single;gula_manis
+MP007;Gula putih;Gula, Sirup;Tunggal/Single;gula_manis
+MP008;Jam, selai;Gula, Sirup;Tunggal/Single;gula_manis
+MP009;Kopi bubuk instant;Gula, Sirup;Tunggal/Single;tidak_dibatasi
+MP010;Madu;Gula, Sirup;Tunggal/Single;gula_manis
+MP011;Markisa squash;Gula, Sirup;Tunggal/Single;tidak_dibatasi
+MP012;Markisa squash, BD;Gula, Sirup;Tunggal/Single;tidak_dibatasi
+MP013;Melase;Gula, Sirup;Tunggal/Single;tidak_dibatasi
+MP014;Sirup;Gula, Sirup;Tunggal/Single;gula_manis
+MP015;Sirup pirous;Gula, Sirup;Tunggal/Single;gula_manis
+MP016;Teh hijau daun kering;Gula, Sirup;Tunggal/Single;tidak_dibatasi
+MP017;Teh hitam daun kering;Gula, Sirup;Tunggal/Single;tidak_dibatasi
+MP018;Teh melati daun kering;Gula, Sirup;Tunggal/Single;tidak_dibatasi
+NR001;Asam arang coklat, segar;Bumbu;Tunggal/Single;tidak_dibatasi
+NR002;Asam arang merah, segar;Bumbu;Tunggal/Single;tidak_dibatasi
+NR003;Asan kandis, kering;Bumbu;Tunggal/Single;tidak_dibatasi
+NR004;Asam kandis, segar;Bumbu;Tunggal/Single;tidak_dibatasi
+NR005;Asam masak pohon, segar;Bumbu;Tunggal/Single;tidak_dibatasi
+NR006;Asam payak, segar;Bumbu;Tunggal/Single;tidak_dibatasi
+NR007;Bawang merah, segar;Bumbu;Tunggal/Single;tidak_dibatasi
+NR008;Bawang putih, segar;Bumbu;Tunggal/Single;tidak_dibatasi
+NR009;Boros kunci, segar;Bumbu;Tunggal/Single;tidak_dibatasi
+NR010;Boros laja (lengkuas), segar;Bumbu;Tunggal/Single;tidak_dibatasi
+NR011;Cabai gembor merah, segar;Bumbu;Tunggal/Single;tidak_dibatasi
+NR012;Cabai hijau, segar;Bumbu;Tunggal/Single;tidak_dibatasi
+NR013;Cabai merah, kering;Bumbu;Tunggal/Single;tidak_dibatasi
+NR014;Cabai merah, segar;Bumbu;Tunggal/Single;tidak_dibatasi
+NR015;Cabai rawit, segar;Bumbu;Tunggal/Single;tidak_dibatasi
+NR016;Cengkeh, kering;Bumbu;Tunggal/Single;tidak_dibatasi
+NR017;Daun salam, bubuk;Bumbu;Tunggal/Single;tidak_dibatasi
+NR018;Jahe, segar;Bumbu;Tunggal/Single;tidak_dibatasi
+NR019;Kemiri;Bumbu;Tunggal/Single;tidak_dibatasi
+NR020;Ketumbar, kering;Bumbu;Tunggal/Single;tidak_dibatasi
+NR021;Kluwek;Bumbu;Tunggal/Single;tidak_dibatasi
+NR022;Kunyit, segar;Bumbu;Tunggal/Single;tidak_dibatasi
+NR023;Merica, kering;Bumbu;Tunggal/Single;tidak_dibatasi
+NR024;Pala, biji, kering;Bumbu;Tunggal/Single;tidak_dibatasi
+QR001;Kelapa muda, air, segar;Minuman;Tunggal/Single;tidak_dibatasi

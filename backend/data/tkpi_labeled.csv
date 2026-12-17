@@ -1,0 +1,1147 @@
+﻿kode_bahan;nama_bahan;kelompok_pangan;jenis_pangan;energi_kkal;protein_g;lemak_g;karbohidrat_g;serat_g;natrium_mg;kategori_menu;porsi_default_gram;tag_filter;is_complete
+AP001;Nasi;Serealia;Olahan/Produk;180.0;3.0;0.3;39.8;0.2;1.0;makanan_pokok;100;tidak_dibatasi;1
+AP002;Nasi tim;Serealia;Olahan/Produk;120.0;2.4;0.4;26.0;0.5;0.0;makanan_pokok;100;dibatasi;1
+AP003;Nasi beras tapai;Serealia;Olahan/Produk;99.0;1.7;0.3;22.4;0.0;26.0;makanan_pokok;100;dibatasi;1
+AP004;Beras, tepung, mentah;Serealia;Olahan/Produk;353.0;7.0;0.5;80.0;2.4;5.0;;100;tepung_olahan;0
+AP005;Nasi beras merah;Serealia;Olahan/Produk;149.0;2.8;0.4;32.5;0.3;5.0;makanan_pokok;100;tidak_dibatasi;1
+AP006;Bihun;Serealia;Olahan/Produk;348.0;4.7;0.1;82.1;1.2;12.0;makanan_pokok;100;tidak_dibatasi;1
+AP007;Bihun goreng instan;Serealia;Olahan/Produk;381.0;6.1;3.9;80.3;0.0;928.0;makanan_pokok;100;gorengan;1
+AP008;Bihun Jagung;Serealia;Olahan/Produk;354.0;0.5;0.3;87.4;3.0;49.0;makanan_pokok;100;tidak_dibatasi;1
+AP009;Nasi Jagung;Serealia;Olahan/Produk;357.0;8.8;0.5;79.5;6.2;2.0;makanan_pokok;100;tidak_dibatasi;1
+AP010;Jagung muda rebus;Serealia;Olahan/Produk;142.0;5.0;0.7;30.3;0.8;5.0;makanan_pokok;100;tidak_dibatasi;1
+AP011;Jagung kuning, tepung;Serealia;Olahan/Produk;355.0;9.2;3.9;73.7;7.2;11.0;;100;tepung_olahan;0
+AP012;Jagung kuning pipil;Serealia;Olahan/Produk;154.0;3.8;3.5;28.4;0.7;5.0;makanan_pokok;100;tidak_dibatasi;1
+AP013;Jagung, tepung putih;Serealia;Olahan/Produk;355.0;9.2;3.9;73.7;7.2;11.0;;100;tepung_olahan;0
+AP014;Ketupat Ketan;Serealia;Olahan/Produk;212.0;4.0;4.6;38.6;0.2;0.0;makanan_pokok;100;dibatasi;1
+AP015;Ketan hitam;Serealia;Olahan/Produk;181.0;4.0;1.2;37.3;0.3;9.0;makanan_pokok;100;tidak_dibatasi;1
+AP016;Tapai ketan hitam;Serealia;Olahan/Produk;166.0;3.8;1.0;34.4;0.3;5.0;makanan_pokok;100;tidak_dibatasi;1
+AP017;Ketan putih;Serealia;Olahan/Produk;163.0;3.0;0.4;35.7;0.2;8.0;makanan_pokok;100;tidak_dibatasi;1
+AP018;Tapai ketan putih;Serealia;Olahan/Produk;172.0;3.0;0.5;37.5;0.6;1.0;makanan_pokok;100;tidak_dibatasi;1
+AP019;Maizena, tepung;Serealia;Olahan/Produk;341.0;0.3;0.0;85.0;7.0;6.0;;100;tepung_olahan;0
+AP020;Makaroni;Serealia;Olahan/Produk;353.0;8.7;0.4;78.7;4.9;5.0;makanan_pokok;100;tidak_dibatasi;1
+AP021;Mi basah;Serealia;Olahan/Produk;88.0;0.6;3.3;14.0;0.1;63.0;makanan_pokok;100;tidak_dibatasi;1
+AP022;Mi kering;Serealia;Olahan/Produk;339.0;10.0;1.7;6.3;0.4;760.0;makanan_pokok;100;tidak_dibatasi;1
+AP023;Misoa;Serealia;Olahan/Produk;345.0;8.5;2.2;78.0;0.5;3064.0;makanan_pokok;100;dibatasi;1
+AP024;Roti putih;Serealia;Olahan/Produk;248.0;8.0;1.2;50.0;9.1;530.0;makanan_pokok;100;tidak_dibatasi;1
+AP025;Tepung terigu;Serealia;Olahan/Produk;333.0;9.0;1.0;77.2;0.3;2.0;;100;tepung_olahan;0
+AP026;Amparan tatak;Serealia;Olahan/Produk;191.0;1.3;5.5;34.0;0.0;0.0;camilan;100;dibatasi;1
+AP027;Kue apang kukus;Serealia;Olahan/Produk;202.0;3.0;0.3;46.7;0.0;0.0;camilan;100;gula_manis;1
+AP028;Kue apem;Serealia;Olahan/Produk;148.0;2.0;0.5;33.9;0.0;0.0;camilan;100;gula_manis;1
+AP029;Biskuit;Serealia;Olahan/Produk;458.0;6.9;14.4;75.1;2.1;241.0;camilan;100;gula_manis;1
+AP030;Kue bakpia;Serealia;Olahan/Produk;272.0;8.7;6.7;44.1;0.9;0.0;camilan;100;gula_manis;1
+AP031;Bakwan;Serealia;Olahan/Produk;280.0;8.2;10.2;39.0;3.4;0.0;camilan;100;gorengan;1
+AP032;Bantal;Serealia;Olahan/Produk;190.0;3.3;0.3;43.5;3.4;164.0;camilan;100;dibatasi;1
+AP033;Baruasa;Serealia;Olahan/Produk;417.0;6.5;8.2;79.3;0.0;0.0;camilan;100;dibatasi;1
+AP034;Batar daan;Serealia;Olahan/Produk;107.0;2.2;2.2;19.6;0.0;200.0;camilan;100;dibatasi;1
+AP035;Bika ambon;Serealia;Olahan/Produk;199.0;2.1;1.5;44.4;0.3;0.0;camilan;100;tidak_dibatasi;1
+AP036;Bingka;Serealia;Olahan/Produk;273.0;5.3;10.6;39.1;0.0;0.0;camilan;100;dibatasi;1
+AP037;Bobengka;Serealia;Olahan/Produk;225.0;5.3;2.6;45.2;0.0;0.0;camilan;100;dibatasi;1
+AP038;Bolu peca;Serealia;Olahan/Produk;197.0;3.3;4.6;35.6;0.0;0.0;camilan;100;gula_manis;1
+AP039;Brem;Serealia;Olahan/Produk;249.0;3.4;0.4;58.0;0.0;0.0;camilan;100;dibatasi;1
+AP040;Bubur tinotuan;Serealia;Olahan/Produk;156.0;2.3;0.2;15.6;8.2;486.0;makanan_pokok;100;dibatasi;1
+AP041;Cake tape;Serealia;Olahan/Produk;323.0;4.9;11.5;50.1;1.4;0.0;camilan;100;gula_manis;1
+AP042;Cangkuning;Serealia;Olahan/Produk;204.0;2.8;7.5;31.4;0.0;0.0;camilan;100;dibatasi;1
+AP043;Dodol bali;Serealia;Olahan/Produk;298.0;3.7;2.1;65.9;0.4;0.0;camilan;100;gula_manis;1
+AP044;Dodol galamai;Serealia;Olahan/Produk;348.0;0.4;3.8;76.1;0.5;38.0;camilan;100;gula_manis;1
+AP045;Dodol kedondong;Serealia;Olahan/Produk;331.0;1.9;7.6;63.8;1.0;0.0;camilan;100;gula_manis;1
+AP046;Dodol manado;Serealia;Olahan/Produk;373.0;4.3;16.5;51.9;0.4;35.0;camilan;100;gula_manis;1
+AP047;Emping beras;Serealia;Olahan/Produk;403.0;10.6;2.2;85.3;0.2;1.0;camilan;100;dibatasi;1
+AP048;Gemblong;Serealia;Olahan/Produk;274.0;1.7;5.4;55.5;2.2;0.0;camilan;100;dibatasi;1
+AP049;Gendar goreng;Serealia;Olahan/Produk;407.0;6.4;28.2;32.0;0.1;0.0;camilan;100;gorengan;1
+AP050;Intip goreng;Serealia;Olahan/Produk;474.0;7.6;21.6;62.3;1.2;0.0;camilan;100;gorengan;1
+AP051;Jagung gerontol;Serealia;Olahan/Produk;156.0;2.7;1.3;33.3;1.0;0.0;makanan_pokok;100;tidak_dibatasi;1
+AP052;Jagung titi;Serealia;Olahan/Produk;374.0;9.4;2.2;79.1;0.8;0.0;makanan_pokok;100;dibatasi;1
+AP053;Japilus;Serealia;Olahan/Produk;500.0;1.2;25.1;67.3;0.4;0.0;camilan;100;dibatasi;1
+AP054;Kakicak;Serealia;Olahan/Produk;296.0;3.4;15.1;36.7;0.0;0.0;camilan;100;dibatasi;1
+AP055;Kambose;Serealia;Olahan/Produk;164.0;3.0;2.4;32.6;4.3;0.0;camilan;100;dibatasi;1
+AP056;Kapusa;Serealia;Olahan/Produk;158.0;4.4;3.2;27.8;5.3;104.0;camilan;100;dibatasi;1
+AP057;Keddo bodong;Serealia;Olahan/Produk;290.0;4.6;5.7;55.2;0.0;0.0;camilan;100;dibatasi;1
+AP058;Kue Kelepon;Serealia;Olahan/Produk;215.0;3.7;3.7;41.8;1.0;0.0;camilan;100;gula_manis;1
+AP059;Kereput;Serealia;Olahan/Produk;580.0;4.8;39.6;51.1;0.0;0.0;camilan;100;dibatasi;1
+AP060;Ketoprak;Serealia;Olahan/Produk;153.0;7.9;7.7;13.0;2.9;0.0;camilan;100;dibatasi;1
+AP061;Ketupat kandangan;Serealia;Olahan/Produk;109.0;2.2;5.2;13.4;0.0;0.0;makanan_pokok;100;dibatasi;1
+AP062;Koya;Serealia;Olahan/Produk;366.0;4.2;4.3;77.5;0.8;0.0;camilan;100;dibatasi;1
+AP063;Koya mirasa;Serealia;Olahan/Produk;370.0;8.0;1.0;82.2;0.4;0.0;camilan;100;dibatasi;1
+AP064;Koyabu;Serealia;Olahan/Produk;241.0;3.4;4.3;47.2;0.0;0.0;camilan;100;dibatasi;1
+AP065;Kue ali;Serealia;Olahan/Produk;440.0;3.8;18.5;64.5;0.3;0.0;camilan;100;gula_manis;1
+AP066;Kue bangen;Serealia;Olahan/Produk;442.0;3.3;14.7;74.2;0.0;0.0;camilan;100;gula_manis;1
+AP067;Kue gelang;Serealia;Olahan/Produk;448.0;5.8;16.1;70.0;0.0;0.0;camilan;100;gula_manis;1
+AP068;Kue jahe;Serealia;Olahan/Produk;425.0;1.6;8.8;84.6;1.2;0.0;camilan;100;gula_manis;1
+AP069;Kue kelapa;Serealia;Olahan/Produk;591.0;5.6;42.1;47.5;0.0;33.0;camilan;100;gula_manis;1
+AP070;Kue koa;Serealia;Olahan/Produk;340.0;4.8;0.4;79.3;0.0;0.0;camilan;100;gula_manis;1
+AP071;Kue ku temu;Serealia;Olahan/Produk;214.0;3.5;0.2;49.6;0.0;0.0;camilan;100;gula_manis;1
+AP072;Kue lumpur;Serealia;Olahan/Produk;291.0;3.6;11.1;44.1;0.0;0.0;camilan;100;gula_manis;1
+AP073;Kue pelita;Serealia;Olahan/Produk;141.0;5.3;5.5;17.6;0.0;0.0;camilan;100;gula_manis;1
+AP074;Kue putu cangkir;Serealia;Olahan/Produk;304.0;5.3;7.0;54.9;0.9;0.0;camilan;100;gula_manis;1
+AP075;Kue sus;Serealia;Olahan/Produk;221.0;7.5;10.2;24.8;0.0;0.0;camilan;100;gula_manis;1
+AP076;Kue thipan;Serealia;Olahan/Produk;247.0;2.9;4.2;49.5;0.0;95.0;camilan;100;gula_manis;1
+AP077;Laksa/Putu mayang;Serealia;Olahan/Produk;121.0;1.7;3.4;21.1;0.0;0.0;camilan;100;tidak_dibatasi;1
+AP078;Lapis legit;Serealia;Olahan/Produk;389.0;6.6;15.7;55.5;0.5;0.0;camilan;100;tidak_dibatasi;1
+AP079;Lupis ketan;Serealia;Olahan/Produk;164.0;1.8;2.1;34.5;0.7;0.0;camilan;100;tidak_dibatasi;1
+AP080;Manan samin;Serealia;Olahan/Produk;379.0;3.4;18.1;50.6;0.0;0.0;camilan;100;dibatasi;1
+AP081;Martabak india;Serealia;Olahan/Produk;153.0;4.5;4.2;24.3;0.0;240.0;camilan;100;dibatasi;1
+AP082;Martabak mesir;Serealia;Olahan/Produk;278.0;5.1;8.6;45.0;0.0;193.0;camilan;100;dibatasi;1
+AP083;Masekat;Serealia;Olahan/Produk;369.0;2.1;7.0;74.1;4.0;141.0;camilan;100;dibatasi;1
+AP084;Mie aceh rebus;Serealia;Olahan/Produk;113.0;3.0;3.2;18.1;0.0;191.0;makanan_pokok;100;tidak_dibatasi;1
+AP085;Mie ayam;Serealia;Olahan/Produk;102.0;6.2;3.9;10.5;0.0;279.0;makanan_pokok;100;dibatasi;1
+AP086;Mie bakso;Serealia;Olahan/Produk;114.0;5.3;3.0;16.4;0.1;760.0;makanan_pokok;100;dibatasi;1
+AP087;Mie celon;Serealia;Olahan/Produk;102.0;3.0;2.1;17.8;0.0;451.0;makanan_pokok;100;dibatasi;1
+AP088;Mie pangsit basah;Serealia;Olahan/Produk;105.0;5.9;4.9;9.4;0.0;530.0;makanan_pokok;100;dibatasi;1
+AP089;Nasi gemuk;Serealia;Olahan/Produk;192.0;3.8;8.8;24.4;0.7;355.0;makanan_pokok;100;dibatasi;1
+AP090;Nasi gurih;Serealia;Olahan/Produk;190.0;4.7;7.5;26.0;0.7;296.0;makanan_pokok;100;dibatasi;1
+AP091;Nasi minyak;Serealia;Olahan/Produk;207.0;3.5;5.0;37.1;0.8;74.0;makanan_pokok;100;dibatasi;1
+AP092;Nasi rames;Serealia;Olahan/Produk;155.0;10.3;4.2;19.1;0.0;265.0;makanan_pokok;100;dibatasi;1
+AP093;Nopia spesial;Serealia;Olahan/Produk;387.0;5.3;7.6;74.3;0.3;0.0;camilan;100;dibatasi;1
+AP094;Onde-onde;Serealia;Olahan/Produk;336.0;4.0;9.8;57.9;0.0;0.0;camilan;100;tidak_dibatasi;1
+AP095;Padamaran;Serealia;Olahan/Produk;171.0;3.9;8.9;18.8;0.0;0.0;camilan;100;dibatasi;1
+AP096;Pastel;Serealia;Olahan/Produk;307.0;4.5;13.3;42.4;0.0;0.0;camilan;100;tidak_dibatasi;1
+AP097;Pulut;Serealia;Olahan/Produk;216.0;2.6;3.1;44.4;0.0;100.0;makanan_pokok;100;dibatasi;1
+AP098;Pundut nasi;Serealia;Olahan/Produk;104.0;1.9;4.1;15.1;0.4;74.0;makanan_pokok;100;dibatasi;1
+AP099;Putri hijau;Serealia;Olahan/Produk;189.0;5.4;2.1;37.2;0.0;0.0;camilan;100;dibatasi;1
+AP100;Putri selat;Serealia;Olahan/Produk;163.0;2.2;6.5;23.8;0.0;6.0;camilan;100;dibatasi;1
+AP101;Putu sopa;Serealia;Olahan/Produk;215.0;3.3;4.1;41.1;0.0;0.0;camilan;100;dibatasi;1
+AP102;Renggi goreng;Serealia;Olahan/Produk;471.0;4.7;21.8;64.1;6.4;126.0;camilan;100;gorengan;1
+AP103;Roti boong;Serealia;Olahan/Produk;341.0;5.5;16.2;43.3;0.0;161.0;makanan_pokok;100;tidak_dibatasi;1
+AP104;Roti warna sawo;Serealia;Olahan/Produk;249.0;7.9;1.5;49.7;0.0;500.0;makanan_pokok;100;dibatasi;1
+AP105;Sarimuka;Serealia;Olahan/Produk;166.0;2.3;2.8;32.9;0.0;3.0;camilan;100;dibatasi;1
+AP106;Spaghetti;Serealia;Olahan/Produk;139.0;7.4;2.1;22.6;0.0;0.0;makanan_pokok;100;tidak_dibatasi;1
+AP107;Srikaya ketan;Serealia;Olahan/Produk;265.0;2.7;6.4;49.1;0.0;0.0;camilan;100;tidak_dibatasi;1
+AP108;Sunduk lawang;Serealia;Olahan/Produk;181.0;1.9;1.3;32.4;0.0;0.0;camilan;100;dibatasi;1
+AP109;Suwir-suwir;Serealia;Olahan/Produk;347.0;0.5;0.9;84.2;0.8;0.0;camilan;100;dibatasi;1
+AP110;Tipa-tipa;Serealia;Olahan/Produk;355.0;6.2;1.2;79.8;1.3;0.0;camilan;100;dibatasi;1
+AP111;Wajit camilan;Serealia;Olahan/Produk;303.0;6.3;2.7;63.3;6.9;0.0;camilan;100;dibatasi;1
+AP112;Widaran;Serealia;Olahan/Produk;424.0;1.3;10.7;80.7;0.2;0.0;camilan;100;dibatasi;1
+AP113;Wingko babat;Serealia;Olahan/Produk;355.0;3.2;15.1;51.4;2.4;0.0;camilan;100;dibatasi;1
+AP114;Yangko;Serealia;Olahan/Produk;254.0;3.0;1.1;58.1;0.8;0.0;camilan;100;dibatasi;1
+BP001;Ubi Jalar Putih Bakar;Umbi Berpati;Olahan/Produk;110.0;1.4;1.1;23.4;4.5;12.0;makanan_pokok;100;tidak_dibatasi;1
+BP002;Ubi Jalar Putih Kukus;Umbi Berpati;Olahan/Produk;92.0;1.2;0.3;21.0;4.1;10.0;makanan_pokok;100;tidak_dibatasi;1
+BP003;Ubi Jalar Rebus;Umbi Berpati;Olahan/Produk;182.0;2.4;0.4;42.2;9.2;20.0;makanan_pokok;100;dibatasi;1
+BP004;Talas Belitung Kukus;Umbi Berpati;Olahan/Produk;145.0;1.2;0.4;34.2;1.0;7.0;makanan_pokok;100;tidak_dibatasi;1
+BP005;Talas Kukus;Umbi Berpati;Olahan/Produk;71.0;2.3;0.3;15.4;0.5;0.0;makanan_pokok;100;tidak_dibatasi;1
+BP006;Umbi Gadung Kukus;Umbi Berpati;Olahan/Produk;88.0;0.6;0.3;20.9;0.9;6.0;makanan_pokok;100;dibatasi;1
+BP007;Umbi Ganyong Rebus;Umbi Berpati;Olahan/Produk;100.0;0.8;0.2;23.8;0.9;0.0;makanan_pokok;100;dibatasi;1
+BP008;Singkong;Umbi Berpati;Olahan/Produk;153.0;1.2;0.3;36.4;1.3;2.0;makanan_pokok;100;tidak_dibatasi;1
+BP009;Umbi Suweg Kukus;Umbi Berpati;Olahan/Produk;93.0;1.5;0.1;21.9;0.9;6.0;makanan_pokok;100;dibatasi;1
+BP010;Talas bogor kukus;Umbi Berpati;Olahan/Produk;120.0;1.5;0.3;28.2;0.7;11.0;makanan_pokok;100;tidak_dibatasi;1
+BP011;Ubi Madu Kukus;Umbi Berpati;Olahan/Produk;100.0;0.7;0.3;23.8;1.0;3.0;makanan_pokok;100;tidak_dibatasi;1
+BP012;Ubi Ungu Kukus;Umbi Berpati;Olahan/Produk;165.0;0.9;0.2;39.8;1.1;1.0;makanan_pokok;100;tidak_dibatasi;1
+BP013;Bagea kelapa asin;Umbi Berpati;Olahan/Produk;450.0;3.2;13.9;78.1;0.0;74.0;makanan_pokok;100;dibatasi;1
+BP014;Bagea kelapa manis;Umbi Berpati;Olahan/Produk;452.0;1.3;13.8;80.6;0.0;75.0;makanan_pokok;100;dibatasi;1
+BP015;Bagea kenari asin;Umbi Berpati;Olahan/Produk;529.0;3.2;29.1;63.6;0.0;74.0;makanan_pokok;100;dibatasi;1
+BP016;Bagea kenari manis;Umbi Berpati;Olahan/Produk;523.0;3.2;28.2;64.2;0.0;74.0;makanan_pokok;100;dibatasi;1
+BP017;Bagea kw 1;Umbi Berpati;Olahan/Produk;416.0;6.5;9.4;76.3;0.4;0.0;makanan_pokok;100;dibatasi;1
+BP018;Bagea kw 2;Umbi Berpati;Olahan/Produk;382.0;0.3;3.5;87.2;0.9;0.0;makanan_pokok;100;dibatasi;1
+BP019;Beras Cerdas;Umbi Berpati;Olahan/Produk;350.0;2.7;1.1;82.3;6.2;358.0;makanan_pokok;100;dibatasi;1
+BP020;Beras ganyong;Umbi Berpati;Olahan/Produk;364.0;3.4;0.7;86.3;4.7;4.0;makanan_pokok;100;dibatasi;1
+BP021;Beras Siger;Umbi Berpati;Olahan/Produk;344.0;1.1;0.2;28.3;5.6;106.0;makanan_pokok;100;dibatasi;1
+BP022;Biji nangka;Umbi Berpati;Olahan/Produk;262.0;2.3;5.4;51.1;8.0;10.0;makanan_pokok;100;dibatasi;1
+BP023;Bubur sagu;Umbi Berpati;Olahan/Produk;167.0;0.2;4.0;33.0;0.0;7.0;makanan_pokok;100;dibatasi;1
+BP024;Cassavastick;Umbi Berpati;Olahan/Produk;460.0;0.8;18.7;17.2;1.6;0.0;camilan;100;dibatasi;1
+BP025;Ceriping getuk singkong;Umbi Berpati;Olahan/Produk;7.2;462.0;1.2;20.7;67.7;8.8;camilan;100;dibatasi;1
+BP026;Gatot;Umbi Berpati;Olahan/Produk;347.0;1.3;0.7;83.8;5.8;28.0;makanan_pokok;100;dibatasi;1
+BP027;Geblek;Umbi Berpati;Olahan/Produk;195.0;0.4;1.7;44.4;3.6;353.0;makanan_pokok;100;dibatasi;1
+BP028;Getuk goreng;Umbi Berpati;Olahan/Produk;360.0;1.3;6.4;74.3;0.8;0.0;camilan;100;gorengan;1
+BP029;Getuk singkong;Umbi Berpati;Olahan/Produk;204.0;0.5;1.4;47.4;0.8;0.0;camilan;100;dibatasi;1
+BP030;Gurandil;Umbi Berpati;Olahan/Produk;218.0;0.5;2.5;48.5;3.1;0.0;makanan_pokok;100;dibatasi;1
+BP031;Kabuto;Umbi Berpati;Olahan/Produk;250.0;2.6;2.5;35.4;1.8;2.0;makanan_pokok;100;dibatasi;1
+BP032;Kapurung;Umbi Berpati;Olahan/Produk;41.0;2.0;0.3;7.8;2.0;185.0;makanan_pokok;100;dibatasi;1
+BP033;Kecimpring singkong;Umbi Berpati;Olahan/Produk;464.0;1.2;18.6;73.0;1.3;0.0;makanan_pokok;100;dibatasi;1
+BP034;Keremes;Umbi Berpati;Olahan/Produk;475.0;1.6;25.2;64.4;2.1;0.0;camilan;100;dibatasi;1
+BP035;Keripik gadung;Umbi Berpati;Olahan/Produk;446.0;2.8;14.5;76.0;1.7;0.0;camilan;100;dibatasi;1
+BP036;Keripik kentang;Umbi Berpati;Olahan/Produk;448.0;2.7;18.8;67.1;3.8;712.0;camilan;100;tidak_dibatasi;1
+BP037;Keripik singkong;Umbi Berpati;Olahan/Produk;478.0;0.9;20.7;72.0;2.0;0.0;camilan;100;tidak_dibatasi;1
+BP038;Keripik singkong berbumbu;Umbi Berpati;Olahan/Produk;481.0;2.2;19.7;73.6;1.6;0.0;camilan;100;tidak_dibatasi;1
+BP039;Keripik ubi;Umbi Berpati;Olahan/Produk;486.0;0.2;23.9;67.6;14.3;52.0;camilan;100;tidak_dibatasi;1
+BP040;Kerupuk cumi goreng;Umbi Berpati;Olahan/Produk;444.0;6.9;14.6;71.3;5.0;837.0;camilan;100;gorengan;1
+BP041;Kerupuk kemplang (ikan);Umbi Berpati;Olahan/Produk;325.0;1.8;0.4;78.5;4.5;1123.0;camilan;100;tidak_dibatasi;1
+BP042;Kerupuk kemplang goreng;Umbi Berpati;Olahan/Produk;504.0;5.6;28.1;57.1;0.3;0.0;camilan;100;gorengan;1
+BP043;Kerupuk kemplang panggang;Umbi Berpati;Olahan/Produk;356.0;9.7;1.1;76.9;1.0;0.0;camilan;100;dibatasi;1
+BP044;Kerupuk mie kuning goreng;Umbi Berpati;Olahan/Produk;476.0;0.1;21.1;71.3;4.2;0.0;camilan;100;gorengan;1
+BP045;Kerupuk udang goreng;Umbi Berpati;Olahan/Produk;477.0;4.7;20.5;68.5;5.0;449.0;camilan;100;gorengan;1
+BP046;Kue bangket;Umbi Berpati;Olahan/Produk;338.0;1.5;1.2;80.3;0.0;67.0;camilan;100;gula_manis;1
+BP047;Kue putu singkong;Umbi Berpati;Olahan/Produk;217.0;1.2;0.5;53.2;2.4;3.0;camilan;100;gula_manis;1
+BP048;Lanting getuk;Umbi Berpati;Olahan/Produk;422.0;0.9;10.8;80.4;1.4;0.0;camilan;100;dibatasi;1
+BP049;Mi golosor;Umbi Berpati;Olahan/Produk;71.0;0.2;0.8;15.9;0.1;0.0;makanan_pokok;100;dibatasi;1
+BP050;Mie Bendo;Umbi Berpati;Olahan/Produk;353.0;0.3;0.0;88.0;2.4;9.0;makanan_pokok;100;tidak_dibatasi;0
+BP051;Mie Sagu;Umbi Berpati;Olahan/Produk;190.0;0.2;0.4;46.5;1.4;10.0;makanan_pokok;100;dibatasi;1
+BP052;Ongol-ongol sagu;Umbi Berpati;Olahan/Produk;111.0;0.3;2.7;21.2;0.3;0.0;camilan;100;dibatasi;1
+BP053;Oyek;Umbi Berpati;Olahan/Produk;351.0;0.9;0.9;84.9;4.3;5.0;makanan_pokok;100;dibatasi;1
+BP054;Papeda;Umbi Berpati;Olahan/Produk;61.0;0.2;0.1;14.9;0.5;4.0;makanan_pokok;100;dibatasi;1
+BP055;Rasbi (Beras Ubi);Umbi Berpati;Olahan/Produk;394.0;2.2;8.8;76.6;6.8;165.0;makanan_pokok;100;dibatasi;1
+BP056;Rasi (Beras Singkong);Umbi Berpati;Olahan/Produk;350.0;0.9;0.4;85.7;14.4;8.0;makanan_pokok;100;dibatasi;1
+BP057;Sagu forno;Umbi Berpati;Olahan/Produk;291.0;0.5;4.0;63.4;0.0;40.0;makanan_pokok;100;dibatasi;1
+BP058;Sagu Lemak (Kue Sagon);Umbi Berpati;Olahan/Produk;452.0;2.8;14.8;76.8;1.1;182.0;camilan;100;gula_manis;1
+BP059;Sagu manis;Umbi Berpati;Olahan/Produk;287.0;0.5;3.9;62.4;0.0;34.0;makanan_pokok;100;dibatasi;1
+BP060;Sagu Rendang;Umbi Berpati;Olahan/Produk;364.0;0.1;0.2;90.5;1.9;42.0;makanan_pokok;100;dibatasi;1
+BP061;Sagu sinole;Umbi Berpati;Olahan/Produk;354.0;0.8;8.3;68.9;0.0;30.0;makanan_pokok;100;dibatasi;1
+BP062;Serimping talas kebumen;Umbi Berpati;Olahan/Produk;478.0;2.5;21.2;69.2;1.7;0.0;camilan;100;dibatasi;1
+BP063;Tapai singkong;Umbi Berpati;Olahan/Produk;169.0;1.4;0.3;40.2;2.0;0.0;makanan_pokok;100;dibatasi;1
+BP064;Tepung Arrowroot;Umbi Berpati;Olahan/Produk;355.0;0.7;0.2;85.2;0.4;2.0;;100;tepung_olahan;0
+BP065;Tepung Ganyong;Umbi Berpati;Olahan/Produk;353.0;0.8;1.7;83.6;0.7;3.0;;100;tepung_olahan;0
+BP066;Tepung Gaplek;Umbi Berpati;Olahan/Produk;345.0;2.4;0.4;83.1;6.7;6.0;;100;tepung_olahan;0
+BP067;Tepung kentang, kering;Umbi Berpati;Olahan/Produk;347.0;0.3;0.1;85.6;0.4;51.0;;100;tepung_olahan;0
+BP068;Tepung Mocaf;Umbi Berpati;Olahan/Produk;350.0;1.2;0.6;85.0;6.0;8.0;;100;tepung_olahan;0
+BP069;Tepung Sente;Umbi Berpati;Olahan/Produk;326.0;4.0;0.4;76.7;8.5;14.0;;100;tepung_olahan;0
+BP070;Tepung singkong/ Tapioka;Umbi Berpati;Olahan/Produk;363.0;1.1;0.5;88.2;0.9;1.0;;100;tepung_olahan;0
+BP071;Tepung Tales Beneng;Umbi Berpati;Olahan/Produk;332.0;5.7;0.6;76.1;12.2;7.0;;100;tepung_olahan;0
+BP072;Tepung Ubi Ungu;Umbi Berpati;Olahan/Produk;354.0;2.8;0.6;84.4;12.9;42.0;;100;tepung_olahan;0
+BP073;Tiwul;Umbi Berpati;Olahan/Produk;353.0;2.4;1.1;83.4;6.5;5.0;makanan_pokok;100;dibatasi;1
+BP074;Tiwul Instan;Umbi Berpati;Olahan/Produk;395.0;3.2;8.5;76.5;4.2;377.0;makanan_pokok;100;dibatasi;1
+BP075;Ubi Cilembu;Umbi Berpati;Olahan/Produk;186.0;1.9;0.2;44.3;3.4;1.0;makanan_pokok;100;tidak_dibatasi;1
+BP076;Uli batatas;Umbi Berpati;Olahan/Produk;150.0;1.1;4.0;27.4;0.0;6.0;makanan_pokok;100;dibatasi;1
+CP001;Kacang belimbing rebus;Kacang, Biji, Bean;Olahan/Produk;204.0;16.9;8.8;17.5;4.8;43.0;sumber_protein;100;dibatasi;1
+CP002;Kacang bogor goreng;Kacang, Biji, Bean;Olahan/Produk;479.0;12.7;23.2;58.9;1.2;0.0;sumber_protein;100;gorengan;1
+CP003;Kacang bogor rebus;Kacang, Biji, Bean;Olahan/Produk;161.0;7.7;2.8;27.1;2.0;0.0;sumber_protein;100;dibatasi;1
+CP004;Kacang gude rebus;Kacang, Biji, Bean;Olahan/Produk;147.0;9.0;0.5;27.5;3.4;14.0;sumber_protein;100;dibatasi;1
+CP005;kacang hijau rebus;Kacang, Biji, Bean;Olahan/Produk;109.0;8.7;0.5;18.3;1.5;447.0;sumber_protein;100;tidak_dibatasi;1
+CP006;Kacang kedelai, goreng;Kacang, Biji, Bean;Olahan/Produk;521.0;32.2;37.7;22.9;7.6;3492.0;sumber_protein;100;gorengan;1
+CP007;Kacang kedelai rebus;Kacang, Biji, Bean;Olahan/Produk;189.0;20.2;8.2;12.7;1.6;181.0;sumber_protein;100;tidak_dibatasi;1
+CP008;Kacang merah kering rebus;Kacang, Biji, Bean;Olahan/Produk;158.0;10.3;0.9;28.2;2.6;6.0;sumber_protein;100;tidak_dibatasi;1
+CP009;Kacang merah rebus;Kacang, Biji, Bean;Olahan/Produk;144.0;10.0;1.0;24.7;3.5;6.0;sumber_protein;100;tidak_dibatasi;1
+CP010;Kacang mete;Kacang, Biji, Bean;Olahan/Produk;629.0;20.4;56.3;19.8;1.1;13.0;sumber_protein;100;tidak_dibatasi;1
+CP011;Kacang tanah rebus dengan kulit;Kacang, Biji, Bean;Olahan/Produk;360.0;13.5;31.2;12.8;0.0;32.0;sumber_protein;100;tidak_dibatasi;1
+CP012;Kacang tanah, goreng;Kacang, Biji, Bean;Olahan/Produk;564.0;25.5;44.4;25.5;2.8;0.0;sumber_protein;100;gorengan;1
+CP013;Kacang tanah rebus;Kacang, Biji, Bean;Olahan/Produk;220.0;10.6;18.0;8.0;1.0;36.0;sumber_protein;100;tidak_dibatasi;1
+CP014;Kacang tolo rebus;Kacang, Biji, Bean;Olahan/Produk;138.0;10.7;1.1;22.6;0.9;13.0;sumber_protein;100;dibatasi;1
+CP015;Ampas kacang hijau;Kacang, Biji, Bean;Olahan/Produk;96.0;3.7;0.6;19.1;2.7;0.0;sumber_protein;100;dibatasi;1
+CP016;Ampas tahu;Kacang, Biji, Bean;Olahan/Produk;67.0;5.0;2.1;8.1;4.1;8.0;sumber_protein;100;dibatasi;1
+CP017;Ampas tahu kukus;Kacang, Biji, Bean;Olahan/Produk;75.0;4.1;2.1;10.7;5.1;0.0;sumber_protein;100;tidak_dibatasi;1
+CP018;Ampas tahu kering;Kacang, Biji, Bean;Olahan/Produk;414.0;26.6;18.3;41.3;0.0;45.0;sumber_protein;100;dibatasi;1
+CP019;Pepea oncom ampas tahu;Kacang, Biji, Bean;Olahan/Produk;76.0;5.2;1.8;10.6;2.2;0.0;sumber_protein;100;dibatasi;1
+CP020;Bungkil biji karet;Kacang, Biji, Bean;Olahan/Produk;333.0;29.3;3.3;50.0;0.0;0.0;sumber_protein;100;dibatasi;1
+CP021;Bungkil kacang tanah;Kacang, Biji, Bean;Olahan/Produk;336.0;37.4;13.0;30.5;0.0;0.0;sumber_protein;100;dibatasi;1
+CP022;Bungkil kelapa;Kacang, Biji, Bean;Olahan/Produk;368.0;23.0;15.0;40.0;0.0;0.0;sumber_protein;100;dibatasi;1
+CP023;Dodol banjarmasin;Kacang, Biji, Bean;Olahan/Produk;368.0;2.6;8.6;70.0;0.5;48.0;camilan;100;gula_manis;1
+CP024;Emping (kerupuk melinjo);Kacang, Biji, Bean;Olahan/Produk;345.0;12.0;1.5;71.5;0.0;5.0;camilan;100;dibatasi;1
+CP025;Emping komak;Kacang, Biji, Bean;Olahan/Produk;355.0;17.8;4.6;60.7;0.0;24.0;camilan;100;dibatasi;1
+CP026;Enting-enting gepuk hello kity;Kacang, Biji, Bean;Olahan/Produk;538.0;13.6;30.3;52.6;0.2;0.0;camilan;100;dibatasi;1
+CP027;Enting-enting gepuk kacang tanah;Kacang, Biji, Bean;Olahan/Produk;524.0;13.3;29.2;52.0;0.2;0.0;camilan;100;dibatasi;1
+CP028;Enting-enting wijen;Kacang, Biji, Bean;Olahan/Produk;565.0;18.2;38.4;36.8;1.9;0.0;camilan;100;dibatasi;1
+CP029;Geplak;Kacang, Biji, Bean;Olahan/Produk;350.0;1.4;14.4;53.6;1.8;0.0;camilan;100;dibatasi;1
+CP030;Geplak jahe;Kacang, Biji, Bean;Olahan/Produk;462.0;3.1;24.4;57.7;3.3;0.0;camilan;100;tidak_dibatasi;1
+CP031;Kacang atom;Kacang, Biji, Bean;Olahan/Produk;533.0;27.8;38.1;28.8;2.5;0.0;camilan;100;tidak_dibatasi;1
+CP032;Kacang goyang;Kacang, Biji, Bean;Olahan/Produk;516.0;14.7;31.1;44.4;0.0;2.0;camilan;100;dibatasi;1
+CP033;Kacang negara;Kacang, Biji, Bean;Olahan/Produk;480.0;18.4;19.1;58.5;11.7;1010.0;sumber_protein;100;dibatasi;1
+CP034;Kacang sukro;Kacang, Biji, Bean;Olahan/Produk;484.0;8.8;26.1;57.7;1.8;0.0;camilan;100;tidak_dibatasi;1
+CP035;Kacang tanah sari;Kacang, Biji, Bean;Olahan/Produk;561.0;25.5;43.8;26.0;2.2;0.0;camilan;100;dibatasi;1
+CP036;Keju kacang tanah (peanut butter);Kacang, Biji, Bean;Olahan/Produk;590.0;27.0;49.0;20.9;1.6;355.0;sumber_protein;100;tidak_dibatasi;1
+CP037;Kembang tahu;Kacang, Biji, Bean;Olahan/Produk;380.0;48.9;13.8;23.3;0.0;55.0;sumber_protein;100;dibatasi;1
+CP038;Kembang tahu rebus;Kacang, Biji, Bean;Olahan/Produk;90.0;10.7;4.0;4.7;0.0;0.0;sumber_protein;100;tidak_dibatasi;1
+CP039;Keripik oncom;Kacang, Biji, Bean;Olahan/Produk;598.0;8.3;43.8;42.6;3.3;0.0;camilan;100;dibatasi;1
+CP040;Keripik tempe;Kacang, Biji, Bean;Olahan/Produk;581.0;12.1;40.6;41.7;2.2;0.0;camilan;100;tidak_dibatasi;1
+CP041;Keripik tempe abadi besar;Kacang, Biji, Bean;Olahan/Produk;556.0;15.8;37.1;39.8;3.5;0.0;camilan;100;dibatasi;1
+CP042;Keripik tempe abadi murni;Kacang, Biji, Bean;Olahan/Produk;542.0;40.3;42.4;11.6;2.2;0.0;camilan;100;dibatasi;1
+CP043;Keripik tempe abadi sedang;Kacang, Biji, Bean;Olahan/Produk;510.0;12.3;27.9;52.4;3.6;0.0;camilan;100;dibatasi;1
+CP044;Keripik tempe abadi telur;Kacang, Biji, Bean;Olahan/Produk;529.0;20.8;31.7;40.2;3.0;0.0;camilan;100;dibatasi;1
+CP045;Kerupik tempe abadi prima;Kacang, Biji, Bean;Olahan/Produk;540.0;16.7;33.9;42.0;2.2;0.0;sumber_protein;100;dibatasi;1
+CP046;Kwaci;Kacang, Biji, Bean;Olahan/Produk;515.0;30.6;42.1;13.8;13.6;124.0;camilan;100;dibatasi;1
+CP047;Melinjo emping tebal goreng manis;Kacang, Biji, Bean;Olahan/Produk;439.0;10.0;16.4;65.7;0.0;0.0;camilan;100;gorengan;1
+CP048;Melinjo emping tebal, goreng asin;Kacang, Biji, Bean;Olahan/Produk;431.0;11.1;16.2;63.0;0.0;0.0;camilan;100;gorengan;1
+CP049;Melinjo emping tipis goreng;Kacang, Biji, Bean;Olahan/Produk;485.0;11.5;24.5;59.1;0.0;0.0;camilan;100;gorengan;1
+CP050;Moon tahu;Kacang, Biji, Bean;Olahan/Produk;128.0;8.0;10.0;1.3;0.2;393.0;sumber_protein;100;dibatasi;1
+CP051;Oncom;Kacang, Biji, Bean;Olahan/Produk;187.0;13.0;6.0;22.6;0.0;0.0;sumber_protein;100;dibatasi;1
+CP052;Oncom ampas kacang hijau;Kacang, Biji, Bean;Olahan/Produk;376.0;14.9;6.0;65.7;12.3;0.0;sumber_protein;100;dibatasi;1
+CP053;Oncom kacang hijau dan singkong;Kacang, Biji, Bean;Olahan/Produk;351.0;11.0;5.3;65.9;9.0;0.0;sumber_protein;100;dibatasi;1
+CP054;Oncom kacang tanah pepes;Kacang, Biji, Bean;Olahan/Produk;132.0;12.7;3.8;13.7;3.1;0.0;sumber_protein;100;dibatasi;1
+CP055;Rempeyek kacang tanah;Kacang, Biji, Bean;Olahan/Produk;513.0;17.5;32.5;44.3;1.7;0.0;camilan;100;dibatasi;1
+CP056;Rempeyek kacang tolo;Kacang, Biji, Bean;Olahan/Produk;451.0;11.2;20.2;59.7;1.8;0.0;camilan;100;dibatasi;1
+CP057;Rempeyek kacang uci;Kacang, Biji, Bean;Olahan/Produk;497.0;17.0;27.6;50.8;2.4;0.0;camilan;100;dibatasi;1
+CP058;Sayur lebui;Kacang, Biji, Bean;Olahan/Produk;64.0;2.1;0.6;12.5;5.7;124.0;sumber_protein;100;dibatasi;1
+CP059;Saridele, bubuk;Kacang, Biji, Bean;Olahan/Produk;344.0;30.0;20.0;43.0;6.2;56.0;;100;tidak_dibatasi;0
+CP060;Susu kedelai;Kacang, Biji, Bean;Olahan/Produk;41.0;3.5;2.5;5.0;0.2;128.0;;100;tidak_dibatasi;0
+CP061;Tahu kukus;Kacang, Biji, Bean;Olahan/Produk;80.0;10.9;4.7;0.8;0.1;2.0;sumber_protein;100;tidak_dibatasi;1
+CP062;Tahu goreng;Kacang, Biji, Bean;Olahan/Produk;115.0;9.7;8.5;2.5;0.1;7.0;sumber_protein;100;gorengan;1
+CP063;Tahu telur;Kacang, Biji, Bean;Olahan/Produk;328.0;12.6;19.9;24.6;0.4;755.0;sumber_protein;100;tidak_dibatasi;1
+CP064;Takwa;Kacang, Biji, Bean;Olahan/Produk;148.0;13.8;8.5;4.0;0.0;3.0;sumber_protein;100;dibatasi;1
+CP065;Tauco;Kacang, Biji, Bean;Olahan/Produk;184.0;11.4;5.5;22.2;1.9;1766.0;;100;tidak_dibatasi;0
+CP066;Tauco cap beruang, cake;Kacang, Biji, Bean;Olahan/Produk;347.0;7.4;5.2;67.6;3.2;0.0;;100;tidak_dibatasi;0
+CP067;Tauco cap DAS, cake;Kacang, Biji, Bean;Olahan/Produk;358.0;7.5;4.3;70.4;3.1;0.0;;100;tidak_dibatasi;0
+CP068;Tauco cap meong;Kacang, Biji, Bean;Olahan/Produk;159.0;7.4;4.9;21.3;1.6;1547.0;;100;tidak_dibatasi;0
+CP069;Tauji cap singa;Kacang, Biji, Bean;Olahan/Produk;277.0;9.1;4.7;49.6;1.2;0.0;;100;tidak_dibatasi;0
+CP070;Tempe bongkrek;Kacang, Biji, Bean;Olahan/Produk;119.0;4.4;3.5;18.3;0.0;0.0;sumber_protein;100;dibatasi;1
+CP071;Tempe gembus P3G;Kacang, Biji, Bean;Olahan/Produk;73.0;5.7;1.3;10.3;4.2;0.0;sumber_protein;100;dibatasi;1
+CP072;Tempe gembus yogya;Kacang, Biji, Bean;Olahan/Produk;76.0;6.8;0.7;10.6;5.3;0.0;sumber_protein;100;dibatasi;1
+CP073;Tempe kacang babi;Kacang, Biji, Bean;Olahan/Produk;139.0;12.5;0.8;21.9;1.8;0.0;sumber_protein;100;hewani_olahan;1
+CP074;Tempe kacang belimbing;Kacang, Biji, Bean;Olahan/Produk;212.0;17.5;10.0;12.9;2.9;0.0;sumber_protein;100;dibatasi;1
+CP075;Tempe kedelai dan jagung;Kacang, Biji, Bean;Olahan/Produk;143.0;12.0;5.5;11.4;1.9;0.0;sumber_protein;100;dibatasi;1
+CP076;Tempe kedelai murni, goreng;Kacang, Biji, Bean;Olahan/Produk;350.0;24.5;26.6;10.4;4.2;22.0;sumber_protein;100;gorengan;1
+CP077;Tempe kedelai murni kukus;Kacang, Biji, Bean;Olahan/Produk;201.0;20.8;8.8;13.5;1.4;9.0;sumber_protein;100;tidak_dibatasi;1
+CP078;Tempe koro benguk;Kacang, Biji, Bean;Olahan/Produk;141.0;10.2;1.3;23.2;0.0;0.0;sumber_protein;100;dibatasi;1
+CP079;Tempe lamtoro;Kacang, Biji, Bean;Olahan/Produk;128.0;10.7;0.5;21.3;7.1;0.0;sumber_protein;100;dibatasi;1
+CP080;Tempe lamtoro var. gung dengan kulit;Kacang, Biji, Bean;Olahan/Produk;146.0;11.7;2.3;19.6;7.6;0.0;sumber_protein;100;dibatasi;1
+CP081;Tempe lamtoro var. gung tanpa kulit;Kacang, Biji, Bean;Olahan/Produk;131.0;18.0;0.8;13.0;1.3;0.0;sumber_protein;100;dibatasi;1
+CP082;Tempe kukus;Kacang, Biji, Bean;Olahan/Produk;150.0;14.0;7.7;9.1;1.4;7.0;sumber_protein;100;tidak_dibatasi;1
+CP083;Tempe pasar goreng;Kacang, Biji, Bean;Olahan/Produk;336.0;20.0;28.0;7.8;3.4;20.0;sumber_protein;100;gorengan;1
+CP084;Tepung hunkwe (pati kacang ijo);Kacang, Biji, Bean;Olahan/Produk;364.0;4.5;1.0;83.5;16.1;15.0;;100;tepung_olahan;0
+CP085;Tepung Jalejo;Kacang, Biji, Bean;Olahan/Produk;388.0;19.0;7.5;61.2;5.8;3.0;;100;tepung_olahan;0
+CP086;Tepung kacang kedelai;Kacang, Biji, Bean;Olahan/Produk;347.0;35.9;20.6;29.9;5.8;52.0;;100;tepung_olahan;0
+DP001;Bayam kukus;Sayuran;Olahan/Produk;30.0;1.3;0.7;5.8;1.2;15.0;sayur;100;tidak_dibatasi;1
+DP002;Bayam rebus;Sayuran;Olahan/Produk;23.0;1.2;0.6;3.7;1.1;16.0;sayur;100;tidak_dibatasi;1
+DP003;Buncis rebus;Sayuran;Olahan/Produk;30.0;2.2;0.2;6.4;1.5;7.0;sayur;100;tidak_dibatasi;1
+DP004;Daun kacang panjang kukus;Sayuran;Olahan/Produk;40.0;3.7;0.3;8.0;1.8;6.0;sayur;100;dibatasi;1
+DP005;Daun katuk rebus;Sayuran;Olahan/Produk;53.0;5.3;0.9;9.1;1.2;16.0;sayur;100;dibatasi;1
+DP006;Daun kelor rebus;Sayuran;Olahan/Produk;61.0;6.1;0.9;10.0;0.9;45.0;sayur;100;dibatasi;1
+DP007;Daun mengkudu kukus;Sayuran;Olahan/Produk;63.0;3.8;1.5;11.5;2.4;0.0;sayur;100;dibatasi;1
+DP008;Daun singkong rebus;Sayuran;Olahan/Produk;31.0;3.7;0.6;4.8;1.6;13.0;sayur;100;tidak_dibatasi;1
+DP009;Daun talas rebus;Sayuran;Olahan/Produk;27.0;1.3;0.2;5.9;1.6;3.0;sayur;100;dibatasi;1
+DP010;Daun ubi merah kukus;Sayuran;Olahan/Produk;56.0;3.1;0.3;13.0;1.5;28.0;sayur;100;dibatasi;1
+DP011;Kacang panjang kukus;Sayuran;Olahan/Produk;39.0;3.0;0.6;7.6;1.7;28.0;sayur;100;tidak_dibatasi;1
+DP012;Kacang panjang rebus;Sayuran;Olahan/Produk;30.0;2.3;0.4;5.8;1.4;24.0;sayur;100;tidak_dibatasi;1
+DP013;Kangkung kukus;Sayuran;Olahan/Produk;30.0;3.2;0.7;4.7;1.8;45.0;sayur;100;tidak_dibatasi;1
+DP014;Kangkung rebus;Sayuran;Olahan/Produk;22.0;2.5;0.6;3.1;1.2;31.0;sayur;100;tidak_dibatasi;1
+DP015;Paria putih kukus;Sayuran;Olahan/Produk;16.0;0.8;0.2;3.4;1.2;4.0;sayur;100;tidak_dibatasi;1
+DP016;Selada rebus;Sayuran;Olahan/Produk;19.0;2.7;0.2;2.9;0.7;24.0;sayur;100;tidak_dibatasi;1
+DP017;Taoge goreng;Sayuran;Olahan/Produk;88.0;3.2;2.1;14.0;0.7;0.0;sayur;100;gorengan;1
+DP018;Taoge seduh;Sayuran;Olahan/Produk;28.0;3.0;0.8;4.0;1.0;18.0;sayur;100;tidak_dibatasi;1
+DP019;Terung panjang kukus;Sayuran;Olahan/Produk;23.0;1.8;0.1;4.9;0.4;9.0;sayur;100;tidak_dibatasi;1
+DP020;Wortel rebus;Sayuran;Olahan/Produk;28.0;0.7;0.5;6.3;0.8;41.0;sayur;100;tidak_dibatasi;1
+DP021;Wortel kukus;Sayuran;Olahan/Produk;37.0;1.0;0.6;8.3;1.1;43.0;sayur;100;tidak_dibatasi;1
+DP022;Asinan Bogor sayuran;Sayuran;Olahan/Produk;98.0;3.9;2.6;14.8;0.5;483.0;sayur;100;dibatasi;1
+DP023;Sayur anyang;Sayuran;Olahan/Produk;126.0;3.4;7.9;10.3;5.4;290.0;sayur;100;tidak_dibatasi;1
+DP024;Sayur Ares;Sayuran;Olahan/Produk;113.0;0.9;7.2;11.2;4.7;1413.0;sayur;100;dibatasi;1
+DP025;Arwan sirsir;Sayuran;Olahan/Produk;277.0;2.4;25.0;10.7;4.6;240.0;sayur;100;dibatasi;1
+DP026;Sayur beberuk;Sayuran;Olahan/Produk;65.0;1.1;5.2;3.5;3.1;53.0;sayur;100;dibatasi;1
+DP027;Botok lamtoro;Sayuran;Olahan/Produk;186.0;11.7;9.7;13.0;2.1;0.0;sayur;100;dibatasi;1
+DP028;Buntil daun talas;Sayuran;Olahan/Produk;141.0;4.4;10.2;8.0;1.8;0.0;sayur;100;dibatasi;1
+DP029;Cammetutu;Sayuran;Olahan/Produk;102.0;3.2;6.0;8.7;4.3;443.0;sayur;100;dibatasi;1
+DP030;Sayur cap cai;Sayuran;Olahan/Produk;97.0;5.8;6.3;4.2;0.6;405.0;sayur;100;tidak_dibatasi;1
+DP031;Gado-gado;Sayuran;Olahan/Produk;137.0;6.1;3.2;21.0;1.1;0.0;sayur;100;tidak_dibatasi;1
+DP032;Gudeg;Sayuran;Olahan/Produk;160.0;3.3;9.2;16.0;2.3;0.0;sayur;100;tidak_dibatasi;1
+DP033;Gulai pakis;Sayuran;Olahan/Produk;143.0;4.0;11.4;6.0;1.4;0.0;sayur;100;tidak_dibatasi;1
+DP034;Gulai pliek;Sayuran;Olahan/Produk;176.0;7.3;14.9;3.2;0.0;257.0;sayur;100;dibatasi;1
+DP035;Kadada katembe;Sayuran;Olahan/Produk;110.0;4.5;6.9;7.1;3.9;178.0;sayur;100;dibatasi;1
+DP036;Sayur Kaparende ;Sayuran;Olahan/Produk;38.0;2.4;2.0;2.6;1.5;170.0;sayur;100;dibatasi;1
+DP037;Sayur Karedok;Sayuran;Olahan/Produk;92.0;2.2;3.3;14.1;1.4;0.0;sayur;100;dibatasi;1
+DP038;Keripik bayam;Sayuran;Olahan/Produk;586.0;4.9;40.6;50.2;0.5;0.0;camilan;100;tidak_dibatasi;1
+DP039;Kotiu hinela tawang nggole;Sayuran;Olahan/Produk;46.0;2.2;1.5;6.0;3.8;316.0;sayur;100;dibatasi;1
+DP040;Lema/ Rebung asam;Sayuran;Olahan/Produk;15.0;1.0;0.4;1.9;0.0;3.0;sayur;100;dibatasi;1
+DP041;Lilin bungkus gedi;Sayuran;Olahan/Produk;79.0;2.3;5.2;5.8;2.5;170.0;sayur;100;dibatasi;1
+DP042;Olah-olah;Sayuran;Olahan/Produk;9.0;2.1;6.0;7.1;4.4;289.0;sayur;100;dibatasi;1
+DP043;Paku hinela wulelenggapaya;Sayuran;Olahan/Produk;77.0;3.5;4.6;5.4;3.6;469.0;sayur;100;dibatasi;1
+DP044;Pelecing kangkung;Sayuran;Olahan/Produk;75.0;2.5;2.8;10.0;5.4;408.0;sayur;100;dibatasi;1
+DP045;Purundawa;Sayuran;Olahan/Produk;25.0;1.5;0.5;3.6;1.7;239.0;sayur;100;dibatasi;1
+DP046;Rujak cingur;Sayuran;Olahan/Produk;153.0;11.3;8.4;8.0;1.4;0.0;sayur;100;dibatasi;1
+DP047;Sayur asem;Sayuran;Olahan/Produk;29.0;0.7;0.6;5.0;0.6;0.0;sayur;100;tidak_dibatasi;1
+DP048;Sayur bunga pepaya;Sayuran;Olahan/Produk;49.0;1.7;0.3;9.8;2.7;90.0;sayur;100;dibatasi;1
+DP049;Sayur garu;Sayuran;Olahan/Produk;178.0;2.6;13.9;10.6;8.4;20.0;sayur;100;dibatasi;1
+DP050;Sayur kohu-kohu;Sayuran;Olahan/Produk;133.0;7.3;6.6;11.2;1.2;20.0;sayur;100;dibatasi;1
+DP051;Sayur lilin-terubuk;Sayuran;Olahan/Produk;36.0;2.7;0.7;4.8;1.4;30.0;sayur;100;dibatasi;1
+DP052;Sayur ndusuk;Sayuran;Olahan/Produk;49.0;3.1;2.5;3.6;0.0;1011.0;sayur;100;dibatasi;1
+DP053;Sayur sop;Sayuran;Olahan/Produk;27.0;1.3;2.0;1.0;0.3;0.0;sayur;100;dibatasi;1
+DP054;Sayur umbut kelapa;Sayuran;Olahan/Produk;67.0;5.2;2.9;5.1;1.4;313.0;sayur;100;dibatasi;1
+DP055;Sayur umbut rotan;Sayuran;Olahan/Produk;57.0;5.4;2.6;3.1;1.6;256.0;sayur;100;dibatasi;1
+DP056;Shabu-shabu;Sayuran;Olahan/Produk;88.0;3.2;8.0;0.8;0.9;514.0;sayur;100;dibatasi;1
+DP057;Semur jengkol;Sayuran;Olahan/Produk;212.0;6.0;10.0;29.1;0.0;0.0;sayur;100;tidak_dibatasi;1
+DP058;Tinira ninahu nggaluku;Sayuran;Olahan/Produk;33.0;1.2;1.3;4.1;3.1;161.0;sayur;100;dibatasi;1
+DP059;Tumis bayam bersantan;Sayuran;Olahan/Produk;48.0;1.4;4.2;2.6;0.5;0.0;sayur;100;tidak_dibatasi;1
+DP060;Waluh balamak;Sayuran;Olahan/Produk;45.0;0.8;0.9;8.1;7.9;61.0;sayur;100;dibatasi;1
+DP061;Woku ubi;Sayuran;Olahan/Produk;143.0;3.1;7.8;15.0;7.0;353.0;sayur;100;dibatasi;1
+EP001;Barongko;Buah;Olahan/Produk;159.0;3.1;5.8;23.5;0.0;46.0;camilan;100;dibatasi;1
+EP002;Dodol nanas;Buah;Olahan/Produk;338.0;1.5;1.2;80.3;0.0;0.0;camilan;100;gula_manis;1
+EP003;Getuk pisang;Buah;Olahan/Produk;144.0;1.1;0.4;34.1;0.4;0.0;camilan;100;dibatasi;1
+EP004;Keripik lampung;Buah;Olahan/Produk;485.0;1.7;22.0;69.7;0.6;0.0;camilan;100;dibatasi;1
+EP005;Ledre pisang;Buah;Olahan/Produk;405.0;4.8;5.1;84.9;0.4;0.0;camilan;100;dibatasi;1
+EP006;Lempog durian;Buah;Olahan/Produk;320.0;3.5;5.7;63.7;4.9;0.0;camilan;100;dibatasi;1
+EP007;Loka anjoro;Buah;Olahan/Produk;163.0;1.1;4.3;30.0;0.0;0.0;camilan;100;dibatasi;1
+EP008;Rica-rica taipa;Buah;Olahan/Produk;49.0;1.6;0.3;10.0;0.0;426.0;camilan;100;dibatasi;1
+EP009;Rujak aceh;Buah;Olahan/Produk;82.0;0.4;0.3;19.7;2.4;0.0;buah;100;dibatasi;1
+EP010;Sale kesemek;Buah;Olahan/Produk;296.0;1.1;0.6;71.4;0.0;0.0;camilan;100;dibatasi;1
+EP011;Sale pisang siam;Buah;Olahan/Produk;281.0;2.4;0.7;66.1;1.0;0.0;camilan;100;dibatasi;1
+EP012;Sale pisang, cilacap;Buah;Olahan/Produk;295.0;2.3;2.1;66.9;1.3;0.0;camilan;100;dibatasi;1
+EP013;Sanggara belanda;Buah;Olahan/Produk;242.0;6.4;7.1;38.2;0.0;0.0;camilan;100;dibatasi;1
+EP014;Tepung Pisang;Buah;Olahan/Produk;338.0;2.9;0.4;80.6;5.3;18.0;;100;tepung_olahan;0
+EP015;Tepung Sukun;Buah;Olahan/Produk;353.0;2.9;0.5;84.4;3.7;9.0;;100;tepung_olahan;0
+FP001;Ayam, ampela, goreng;Daging, Unggas;Olahan/Produk;270.0;32.3;11.2;9.9;0.0;980.0;sumber_protein;100;gorengan,hewani_olahan;1
+FP002;Ayam, usus, goreng;Daging, Unggas;Olahan/Produk;473.0;45.2;26.3;13.9;0.0;0.0;sumber_protein;100;gorengan,hewani_olahan;1
+FP003;Bebek, daging, goreng;Daging, Unggas;Olahan/Produk;300.0;24.0;20.7;4.5;0.0;34.0;sumber_protein;100;gorengan;1
+FP004;Buaya, daging, dendeng;Daging, Unggas;Olahan/Produk;365.0;49.6;4.8;30.8;0.0;500.0;sumber_protein;100;hewani_olahan;1
+FP005;Ham;Daging, Unggas;Olahan/Produk;384.0;16.9;35.0;0.3;0.0;112.0;sumber_protein;100;dibatasi;1
+FP006;Itik alabio, daging, dendeng, mentah;Daging, Unggas;Olahan/Produk;496.0;30.3;33.5;18.4;0.0;0.0;sumber_protein;100;hewani_olahan;1
+FP007;Kerupuk urat;Daging, Unggas;Olahan/Produk;588.0;53.7;40.9;1.2;0.0;1024.0;camilan;100;dibatasi;1
+FP008;Menjangan, daging, dendeng, mentah;Daging, Unggas;Olahan/Produk;322.0;55.8;2.0;22.7;0.0;765.0;sumber_protein;100;hewani_olahan;1
+FP009;Punai, daging, goreng;Daging, Unggas;Olahan/Produk;224.0;26.2;11.3;4.4;0.0;2.0;sumber_protein;100;gorengan;1
+FP010;Rusa, daging, dendeng, mentah;Daging, Unggas;Olahan/Produk;536.0;40.5;41.5;0.0;0.0;130.0;sumber_protein;100;hewani_olahan;0
+FP011;Sapi, abon;Daging, Unggas;Olahan/Produk;212.0;18.0;10.6;59.3;7.5;0.0;sumber_protein;100;hewani_olahan;1
+FP012;Sapi, abon, asli;Daging, Unggas;Olahan/Produk;358.0;14.6;16.1;38.6;2.5;0.0;sumber_protein;100;hewani_olahan;1
+FP013;Sapi, daging, asap;Daging, Unggas;Olahan/Produk;182.0;32.0;6.0;0.0;0.0;1620.0;sumber_protein;100;hewani_olahan;0
+FP014;Sapi, daging, dendeng, mentah;Daging, Unggas;Olahan/Produk;301.0;55.0;9.0;0.0;0.0;0.0;sumber_protein;100;hewani_olahan;0
+FP015;Sapi, daging, kornet;Daging, Unggas;Olahan/Produk;289.0;16.0;25.0;0.0;0.0;794.0;sumber_protein;100;hewani_olahan;0
+FP016;Sapi, daging, sosis (worst);Daging, Unggas;Olahan/Produk;448.0;14.5;42.3;2.3;0.0;765.0;sumber_protein;100;hewani_olahan;1
+FP017;Sapi, hati, sosis(liverworst);Daging, Unggas;Olahan/Produk;274.0;16.0;22.0;3.0;2.3;654.0;sumber_protein;100;hewani_olahan;1
+FP018;Sapi, paru, dendeng, mentah;Daging, Unggas;Olahan/Produk;360.0;57.3;6.0;19.2;0.0;1483.0;sumber_protein;100;hewani_olahan;1
+FP019;Sapi, paru, goreng;Daging, Unggas;Olahan/Produk;268.0;23.9;12.7;14.5;0.0;923.0;sumber_protein;100;gorengan,hewani_olahan;1
+FP020;Ulat sagu panggang;Daging, Unggas;Olahan/Produk;380.0;11.9;30.3;14.9;4.8;260.0;sumber_protein;100;hewani_olahan;1
+FP021;Ayam goreng church texas, dada;Daging, Unggas;Olahan/Produk;338.0;35.2;20.6;0.4;0.0;800.0;sumber_protein;100;gorengan;1
+FP022;Ayam goreng church,texas paha;Daging, Unggas;Olahan/Produk;287.0;31.0;15.7;1.7;0.0;723.0;sumber_protein;100;gorengan;1
+FP023;Ayam goreng church texas, sayap;Daging, Unggas;Olahan/Produk;295.0;34.0;16.0;1.5;0.0;771.0;sumber_protein;100;gorengan;1
+FP024;Ayam goreng kalasan, paha;Daging, Unggas;Olahan/Produk;275.0;37.4;12.2;1.3;0.0;176.0;sumber_protein;100;gorengan;1
+FP025;Ayam goreng kentucky, dada;Daging, Unggas;Olahan/Produk;298.0;34.2;16.8;0.1;0.0;741.0;sumber_protein;100;gorengan;1
+FP026;Ayam goreng Kentucky, paha;Daging, Unggas;Olahan/Produk;286.0;32.1;16.1;1.1;0.0;746.0;sumber_protein;100;gorengan;1
+FP027;Ayam goreng Kentucky,sayap;Daging, Unggas;Olahan/Produk;297.0;35.9;15.2;1.6;0.0;807.0;sumber_protein;100;gorengan;1
+FP028;Ayam goreng mbok berek dada;Daging, Unggas;Olahan/Produk;295.0;39.2;13.6;1.0;0.0;0.0;sumber_protein;100;gorengan;1
+FP029;Ayam goreng pasundan, dada;Daging, Unggas;Olahan/Produk;246.0;37.9;9.0;0.7;0.0;0.0;sumber_protein;100;gorengan;1
+FP030;Ayam goreng pasundan, paha;Daging, Unggas;Olahan/Produk;245.0;33.1;11.4;0.3;0.0;0.0;sumber_protein;100;gorengan;1
+FP031;Ayam goreng pioneer, dada;Daging, Unggas;Olahan/Produk;295.0;37.4;14.7;0.6;0.0;0.0;sumber_protein;100;gorengan;1
+FP032;Ayam goreng sukabumi, dada;Daging, Unggas;Olahan/Produk;244.0;36.7;9.2;1.0;0.0;0.0;sumber_protein;100;gorengan;1
+FP033;Ayam goreng sukabumi, paha;Daging, Unggas;Olahan/Produk;283.0;35.7;14.3;0.5;0.0;0.0;sumber_protein;100;gorengan;1
+FP034;Ayam taliwang;Daging, Unggas;Olahan/Produk;264.0;18.2;20.1;2.7;0.0;507.0;sumber_protein;100;tidak_dibatasi;1
+FP035;Babi hutan masak rica, masakan;Daging, Unggas;Olahan/Produk;491.0;24.6;16.3;0.2;0.0;1415.0;sumber_protein;100;hewani_olahan;1
+FP036;Beef burger;Daging, Unggas;Olahan/Produk;258.0;10.6;9.5;32.5;0.4;572.0;sumber_protein;100;tidak_dibatasi;1
+FP037;Beef teriyaki;Daging, Unggas;Olahan/Produk;151.0;8.6;3.1;22.3;0.3;377.0;sumber_protein;100;dibatasi;1
+FP038;Beef yakiniku;Daging, Unggas;Olahan/Produk;132.0;9.8;1.1;20.7;0.3;409.0;sumber_protein;100;dibatasi;1
+FP039;Brongkos;Daging, Unggas;Olahan/Produk;141.0;15.3;3.3;12.6;1.0;0.0;sumber_protein;100;dibatasi;1
+FP040;Bulgogi;Daging, Unggas;Olahan/Produk;72.0;11.4;4.9;1.4;1.7;509.0;sumber_protein;100;dibatasi;1
+FP041;Chicken teriyaki;Daging, Unggas;Olahan/Produk;168.0;13.0;9.6;7.5;0.8;959.0;sumber_protein;100;tidak_dibatasi;1
+FP042;Chikiniku;Daging, Unggas;Olahan/Produk;143.0;9.8;1.4;22.8;0.4;531.0;sumber_protein;100;dibatasi;1
+FP043;Coto mangkasara kuda;Daging, Unggas;Olahan/Produk;96.0;6.8;5.9;3.8;0.0;96.0;sumber_protein;100;dibatasi;1
+FP044;Coto makassar daging sapi;Daging, Unggas;Olahan/Produk;84.0;6.0;6.0;1.4;0.0;90.0;sumber_protein;100;tidak_dibatasi;1
+FP045;Djibokum;Daging, Unggas;Olahan/Produk;248.0;10.0;2.3;40.9;0.1;401.0;sumber_protein;100;dibatasi;1
+FP046;Empal (daging) Goreng, masakan;Daging, Unggas;Olahan/Produk;248.0;36.2;6.9;10.1;0.0;848.0;sumber_protein;100;gorengan;1
+FP047;Gulai kambing;Daging, Unggas;Olahan/Produk;126.0;4.2;9.4;6.2;0.0;302.0;sumber_protein;100;tidak_dibatasi;1
+FP048;Jangang bintatoeng;Daging, Unggas;Olahan/Produk;107.0;5.3;2.2;16.5;0.0;482.0;sumber_protein;100;dibatasi;1
+FP049;Kalio ayam;Daging, Unggas;Olahan/Produk;203.0;16.0;13.5;4.4;0.0;534.0;sumber_protein;100;tidak_dibatasi;1
+FP050;Kalio jeroan, masakan;Daging, Unggas;Olahan/Produk;163.0;16.5;9.0;4.1;0.0;570.0;sumber_protein;100;hewani_olahan;1
+FP051;Kalio kikil;Daging, Unggas;Olahan/Produk;122.0;13.8;5.7;3.9;0.0;519.0;sumber_protein;100;tidak_dibatasi;1
+FP052;Kalio otak, masakan;Daging, Unggas;Olahan/Produk;157.0;8.1;8.8;11.4;0.0;604.0;sumber_protein;100;hewani_olahan;1
+FP053;Lawar babi, masakan;Daging, Unggas;Olahan/Produk;174.0;17.0;10.0;3.0;0.0;0.0;sumber_protein;100;hewani_olahan;1
+FP054;Lawar penyu;Daging, Unggas;Olahan/Produk;141.0;23.0;1.5;7.6;0.0;0.0;sumber_protein;100;hewani_olahan;1
+FP055;Lawara jangang;Daging, Unggas;Olahan/Produk;159.0;5.0;10.9;10.1;0.0;400.0;sumber_protein;100;dibatasi;1
+FP056;Naan maran sapi;Daging, Unggas;Olahan/Produk;478.0;38.3;33.9;5.1;0.0;220.0;sumber_protein;100;dibatasi;1
+FP057;Nasu likku;Daging, Unggas;Olahan/Produk;196.0;14.5;8.3;15.9;0.0;386.0;sumber_protein;100;dibatasi;1
+FP058;Oramu ninahu ndawa olaho;Daging, Unggas;Olahan/Produk;117.0;13.7;5.0;4.3;0.0;0.0;sumber_protein;100;dibatasi;1
+FP059;Paniki masak santan, masakan;Daging, Unggas;Olahan/Produk;460.0;28.5;35.2;7.2;0.0;2002.0;sumber_protein;100;bumbu_tinggi_lemak_natrium;1
+FP060;Pelolah manuk;Daging, Unggas;Olahan/Produk;219.0;19.7;13.6;4.4;0.0;577.0;sumber_protein;100;dibatasi;1
+FP061;Rawon;Daging, Unggas;Olahan/Produk;60.0;5.4;2.5;4.0;0.0;0.0;sumber_protein;100;tidak_dibatasi;1
+FP062;Rendang sapi;Daging, Unggas;Olahan/Produk;193.0;22.6;7.9;7.8;0.0;0.0;sumber_protein;100;tidak_dibatasi;1
+FP063;RW, anjing, masakan;Daging, Unggas;Olahan/Produk;198.0;24.6;10.7;0.9;0.0;1604.0;sumber_protein;100;hewani_olahan;1
+FP064;Sate penyu;Daging, Unggas;Olahan/Produk;179.0;22.5;3.5;13.3;0.0;0.0;sumber_protein;100;hewani_olahan;1
+FP065;Sate pusut;Daging, Unggas;Olahan/Produk;274.0;12.9;18.6;13.6;0.0;609.0;sumber_protein;100;dibatasi;1
+FP066;Serapah penyu;Daging, Unggas;Olahan/Produk;174.0;13.1;12.2;2.2;0.0;0.0;sumber_protein;100;hewani_olahan;1
+FP067;Sie reuboh;Daging, Unggas;Olahan/Produk;474.0;11.2;42.5;11.7;0.0;677.0;sumber_protein;100;dibatasi;1
+FP068;Sop buntut;Daging, Unggas;Olahan/Produk;71.0;7.5;3.6;2.2;0.0;490.0;sumber_protein;100;tidak_dibatasi;1
+FP069;Sop daging sapi;Daging, Unggas;Olahan/Produk;49.0;5.8;0.5;5.3;0.0;391.0;sumber_protein;100;tidak_dibatasi;1
+FP070;Sop kaki sapi;Daging, Unggas;Olahan/Produk;68.0;9.0;1.9;3.7;0.0;435.0;sumber_protein;100;tidak_dibatasi;1
+FP071;Sop kambing;Daging, Unggas;Olahan/Produk;34.0;5.5;0.8;1.1;0.0;348.0;sumber_protein;100;tidak_dibatasi;1
+FP072;Sop konro;Daging, Unggas;Olahan/Produk;71.0;7.4;2.6;4.5;0.0;184.0;sumber_protein;100;dibatasi;1
+FP073;Sop saudara;Daging, Unggas;Olahan/Produk;89.0;7.2;5.0;3.9;0.0;274.0;sumber_protein;100;dibatasi;1
+FP074;Soto bandung;Daging, Unggas;Olahan/Produk;42.0;3.9;1.7;2.8;0.4;0.0;sumber_protein;100;dibatasi;1
+FP075;Soto banjar;Daging, Unggas;Olahan/Produk;110.0;2.9;9.5;3.2;0.0;36.0;sumber_protein;100;tidak_dibatasi;1
+FP076;Soto betawi;Daging, Unggas;Olahan/Produk;135.0;2.5;8.8;11.5;0.5;0.0;sumber_protein;100;tidak_dibatasi;1
+FP077;Soto jeroan, masakan;Daging, Unggas;Olahan/Produk;92.0;11.8;4.3;1.4;0.0;363.0;sumber_protein;100;hewani_olahan;1
+FP078;Soto kudus;Daging, Unggas;Olahan/Produk;38.0;2.6;2.3;1.8;0.2;0.0;sumber_protein;100;tidak_dibatasi;1
+FP079;Soto madura;Daging, Unggas;Olahan/Produk;60.0;3.5;4.5;1.3;0.0;0.0;sumber_protein;100;tidak_dibatasi;1
+FP080;Soto padang;Daging, Unggas;Olahan/Produk;127.0;5.9;6.6;11.0;0.7;0.0;sumber_protein;100;tidak_dibatasi;1
+FP081;Soto pekalongan;Daging, Unggas;Olahan/Produk;94.0;3.0;6.8;5.1;0.3;0.0;sumber_protein;100;dibatasi;1
+FP082;Soto pemalang;Daging, Unggas;Olahan/Produk;75.0;3.6;5.2;3.5;0.0;0.0;sumber_protein;100;dibatasi;1
+FP083;Soto sukaraja;Daging, Unggas;Olahan/Produk;80.0;3.2;3.5;9.0;0.3;0.0;sumber_protein;100;dibatasi;1
+FP084;Soto sulung;Daging, Unggas;Olahan/Produk;86.0;2.3;8.5;0.0;0.0;0.0;sumber_protein;100;tidak_dibatasi;0
+FP085;Sukiyaki;Daging, Unggas;Olahan/Produk;75.0;5.6;0.4;12.2;0.2;426.0;sumber_protein;100;dibatasi;1
+FP086;Tedong pallu basa;Daging, Unggas;Olahan/Produk;83.0;10.4;3.4;2.8;0.0;397.0;sumber_protein;100;dibatasi;1
+FP087;Tikus rica;Daging, Unggas;Olahan/Produk;257.0;18.8;18.5;3.8;0.0;1724.0;sumber_protein;100;dibatasi;1
+FP088;Tinoransa;Daging, Unggas;Olahan/Produk;516.0;17.7;49.5;0.0;0.0;1307.0;sumber_protein;100;tidak_dibatasi;0
+GP001;Bekicot, dendeng, mentah;Ikan, Kerang, Udang;Olahan/Produk;441.0;48.7;20.3;15.8;0.0;0.0;sumber_protein;100;hewani_olahan;1
+GP002;Belut, goreng;Ikan, Kerang, Udang;Olahan/Produk;417.0;25.9;19.4;32.0;0.0;71.0;sumber_protein;100;gorengan;1
+GP003;Cumi-cumi, goreng;Ikan, Kerang, Udang;Olahan/Produk;265.0;40.6;10.1;0.0;0.0;86.0;sumber_protein;100;gorengan;0
+GP004;Ikan asin, kering;Ikan, Kerang, Udang;Olahan/Produk;193.0;42.0;1.5;0.0;0.0;0.0;sumber_protein;100;hewani_olahan;0
+GP005;Ikan bandeng presto;Ikan, Kerang, Udang;Olahan/Produk;296.0;17.1;20.3;11.3;0.0;0.0;sumber_protein;100;tidak_dibatasi;1
+GP006;Ikan baung bakar;Ikan, Kerang, Udang;Olahan/Produk;144.0;17.8;5.8;5.2;0.0;168.0;sumber_protein;100;dibatasi;1
+GP007;Ikan Belida bakar;Ikan, Kerang, Udang;Olahan/Produk;128.0;18.0;3.0;7.2;0.0;293.0;sumber_protein;100;tidak_dibatasi;1
+GP008;Ikan cakalang asap,mentah;Ikan, Kerang, Udang;Olahan/Produk;204.0;34.2;5.6;1.9;0.0;176.0;sumber_protein;100;hewani_olahan;1
+GP009;Ikan cakalang asin, mentah;Ikan, Kerang, Udang;Olahan/Produk;198.0;36.5;2.2;5.5;0.0;4304.0;sumber_protein;100;hewani_olahan;1
+GP010;Ikan calo/ peda;Ikan, Kerang, Udang;Olahan/Produk;81.0;11.4;1.9;3.8;0.0;0.0;sumber_protein;100;tidak_dibatasi;1
+GP011;Ikan Gabus asap, mentah;Ikan, Kerang, Udang;Olahan/Produk;261.0;38.1;2.3;21.9;0.0;320.0;sumber_protein;100;hewani_olahan;1
+GP012;Ikan Gabus;Ikan, Kerang, Udang;Olahan/Produk;268.0;58.0;4.0;0.0;0.0;0.0;sumber_protein;100;tidak_dibatasi;0
+GP013;Ikan gete, goreng;Ikan, Kerang, Udang;Olahan/Produk;267.0;23.1;19.4;0.2;0.0;590.0;sumber_protein;100;gorengan;1
+GP014;Ikan hiu, kering;Ikan, Kerang, Udang;Olahan/Produk;298.0;46.3;3.6;20.2;0.0;957.0;sumber_protein;100;hewani_olahan;1
+GP015;Ikan katombo, asin;Ikan, Kerang, Udang;Olahan/Produk;162.0;31.7;2.8;0.3;0.0;4393.0;sumber_protein;100;hewani_olahan;1
+GP016;Ikan kayu;Ikan, Kerang, Udang;Olahan/Produk;302.0;70.7;1.9;0.4;0.0;345.0;sumber_protein;100;dibatasi;1
+GP017;Ikan Lais bakar;Ikan, Kerang, Udang;Olahan/Produk;147.0;17.5;6.5;5.4;0.0;142.0;sumber_protein;100;dibatasi;1
+GP018;Ikan lomak asin, mentah;Ikan, Kerang, Udang;Olahan/Produk;258.0;40.3;2.3;18.9;0.0;6227.0;sumber_protein;100;hewani_olahan;1
+GP019;Ikan Mas pepes;Ikan, Kerang, Udang;Olahan/Produk;209.0;15.2;11.3;11.8;0.5;74.0;sumber_protein;100;tidak_dibatasi;1
+GP020;Ikan mujahir goreng;Ikan, Kerang, Udang;Olahan/Produk;416.0;46.9;23.9;0.0;0.0;54.0;sumber_protein;100;gorengan;0
+GP021;Ikan Mujahir pepes;Ikan, Kerang, Udang;Olahan/Produk;121.0;21.7;2.8;0.8;0.0;58.0;sumber_protein;100;tidak_dibatasi;1
+GP022;Ikan mujahir, dendeng, mentah;Ikan, Kerang, Udang;Olahan/Produk;582.0;68.3;15.2;37.2;0.0;0.0;sumber_protein;100;hewani_olahan;1
+GP023;Ikan Papuyu bakar;Ikan, Kerang, Udang;Olahan/Produk;152.0;17.6;6.1;6.7;0.0;320.0;sumber_protein;100;dibatasi;1
+GP024;Ikan Patin bakar;Ikan, Kerang, Udang;Olahan/Produk;144.0;17.5;6.3;4.3;0.0;379.0;sumber_protein;100;tidak_dibatasi;1
+GP025;Ikan peda banjar;Ikan, Kerang, Udang;Olahan/Produk;156.0;28.0;4.0;2.0;0.0;59.0;sumber_protein;100;dibatasi;1
+GP026;Ikan pepetek;Ikan, Kerang, Udang;Olahan/Produk;32.0;4.4;2.0;0.0;28.6;1.0;sumber_protein;100;tidak_dibatasi;0
+GP027;Ikan Pindang banjar;Ikan, Kerang, Udang;Olahan/Produk;157.0;28.0;4.2;1.8;0.0;0.0;sumber_protein;100;dibatasi;1
+GP028;Ikan Pindang benggol;Ikan, Kerang, Udang;Olahan/Produk;170.0;31.0;4.2;0.0;0.0;0.0;sumber_protein;100;tidak_dibatasi;0
+GP029;Ikan Pindang layang;Ikan, Kerang, Udang;Olahan/Produk;153.0;30.0;2.8;0.0;0.0;0.0;sumber_protein;100;tidak_dibatasi;0
+GP030;Ikan Pindang selar;Ikan, Kerang, Udang;Olahan/Produk;142.0;27.0;3.0;0.0;0.0;0.0;sumber_protein;100;tidak_dibatasi;0
+GP031;Ikan sale;Ikan, Kerang, Udang;Olahan/Produk;534.0;40.2;39.3;4.9;2.0;673.0;sumber_protein;100;dibatasi;1
+GP032;Ikan sale lais;Ikan, Kerang, Udang;Olahan/Produk;415.0;61.3;17.6;2.9;0.0;381.0;sumber_protein;100;dibatasi;1
+GP033;Ikan saluang;Ikan, Kerang, Udang;Olahan/Produk;284.0;34.1;9.9;14.6;0.0;1767.0;sumber_protein;100;dibatasi;1
+GP034;Ikan sanggang;Ikan, Kerang, Udang;Olahan/Produk;240.0;21.7;7.7;20.7;0.0;2041.0;sumber_protein;100;dibatasi;1
+GP035;Ikan selar kuning;Ikan, Kerang, Udang;Olahan/Produk;138.0;27.0;3.3;0.0;0.0;0.0;sumber_protein;100;tidak_dibatasi;0
+GP036;Ikan selar kering;Ikan, Kerang, Udang;Olahan/Produk;194.0;38.0;3.5;0.0;0.0;0.0;sumber_protein;100;tidak_dibatasi;0
+GP037;Ikan sepat kering;Ikan, Kerang, Udang;Olahan/Produk;289.0;38.0;14.0;0.0;0.0;0.0;sumber_protein;100;tidak_dibatasi;0
+GP038;Ikan sunu, asin, mentah;Ikan, Kerang, Udang;Olahan/Produk;199.0;34.1;3.8;7.1;0.0;377.0;sumber_protein;100;hewani_olahan;1
+GP039;Ikan, tepung, mentah;Ikan, Kerang, Udang;Olahan/Produk;316.0;60.1;6.5;22.4;0.0;0.0;;100;tepung_olahan;0
+GP040;Ikan Teri nasi;Ikan, Kerang, Udang;Olahan/Produk;144.0;32.5;0.6;0.0;0.0;312.0;sumber_protein;100;tidak_dibatasi;0
+GP041;Ikan Teri, bubuk, mentah;Ikan, Kerang, Udang;Olahan/Produk;277.0;60.0;2.3;1.8;0.0;0.0;;100;tidak_dibatasi;0
+GP042;Ikan teri;Ikan, Kerang, Udang;Olahan/Produk;170.0;33.4;3.0;0.0;0.0;0.0;sumber_protein;100;tidak_dibatasi;0
+GP043;Ikan teri kering;Ikan, Kerang, Udang;Olahan/Produk;331.0;68.7;4.2;0.0;0.0;0.0;sumber_protein;100;tidak_dibatasi;0
+GP044;Ikan Teri, tepung, mentah;Ikan, Kerang, Udang;Olahan/Produk;347.0;48.8;6.4;19.6;0.0;0.0;;100;tepung_olahan;0
+GP045;Kerang, asap, mentah;Ikan, Kerang, Udang;Olahan/Produk;393.0;38.9;13.3;29.4;0.0;160.0;sumber_protein;100;hewani_olahan;1
+GP046;Kerang, dendeng, mentah;Ikan, Kerang, Udang;Olahan/Produk;357.0;41.1;10.0;25.6;0.0;0.0;sumber_protein;100;hewani_olahan;1
+GP047;Udang Rebon;Ikan, Kerang, Udang;Olahan/Produk;299.0;59.4;3.6;3.2;0.0;0.0;sumber_protein;100;tidak_dibatasi;1
+GP048;Rebung laut;Ikan, Kerang, Udang;Olahan/Produk;320.0;7.2;4.2;63.3;0.0;20.0;sumber_protein;100;dibatasi;1
+GP049;Sardines kaleng;Ikan, Kerang, Udang;Olahan/Produk;338.0;21.1;27.0;1.0;0.0;0.0;sumber_protein;100;tidak_dibatasi;1
+GP050;Teripang, dendeng, mentah;Ikan, Kerang, Udang;Olahan/Produk;462.0;39.1;32.4;3.5;0.0;315.0;sumber_protein;100;hewani_olahan;1
+GP051;Udang kering (Ebi);Ikan, Kerang, Udang;Olahan/Produk;278.0;62.6;4.1;2.2;0.0;540.0;sumber_protein;100;tidak_dibatasi;1
+GP052;Udang papay;Ikan, Kerang, Udang;Olahan/Produk;273.0;47.8;3.8;12.5;0.0;651.0;sumber_protein;100;dibatasi;1
+GP053;Abon haruwan;Ikan, Kerang, Udang;Olahan/Produk;513.0;23.7;37.0;21.3;0.0;61.0;sumber_protein;100;hewani_olahan;1
+GP054;Abon ikan;Ikan, Kerang, Udang;Olahan/Produk;435.0;27.2;20.2;36.1;0.0;0.0;sumber_protein;100;hewani_olahan;1
+GP055;Betok wadi;Ikan, Kerang, Udang;Olahan/Produk;145.0;16.3;7.0;4.1;0.0;69.0;sumber_protein;100;dibatasi;1
+GP056;Bou ninahu ndamate;Ikan, Kerang, Udang;Olahan/Produk;79.0;6.3;1.0;1.1;0.0;67.0;sumber_protein;100;dibatasi;1
+GP057;Bouiki ninahu nggaluku;Ikan, Kerang, Udang;Olahan/Produk;94.0;7.8;2.2;10.8;0.0;58.0;sumber_protein;100;dibatasi;1
+GP058;Cakalang asar (asap);Ikan, Kerang, Udang;Olahan/Produk;155.0;20.1;3.8;10.2;0.0;90.0;sumber_protein;100;hewani_olahan;1
+GP059;Dendeng belut;Ikan, Kerang, Udang;Olahan/Produk;382.0;55.7;14.1;8.0;0.0;0.0;sumber_protein;100;gorengan;1
+GP060;Dendeng mujahir;Ikan, Kerang, Udang;Olahan/Produk;598.0;74.3;26.9;9.2;0.0;0.0;sumber_protein;100;gorengan;1
+GP061;Fillet o-fish;Ikan, Kerang, Udang;Olahan/Produk;270.0;12.3;15.9;19.3;0.2;439.0;camilan;100;dibatasi;1
+GP062;Gete kuah asam;Ikan, Kerang, Udang;Olahan/Produk;75.0;8.2;2.0;6.0;0.0;260.0;sumber_protein;100;dibatasi;1
+GP063;Gulai asam keueung;Ikan, Kerang, Udang;Olahan/Produk;52.0;10.0;0.5;1.8;0.0;332.0;sumber_protein;100;dibatasi;1
+GP064;Gulai ikan paya;Ikan, Kerang, Udang;Olahan/Produk;148.0;10.0;9.8;5.0;0.0;525.0;sumber_protein;100;dibatasi;1
+GP065;Gulai ikan;Ikan, Kerang, Udang;Olahan/Produk;106.0;16.5;3.3;2.5;0.0;743.0;sumber_protein;100;tidak_dibatasi;1
+GP066;Gulai keumamah;Ikan, Kerang, Udang;Olahan/Produk;110.0;5.9;8.2;3.2;0.0;335.0;sumber_protein;100;dibatasi;1
+GP067;Gulai tiram;Ikan, Kerang, Udang;Olahan/Produk;132.0;9.0;7.2;7.8;0.0;285.0;sumber_protein;100;dibatasi;1
+GP068;Gurame asem manis;Ikan, Kerang, Udang;Olahan/Produk;192.0;12.7;10.1;12.7;0.0;0.0;sumber_protein;100;tidak_dibatasi;1
+GP069;Ikan asar merah;Ikan, Kerang, Udang;Olahan/Produk;146.0;17.7;5.9;5.6;0.0;170.0;sumber_protein;100;dibatasi;1
+GP070;Jambal goreng, masakan;Ikan, Kerang, Udang;Olahan/Produk;286.0;48.5;9.2;2.3;0.0;0.0;sumber_protein;100;gorengan;1
+GP071;Jukku pallu kaloa;Ikan, Kerang, Udang;Olahan/Produk;15.0;15.2;4.3;8.8;0.0;605.0;sumber_protein;100;dibatasi;1
+GP072;Kaholeo;Ikan, Kerang, Udang;Olahan/Produk;413.0;28.7;19.8;29.8;0.0;0.0;sumber_protein;100;dibatasi;1
+GP073;Lawara penjah;Ikan, Kerang, Udang;Olahan/Produk;207.0;7.4;15.4;9.6;0.0;683.0;sumber_protein;100;dibatasi;1
+GP074;Model ikan palembang;Ikan, Kerang, Udang;Olahan/Produk;79.0;2.2;4.0;8.6;0.0;147.0;camilan;100;dibatasi;1
+GP075;Mujahir acar kuning;Ikan, Kerang, Udang;Olahan/Produk;330.0;17.8;23.4;12.1;1.1;0.0;sumber_protein;100;tidak_dibatasi;1
+GP076;Parede baleh;Ikan, Kerang, Udang;Olahan/Produk;87.0;10.5;2.5;5.5;0.0;416.0;sumber_protein;100;dibatasi;1
+GP077;Pempek adaan;Ikan, Kerang, Udang;Olahan/Produk;162.0;4.9;3.0;27.8;0.0;488.0;camilan;100;dibatasi;1
+GP078;Pempek belida;Ikan, Kerang, Udang;Olahan/Produk;156.0;4.2;1.4;31.6;0.2;0.0;camilan;100;tidak_dibatasi;1
+GP079;Pempek kapal selam;Ikan, Kerang, Udang;Olahan/Produk;152.0;4.5;2.3;28.2;0.0;628.0;camilan;100;tidak_dibatasi;1
+GP080;Pempek kelesan;Ikan, Kerang, Udang;Olahan/Produk;211.0;12.3;6.1;26.6;0.4;0.0;camilan;100;dibatasi;1
+GP081;Pempek kulit;Ikan, Kerang, Udang;Olahan/Produk;243.0;5.2;7.3;39.1;0.0;555.0;camilan;100;dibatasi;1
+GP082;Pempek telur;Ikan, Kerang, Udang;Olahan/Produk;156.0;4.7;2.7;28.3;0.0;448.0;camilan;100;tidak_dibatasi;1
+GP083;Pempek tenggiri;Ikan, Kerang, Udang;Olahan/Produk;173.0;7.2;1.2;33.4;0.2;0.0;camilan;100;tidak_dibatasi;1
+GP084;Lele Bakar;Ikan, Kerang, Udang;Olahan/Produk;372.0;7.8;36.3;3.5;0.0;0.0;sumber_protein;100;tidak_dibatasi;1
+GP085;Pinda;Ikan, Kerang, Udang;Olahan/Produk;107.0;15.9;0.6;0.4;0.0;526.0;sumber_protein;100;dibatasi;1
+GP086;Pindang kenari;Ikan, Kerang, Udang;Olahan/Produk;124.0;9.5;9.6;0.0;0.0;370.0;sumber_protein;100;tidak_dibatasi;0
+GP087;Saboko gurita;Ikan, Kerang, Udang;Olahan/Produk;87.0;15.7;1.5;2.6;0.0;200.0;sumber_protein;100;dibatasi;1
+GP088;Saboko saltan;Ikan, Kerang, Udang;Olahan/Produk;113.0;17.1;3.6;3.0;0.0;40.0;sumber_protein;100;dibatasi;1
+GP089;Saboko sardin;Ikan, Kerang, Udang;Olahan/Produk;110.0;12.9;4.3;4.9;0.0;200.0;sumber_protein;100;dibatasi;1
+GP090;Sate Bandeng;Ikan, Kerang, Udang;Olahan/Produk;283.0;12.1;16.8;20.9;2.0;543.0;sumber_protein;100;dibatasi;1
+GP091;Sepi khas bima;Ikan, Kerang, Udang;Olahan/Produk;88.0;7.9;1.6;10.6;0.0;873.0;sumber_protein;100;dibatasi;1
+GP092;Tekwan;Ikan, Kerang, Udang;Olahan/Produk;53.0;1.9;0.9;9.4;0.0;174.0;camilan;100;dibatasi;1
+GP093;Teri belado;Ikan, Kerang, Udang;Olahan/Produk;365.0;23.7;22.3;17.5;0.0;0.0;sumber_protein;100;tidak_dibatasi;1
+GP094;Tumis bandeng;Ikan, Kerang, Udang;Olahan/Produk;189.0;11.3;15.7;0.6;0.0;314.0;sumber_protein;100;dibatasi;1
+GP095;Tumis keumamah;Ikan, Kerang, Udang;Olahan/Produk;300.0;14.5;20.0;15.5;4.5;0.0;sumber_protein;100;dibatasi;1
+HP001;Telur ayam dadar;Telur;Olahan/Produk;251.0;16.3;19.4;1.4;0.0;0.0;sumber_protein;100;tidak_dibatasi;1
+HP002;Telur bebek, asin, mentah;Telur;Olahan/Produk;179.0;13.6;13.3;4.4;0.0;483.0;sumber_protein;100;hewani_olahan;1
+HP003;Telur bebek dadar;Telur;Olahan/Produk;301.0;20.0;23.7;0.0;0.0;0.0;sumber_protein;100;tidak_dibatasi;0
+HP004;Ikan, telur, asin, mentah;Telur;Olahan/Produk;358.0;20.7;26.4;9.4;0.0;2684.0;sumber_protein;100;hewani_olahan;1
+HP005;Bayau mi balu;Telur;Olahan/Produk;313.0;6.0;12.2;44.8;0.0;0.0;sumber_protein;100;dibatasi;1
+HP006;Cucuru bayau;Telur;Olahan/Produk;349.0;6.8;18.7;38.3;0.0;0.0;sumber_protein;100;dibatasi;1
+HP007;Kalio telur;Telur;Olahan/Produk;193.0;10.6;12.4;9.7;0.0;540.0;sumber_protein;100;tidak_dibatasi;1
+JP001;Es krim;Susu;Olahan/Produk;210.0;4.0;12.5;20.6;0.0;78.0;camilan;100;gula_manis;1
+JP002;Hangop;Susu;Olahan/Produk;65.0;10.0;1.0;3.5;0.0;126.0;;100;tidak_dibatasi;0
+JP003;Keju;Susu;Olahan/Produk;326.0;22.8;20.3;13.1;0.0;1410.0;;100;tidak_dibatasi;0
+JP004;Kwark (Quark);Susu;Olahan/Produk;242.0;19.0;17.0;3.0;0.0;37.0;;100;tidak_dibatasi;0
+JP005;Susu asam untuk bayi, bubuk;Susu;Olahan/Produk;418.0;19.0;9.0;65.5;0.0;188.0;;100;tidak_dibatasi;0
+JP006;Susu bubuk;Susu;Olahan/Produk;513.0;24.6;30.0;36.2;0.0;380.0;;100;tidak_dibatasi;0
+JP007;Susu kental manis;Susu;Olahan/Produk;343.0;8.2;10.0;55.0;0.0;150.0;;100;gula_manis;0
+JP008;Susu kental tak manis;Susu;Olahan/Produk;138.0;7.0;7.9;9.9;0.0;140.0;;100;tidak_dibatasi;0
+JP009;Susu skim, bubuk;Susu;Olahan/Produk;359.0;35.6;1.0;52.0;0.0;470.0;;100;tidak_dibatasi;0
+JP010;Susu skim, segar;Susu;Olahan/Produk;36.0;3.5;0.1;5.1;0.0;38.0;;100;tidak_dibatasi;0
+JP011;Yoghurt, segar;Susu;Olahan/Produk;52.0;3.3;2.5;4.0;0.0;40.0;;100;tidak_dibatasi;0
+NP001;Balichong;Bumbu;Olahan/Produk;152.0;13.2;0.8;22.9;1.5;120.0;;100;tidak_dibatasi;0
+NP002;Bekasam;Bumbu;Olahan/Produk;116.0;11.9;4.9;6.1;3.5;711.0;;100;tidak_dibatasi;0
+NP003;Bekasang;Bumbu;Olahan/Produk;78.0;11.4;2.0;3.6;0.4;4016.0;;100;tidak_dibatasi;0
+NP004;Cuka;Bumbu;Olahan/Produk;21.0;0.1;0.1;5.0;0.0;21.0;;100;tidak_dibatasi;0
+NP005;Kecap;Bumbu;Olahan/Produk;71.0;5.7;1.3;9.0;0.0;1114.0;;100;bumbu_tinggi_lemak_natrium;0
+NP006;Petis ikan;Bumbu;Olahan/Produk;165.0;20.0;0.2;20.8;0.0;0.0;;100;tidak_dibatasi;0
+NP007;Petis udang kering;Bumbu;Olahan/Produk;345.0;23.8;1.4;59.3;0.0;1199.0;;100;tidak_dibatasi;0
+NP008;Petis udang pasta;Bumbu;Olahan/Produk;220.0;15.0;0.9;38.0;2.3;7981.0;;100;tidak_dibatasi;0
+NP009;Saos tomat;Bumbu;Olahan/Produk;110.0;2.0;0.4;24.5;0.9;890.0;;100;tidak_dibatasi;0
+NP010;Tempoya;Bumbu;Olahan/Produk;110.0;1.7;1.3;21.9;2.6;597.0;;100;tidak_dibatasi;0
+NP011;Terasi;Bumbu;Olahan/Produk;155.0;22.3;2.9;9.9;2.7;1664.0;;100;tidak_dibatasi;0
+NP012;Terasi dobo;Bumbu;Olahan/Produk;191.0;33.1;3.6;6.6;1.6;650.0;;100;tidak_dibatasi;0
+NP013;Terasi merah;Bumbu;Olahan/Produk;174.0;30.0;3.5;5.6;2.2;7850.0;;100;tidak_dibatasi;0
+AR001;Beras giling, mentah;Serealia;Tunggal/Single;357.0;8.4;1.7;77.1;0.2;27.0;makanan_pokok;100;tidak_dibatasi;0
+AR002;Beras giling var pelita, mentah;Serealia;Tunggal/Single;369.0;9.5;1.4;77.1;0.4;34.0;camilan;100;tidak_dibatasi;0
+AR003;Beras giling var rojolele, mentah;Serealia;Tunggal/Single;357.0;8.4;1.7;77.1;0.2;34.0;makanan_pokok;100;tidak_dibatasi;0
+AR004;Beras hitam, mentah;Serealia;Tunggal/Single;351.0;8.0;1.3;76.9;20.1;15.0;makanan_pokok;100;tidak_dibatasi;0
+AR005;Beras jagung kuning, kering, mentah;Serealia;Tunggal/Single;358.0;5.5;0.1;82.7;10.0;1.0;makanan_pokok;100;tidak_dibatasi;0
+AR006;Beras jagung putih,kering, mentah;Serealia;Tunggal/Single;307.0;4.8;0.1;71.8;10.0;1.0;makanan_pokok;100;tidak_dibatasi;0
+AR007;Beras ketan hitam tumbuk, mentah;Serealia;Tunggal/Single;360.0;8.0;2.3;74.5;1.0;11.0;makanan_pokok;100;tidak_dibatasi;0
+AR008;Beras ketan putih tumbuk;Serealia;Tunggal/Single;361.0;7.4;0.8;78.4;0.4;3.0;makanan_pokok;100;tidak_dibatasi;0
+AR009;Beras ladang, mentah;Serealia;Tunggal/Single;376.0;7.5;3.8;78.0;5.9;10.0;makanan_pokok;100;tidak_dibatasi;0
+AR010;Beras menir, mentah;Serealia;Tunggal/Single;362.0;7.7;4.4;73.0;0.2;90.0;makanan_pokok;100;tidak_dibatasi;0
+AR011;Beras parboiled;Serealia;Tunggal/Single;353.0;6.8;0.6;80.0;0.5;2.0;makanan_pokok;100;tidak_dibatasi;0
+AR012;Beras tumbuk, mentah;Serealia;Tunggal/Single;354.0;7.8;0.4;79.9;3.8;5.0;makanan_pokok;100;tidak_dibatasi;0
+AR013;Beras tumbuk merah,;Serealia;Tunggal/Single;352.0;7.3;0.9;76.2;0.8;10.0;makanan_pokok;100;tidak_dibatasi;0
+AR014;Cantel, mentah;Serealia;Tunggal/Single;366.0;11.0;3.3;73.0;1.2;7.0;camilan;100;tidak_dibatasi;0
+AR015;Jagung muda, kuning,;Serealia;Tunggal/Single;147.0;5.1;0.7;31.5;1.3;5.0;makanan_pokok;100;tidak_dibatasi;0
+AR016;Jagung kuning pipil, kering;Serealia;Tunggal/Single;366.0;9.8;7.3;69.1;2.2;5.0;makanan_pokok;100;tidak_dibatasi;0
+AR017;Jagung pipil var, harapan, kering;Serealia;Tunggal/Single;367.0;6.2;5.1;76.2;2.6;1.0;makanan_pokok;100;tidak_dibatasi;0
+AR018;Jagung pipil var, metro, kering;Serealia;Tunggal/Single;368.0;5.5;4.6;78.0;2.9;1.0;makanan_pokok;100;tidak_dibatasi;0
+AR019;Jali, mentah;Serealia;Tunggal/Single;324.0;11.0;4.0;61.0;3.1;0.0;camilan;100;tidak_dibatasi;0
+AR020;Jawawut, mentah;Serealia;Tunggal/Single;364.0;9.7;3.5;73.4;8.2;7.0;camilan;100;tidak_dibatasi;0
+AR021;Jampang huma,;Serealia;Tunggal/Single;350.0;6.2;1.4;78.2;1.7;53.0;camilan;100;tidak_dibatasi;0
+BR001;Arrowroot, segar;Umbi Berpati;Tunggal/Single;102.0;1.0;0.2;24.1;1.7;36.0;makanan_pokok;100;tidak_dibatasi;0
+BR002;Batatas gembili, segar;Umbi Berpati;Tunggal/Single;76.0;1.1;0.9;16.0;4.2;10.0;makanan_pokok;100;tidak_dibatasi;0
+BR003;Batatas kelapa, ubi,;Umbi Berpati;Tunggal/Single;89.0;1.1;0.1;21.0;4.0;20.0;makanan_pokok;100;tidak_dibatasi;0
+BR004;Belitung, talas, segar;Umbi Berpati;Tunggal/Single;145.0;1.2;0.4;34.2;1.5;6.0;makanan_pokok;100;tidak_dibatasi;0
+BR005;Bengkuang, segar;Umbi Berpati;Tunggal/Single;59.0;1.4;0.2;12.8;1.0;2.0;makanan_pokok;100;tidak_dibatasi;0
+BR006;Bentul (Komba), talas,;Umbi Berpati;Tunggal/Single;98.0;1.6;0.7;20.9;0.7;0.0;makanan_pokok;100;tidak_dibatasi;0
+BR007;Gadeng/Gadung,;Umbi Berpati;Tunggal/Single;322.0;2.4;0.6;76.6;0.0;5.0;makanan_pokok;100;tidak_dibatasi;0
+BR008;Gadung, ubi, segar;Umbi Berpati;Tunggal/Single;100.0;0.9;0.3;23.5;2.1;8.0;makanan_pokok;100;tidak_dibatasi;0
+BR009;Ganyong, segar;Umbi Berpati;Tunggal/Single;77.0;0.6;0.2;18.4;0.8;0.0;makanan_pokok;100;tidak_dibatasi;0
+BR010;Gembili, ubi, segar;Umbi Berpati;Tunggal/Single;131.0;1.1;0.2;31.3;1.1;10.0;makanan_pokok;100;tidak_dibatasi;0
+BR011;Hofa/Ubi hutan, segar;Umbi Berpati;Tunggal/Single;127.0;1.2;0.5;29.5;3.4;3.0;makanan_pokok;100;tidak_dibatasi;0
+BR012;Kaburan, ubi, segar;Umbi Berpati;Tunggal/Single;133.0;1.0;0.2;32.2;0.7;10.0;makanan_pokok;100;tidak_dibatasi;0
+BR013;Kentang, segar;Umbi Berpati;Tunggal/Single;62.0;2.1;0.2;13.5;0.5;7.0;makanan_pokok;100;tidak_dibatasi;0
+BR014;Kentang hitam, segar;Umbi Berpati;Tunggal/Single;142.0;0.9;0.4;33.7;5.4;22.0;makanan_pokok;100;tidak_dibatasi;0
+BR015;Keribang, ubi, segar;Umbi Berpati;Tunggal/Single;137.0;1.3;1.1;29.8;0.6;10.0;makanan_pokok;100;tidak_dibatasi;0
+BR016;Ketela pohon/singkong;Umbi Berpati;Tunggal/Single;154.0;1.0;0.3;36.8;0.9;2.0;makanan_pokok;100;tidak_dibatasi;0
+BR017;Lepok/Ubi rumput;Umbi Berpati;Tunggal/Single;181.0;2.8;1.2;39.8;10.7;116.0;makanan_pokok;100;tidak_dibatasi;0
+BR018;Sagu aren, kering;Umbi Berpati;Tunggal/Single;355.0;0.6;1.1;85.6;0.3;2.0;makanan_pokok;100;tidak_dibatasi;0
+BR019;Sagu aren, segar;Umbi Berpati;Tunggal/Single;231.0;0.6;0.2;56.6;3.2;7.0;makanan_pokok;100;tidak_dibatasi;0
+BR020;Sagu kasbi segar;Umbi Berpati;Tunggal/Single;230.0;0.6;0.2;56.5;3.0;100.0;makanan_pokok;100;tidak_dibatasi;0
+BR021;Sagu lempeng;Umbi Berpati;Tunggal/Single;347.0;0.9;0.3;85.2;4.7;11.0;makanan_pokok;100;tidak_dibatasi;0
+BR022;Sagu singkong, kering;Umbi Berpati;Tunggal/Single;362.0;0.5;0.3;86.9;0.0;0.0;makanan_pokok;100;tidak_dibatasi;0
+BR023;Sente, talas, segar;Umbi Berpati;Tunggal/Single;353.0;0.7;0.2;84.7;6.6;30.0;makanan_pokok;100;tidak_dibatasi;0
+BR024;Suweg, talas, segar;Umbi Berpati;Tunggal/Single;74.0;1.4;0.1;17.2;1.4;7.0;makanan_pokok;100;tidak_dibatasi;0
+BR025;Talas bogor, segar;Umbi Berpati;Tunggal/Single;108.0;1.4;0.4;25.0;0.9;10.0;makanan_pokok;100;tidak_dibatasi;0
+BR026;Talas pontianak, segar;Umbi Berpati;Tunggal/Single;163.0;2.3;0.5;36.4;0.7;14.0;makanan_pokok;100;tidak_dibatasi;0
+BR027;Talas viqueque, segar;Umbi Berpati;Tunggal/Single;115.0;1.8;0.5;25.9;8.6;1.0;makanan_pokok;100;tidak_dibatasi;0
+BR028;Ubi jalar, kuning, segar;Umbi Berpati;Tunggal/Single;119.0;0.5;0.4;25.1;4.2;3.0;makanan_pokok;100;tidak_dibatasi;0
+BR029;Ubi jalar manis, segar;Umbi Berpati;Tunggal/Single;83.0;1.5;0.2;18.8;0.6;52.0;makanan_pokok;100;tidak_dibatasi;0
+BR030;Ubi jalar merah, segar;Umbi Berpati;Tunggal/Single;151.0;1.6;0.3;35.4;0.7;92.0;makanan_pokok;100;tidak_dibatasi;0
+BR031;Ubi jalar putih, segar;Umbi Berpati;Tunggal/Single;88.0;0.4;0.4;20.6;4.0;2.0;makanan_pokok;100;tidak_dibatasi;0
+BR032;Ubi jalar tinta/kemayung;Umbi Berpati;Tunggal/Single;108.0;0.5;0.4;25.6;4.2;1.0;makanan_pokok;100;tidak_dibatasi;0
+BR033;Umbi Uwi, segar;Umbi Berpati;Tunggal/Single;120.0;2.8;0.5;82.3;2.6;12.0;makanan_pokok;100;tidak_dibatasi;0
+CR001;Kacang arab, kering;Kacang, Biji, Bean;Tunggal/Single;330.0;23.8;1.4;60.2;17.4;24.0;sumber_protein;100;tidak_dibatasi;0
+CR002;Kacang babi, kering;Kacang, Biji, Bean;Tunggal/Single;341.0;30.4;3.2;51.3;4.5;13.0;sumber_protein;100;tidak_dibatasi;0
+CR003;Kacang belimbing kecipir, kering;Kacang, Biji, Bean;Tunggal/Single;400.0;34.4;16.9;34.1;10.7;37.0;sumber_protein;100;tidak_dibatasi;0
+CR004;Kacang beracun, segar;Kacang, Biji, Bean;Tunggal/Single;118.0;4.4;1.5;21.6;0.0;10.0;sumber_protein;100;tidak_dibatasi;0
+CR005;Kacang bogor, kering;Kacang, Biji, Bean;Tunggal/Single;370.0;16.0;6.0;65.0;26.3;44.0;sumber_protein;100;tidak_dibatasi;0
+CR006;Kacang bogor, segar;Kacang, Biji, Bean;Tunggal/Single;165.0;7.7;3.1;27.4;2.5;6.0;sumber_protein;100;tidak_dibatasi;0
+CR007;Kacang endel, biji, kering;Kacang, Biji, Bean;Tunggal/Single;331.0;25.0;1.0;58.0;23.6;12.0;sumber_protein;100;tidak_dibatasi;0
+CR008;Kacang ercis, segar;Kacang, Biji, Bean;Tunggal/Single;129.0;12.4;0.7;18.3;28.6;4.0;sumber_protein;100;tidak_dibatasi;0
+CR009;kacang galing, segar;Kacang, Biji, Bean;Tunggal/Single;336.0;23.1;1.7;59.5;0.0;0.0;sumber_protein;100;tidak_dibatasi;0
+CR010;Kacang gude, biji, kering;Kacang, Biji, Bean;Tunggal/Single;316.0;20.7;1.0;58.0;4.6;16.0;sumber_protein;100;tidak_dibatasi;0
+CR011;Kacang gude, biji, segar;Kacang, Biji, Bean;Tunggal/Single;114.0;7.0;0.6;20.8;4.4;4.0;sumber_protein;100;tidak_dibatasi;0
+CR012;Kacang hijau var, bakti, kering;Kacang, Biji, Bean;Tunggal/Single;350.0;17.1;1.8;70.7;5.7;46.0;sumber_protein;100;tidak_dibatasi;0
+CR013;Kacang hijau var, siwalik, kering;Kacang, Biji, Bean;Tunggal/Single;339.0;20.8;2.1;64.6;7.4;45.0;sumber_protein;100;tidak_dibatasi;0
+CR014;Kacang hijau, kering;Kacang, Biji, Bean;Tunggal/Single;323.0;22.9;1.5;56.8;7.5;42.0;sumber_protein;100;tidak_dibatasi;0
+CR015;Kacang hitam, kering;Kacang, Biji, Bean;Tunggal/Single;346.0;16.6;1.7;66.1;22.8;3.0;sumber_protein;100;tidak_dibatasi;0
+CR016;Kacang kapri, segar;Kacang, Biji, Bean;Tunggal/Single;98.0;6.7;0.4;17.7;6.2;6.0;sumber_protein;100;tidak_dibatasi;0
+CR017;Kacang kedelai, kering;Kacang, Biji, Bean;Tunggal/Single;381.0;40.4;16.7;24.9;3.2;210.0;sumber_protein;100;tidak_dibatasi;0
+CR018;Kacang kedelai, segar;Kacang, Biji, Bean;Tunggal/Single;286.0;30.2;15.6;30.1;2.9;28.0;sumber_protein;100;tidak_dibatasi;0
+CR019;Kacang kincai, kering;Kacang, Biji, Bean;Tunggal/Single;444.0;19.9;16.0;55.0;0.0;0.0;sumber_protein;100;tidak_dibatasi;0
+CR020;Kacang komak, segar;Kacang, Biji, Bean;Tunggal/Single;327.0;16.4;4.3;55.8;0.5;22.0;sumber_protein;100;tidak_dibatasi;0
+CR021;Kacang kuning, kering;Kacang, Biji, Bean;Tunggal/Single;355.0;17.0;2.5;66.0;15.1;1.0;sumber_protein;100;tidak_dibatasi;0
+CR022;Kacang lebui /iris, kering;Kacang, Biji, Bean;Tunggal/Single;346.0;16.5;1.5;66.6;37.3;17.0;sumber_protein;100;tidak_dibatasi;0
+CR023;Kacang mentega, kering;Kacang, Biji, Bean;Tunggal/Single;344.0;16.7;2.1;64.6;13.0;1.0;sumber_protein;100;tidak_dibatasi;0
+CR024;Kacang merah /banda, kering;Kacang, Biji, Bean;Tunggal/Single;350.0;13.9;3.0;66.9;26.3;19.0;sumber_protein;100;tidak_dibatasi;0
+CR025;Kacang merah tua, kering;Kacang, Biji, Bean;Tunggal/Single;280.0;16.7;1.6;63.2;4.6;19.0;sumber_protein;100;tidak_dibatasi;0
+CR026;Kacang merah, kering;Kacang, Biji, Bean;Tunggal/Single;314.0;22.1;1.1;56.2;4.0;11.0;sumber_protein;100;tidak_dibatasi;0
+CR027;Kacang merah, segar;Kacang, Biji, Bean;Tunggal/Single;171.0;11.0;2.2;28.0;2.1;7.0;sumber_protein;100;tidak_dibatasi;0
+CR028;Kacang mete/biji jambu monyet, segar;Kacang, Biji, Bean;Tunggal/Single;616.0;16.3;48.4;28.7;0.9;26.0;sumber_protein;100;tidak_dibatasi;0
+CR029;Kacang panjang, biji, kering;Kacang, Biji, Bean;Tunggal/Single;357.0;17.3;1.5;68.6;10.6;16.0;sumber_protein;100;tidak_dibatasi;0
+CR030;Kacang tanah sangan;Kacang, Biji, Bean;Tunggal/Single;560.0;29.5;43.0;24.1;2.9;34.0;sumber_protein;100;tidak_dibatasi;0
+CR031;Kacang tanah sangan tangan selaput;Kacang, Biji, Bean;Tunggal/Single;559.0;26.9;44.2;23.6;2.6;33.0;sumber_protein;100;tidak_dibatasi;0
+CR032;Kacang tanah, kering;Kacang, Biji, Bean;Tunggal/Single;525.0;27.9;42.7;17.4;2.4;31.0;sumber_protein;100;tidak_dibatasi;0
+CR033;Kacang tolo / tunggak, kering;Kacang, Biji, Bean;Tunggal/Single;331.0;24.4;1.9;56.6;1.6;15.0;sumber_protein;100;tidak_dibatasi;0
+CR034;Kacang tunis, kering;Kacang, Biji, Bean;Tunggal/Single;351.0;12.2;1.2;72.9;29.5;1.0;sumber_protein;100;tidak_dibatasi;0
+CR035;Kacang uci, kering;Kacang, Biji, Bean;Tunggal/Single;358.0;23.4;2.4;60.6;7.4;13.0;sumber_protein;100;tidak_dibatasi;0
+CR036;Kacang urei, kering;Kacang, Biji, Bean;Tunggal/Single;354.0;12.8;1.8;69.3;26.1;1.0;sumber_protein;100;tidak_dibatasi;0
+CR037;Kenari banda, kering;Kacang, Biji, Bean;Tunggal/Single;616.0;13.9;56.2;13.7;0.0;11.0;sumber_protein;100;tidak_dibatasi;0
+CR038;Kenari, kering;Kacang, Biji, Bean;Tunggal/Single;657.0;15.0;66.0;13.0;0.0;3.0;sumber_protein;100;tidak_dibatasi;0
+CR039;Komak polong, segar;Kacang, Biji, Bean;Tunggal/Single;99.0;3.3;0.1;21.2;10.3;15.0;sumber_protein;100;tidak_dibatasi;0
+CR040;Koro andong, kering;Kacang, Biji, Bean;Tunggal/Single;356.0;20.5;4.1;61.6;7.0;18.0;sumber_protein;100;tidak_dibatasi;0
+CR041;Koro benguk, biji, kering;Kacang, Biji, Bean;Tunggal/Single;332.0;24.0;3.0;55.0;5.6;42.0;sumber_protein;100;tidak_dibatasi;0
+CR042;Koro kerupuk, biji, segar;Kacang, Biji, Bean;Tunggal/Single;125.0;8.3;0.7;22.1;2.2;16.0;sumber_protein;100;tidak_dibatasi;0
+CR043;Koro loke, biji, segar;Kacang, Biji, Bean;Tunggal/Single;33.0;2.7;0.2;7.9;3.5;2.0;sumber_protein;100;tidak_dibatasi;0
+CR044;Koro roay, kering;Kacang, Biji, Bean;Tunggal/Single;344.0;12.5;2.1;69.4;7.5;18.0;sumber_protein;100;tidak_dibatasi;0
+CR045;Koro wedus, biji, kering;Kacang, Biji, Bean;Tunggal/Single;338.0;22.2;1.5;61.0;5.8;43.0;sumber_protein;100;tidak_dibatasi;0
+CR046;Lamtoro biji, muda, segar;Kacang, Biji, Bean;Tunggal/Single;85.0;5.7;0.3;15.4;10.8;35.0;sumber_protein;100;tidak_dibatasi;0
+CR047;Lamtoro biji, tua, segar;Kacang, Biji, Bean;Tunggal/Single;148.0;10.6;0.5;26.2;17.0;28.0;sumber_protein;100;tidak_dibatasi;0
+CR048;Lamtoro var, gung tanpa kulit;Kacang, Biji, Bean;Tunggal/Single;367.0;46.4;5.4;32.5;2.6;65.0;sumber_protein;100;tidak_dibatasi;0
+CR049;Lamtoro var, lokal dengan kulit;Kacang, Biji, Bean;Tunggal/Single;336.0;23.8;1.2;59.7;15.4;134.0;sumber_protein;100;tidak_dibatasi;0
+CR050;Nangka, biji, segar;Kacang, Biji, Bean;Tunggal/Single;165.0;4.2;0.1;36.7;1.8;69.0;sumber_protein;100;tidak_dibatasi;0
+CR051;Saga merah terkupas, mentah;Kacang, Biji, Bean;Tunggal/Single;449.0;30.6;25.5;31.9;3.5;66.0;sumber_protein;100;tidak_dibatasi;0
+CR052;Wijen, mentah;Kacang, Biji, Bean;Tunggal/Single;568.0;19.3;51.1;18.1;3.6;18.0;sumber_protein;100;tidak_dibatasi;0
+DR001;Akar tonjong;Sayuran;Tunggal/Single;45.0;1.1;0.4;10.8;1.2;96.0;sayur;100;dibatasi;0
+DR002;Ale,toge, segar;Sayuran;Tunggal/Single;37.0;4.4;0.5;3.8;1.7;2.0;sayur;100;tidak_dibatasi;0
+DR003;Andaliman, segar;Sayuran;Tunggal/Single;99.0;4.6;1.0;18.0;8.5;0.0;;100;tidak_dibatasi;0
+DR004;Andewi, segar;Sayuran;Tunggal/Single;226.0;1.6;0.2;5.3;4.1;29.0;sayur;100;tidak_dibatasi;0
+DR005;Bakung, segar;Sayuran;Tunggal/Single;27.0;2.0;0.2;4.2;3.8;37.0;sayur;100;tidak_dibatasi;0
+DR006;Baligo, segar;Sayuran;Tunggal/Single;15.0;0.4;0.2;3.0;0.4;2.0;sayur;100;tidak_dibatasi;0
+DR007;Bawang bombay, segar;Sayuran;Tunggal/Single;43.0;1.4;0.2;10.3;2.0;12.0;;100;tidak_dibatasi;0
+DR008;Bayam, segar;Sayuran;Tunggal/Single;16.0;0.9;0.4;2.9;0.7;16.0;sayur;100;tidak_dibatasi;0
+DR009;Bayam merah, segar;Sayuran;Tunggal/Single;41.0;2.2;0.8;6.3;2.2;20.0;sayur;100;tidak_dibatasi;0
+DR010;Bit, segar;Sayuran;Tunggal/Single;41.0;1.6;0.1;9.6;2.6;29.0;sayur;100;tidak_dibatasi;0
+DR011;Buah kelor;Sayuran;Tunggal/Single;38.0;1.5;0.2;7.5;3.2;48.0;sayur;100;tidak_dibatasi;0
+DR012;Buah merah;Sayuran;Tunggal/Single;87.0;2.6;2.7;13.1;4.0;110.0;sayur;100;tidak_dibatasi;0
+DR013;Buncis, segar;Sayuran;Tunggal/Single;34.0;2.4;0.3;7.2;1.9;8.0;sayur;100;tidak_dibatasi;0
+DR014;Bunga pepaya, segar;Sayuran;Tunggal/Single;45.0;2.6;0.3;8.1;1.6;2.0;sayur;100;tidak_dibatasi;0
+DR015;Bunga turi, segar;Sayuran;Tunggal/Single;42.0;2.0;1.1;6.1;3.3;29.0;sayur;100;tidak_dibatasi;0
+DR016;Caisin, segar;Sayuran;Tunggal/Single;20.0;1.7;0.4;3.4;1.2;18.0;sayur;100;tidak_dibatasi;0
+DR017;Daun bangun-bangun, segar;Sayuran;Tunggal/Single;27.0;1.3;0.6;4.0;1.0;4.0;sayur;100;tidak_dibatasi;0
+DR018;Daun bawang merah, segar;Sayuran;Tunggal/Single;41.0;2.0;0.3;7.8;2.1;30.0;;100;tidak_dibatasi;0
+DR019;Daun bebuas, segar;Sayuran;Tunggal/Single;41.0;2.7;1.0;7.3;2.1;0.0;sayur;100;tidak_dibatasi;0
+DR020;Daun belem, segar;Sayuran;Tunggal/Single;50.0;4.4;1.4;7.8;1.9;0.0;sayur;100;tidak_dibatasi;0
+DR021;Daun bluntas, segar;Sayuran;Tunggal/Single;44.0;1.8;0.5;9.4;0.0;0.0;sayur;100;tidak_dibatasi;0
+DR022;Daun gandaria, segar;Sayuran;Tunggal/Single;63.0;3.1;0.3;14.0;2.1;3.0;sayur;100;tidak_dibatasi;0
+DR023;Daun gedi besar, segar;Sayuran;Tunggal/Single;58.0;2.9;0.7;10.0;3.3;30.0;sayur;100;tidak_dibatasi;0
+DR024;Daun gedi kecil, segar;Sayuran;Tunggal/Single;61.0;3.2;0.7;10.4;3.4;20.0;sayur;100;tidak_dibatasi;0
+DR025;Daun gelang, segar;Sayuran;Tunggal/Single;30.0;1.3;0.7;5.8;1.3;5.0;sayur;100;tidak_dibatasi;0
+DR026;Daun gunda bali, segar;Sayuran;Tunggal/Single;50.0;4.6;0.9;7.0;1.4;0.0;sayur;100;tidak_dibatasi;0
+DR027;Daun gunda serang, segar;Sayuran;Tunggal/Single;62.0;4.2;0.9;9.2;1.3;0.0;sayur;100;tidak_dibatasi;0
+DR028;Daun jambu mete muda, segar;Sayuran;Tunggal/Single;78.0;4.6;0.5;16.2;3.0;14.0;sayur;100;tidak_dibatasi;0
+DR029;Daun jampang, segar;Sayuran;Tunggal/Single;34.0;3.8;0.5;5.3;1.4;0.0;sayur;100;tidak_dibatasi;0
+DR030;Daun jawaw seluang, segar;Sayuran;Tunggal/Single;93.0;5.0;1.3;15.3;3.9;2.0;sayur;100;tidak_dibatasi;0
+DR031;Daun jonghe, segar;Sayuran;Tunggal/Single;27.0;2.1;0.7;4.4;2.0;0.0;sayur;100;tidak_dibatasi;0
+DR032;Daun kacang ma, segar;Sayuran;Tunggal/Single;36.0;2.9;0.6;6.8;1.8;7.0;sayur;100;tidak_dibatasi;0
+DR033;Daun kacang panjang, segar;Sayuran;Tunggal/Single;30.0;3.1;0.3;5.8;1.7;7.0;sayur;100;tidak_dibatasi;0
+DR034;Daun kasbi/singkong karet ,segar;Sayuran;Tunggal/Single;92.0;4.0;3.6;10.9;5.8;70.0;sayur;100;tidak_dibatasi;0
+DR035;Daun katuk, segar;Sayuran;Tunggal/Single;59.0;6.4;1.0;9.9;1.5;21.0;sayur;100;tidak_dibatasi;0
+DR036;Daun kecipir, segar;Sayuran;Tunggal/Single;52.0;5.0;0.5;8.5;0.0;6.0;sayur;100;tidak_dibatasi;0
+DR037;Daun kedondong, segar;Sayuran;Tunggal/Single;59.0;3.5;0.3;13.4;10.7;12.0;sayur;100;tidak_dibatasi;0
+DR038;Daun kelor, segar;Sayuran;Tunggal/Single;92.0;5.1;1.6;14.3;8.2;61.0;sayur;100;tidak_dibatasi;0
+DR039;Daun kemang, segar;Sayuran;Tunggal/Single;43.0;5.5;0.3;7.5;8.4;10.0;sayur;100;tidak_dibatasi;0
+DR040;Daun kenikir, segar;Sayuran;Tunggal/Single;45.0;3.7;0.5;6.6;5.8;6.0;sayur;100;tidak_dibatasi;0
+DR041;Daun kesum, segar;Sayuran;Tunggal/Single;48.0;4.5;0.8;9.1;1.6;11.0;sayur;100;tidak_dibatasi;0
+DR042;Daun kol sawi, segar;Sayuran;Tunggal/Single;22.0;2.1;0.5;3.6;0.9;19.0;sayur;100;tidak_dibatasi;0
+DR043;Daun koro, segar;Sayuran;Tunggal/Single;23.0;3.0;0.3;3.7;0.0;4.0;sayur;100;tidak_dibatasi;0
+DR044;Daun kubis, segar;Sayuran;Tunggal/Single;51.0;2.5;1.1;8.0;3.4;50.0;sayur;100;tidak_dibatasi;0
+DR045;Daun kumak, segar;Sayuran;Tunggal/Single;14.0;1.3;0.3;2.3;0.9;2.0;sayur;100;tidak_dibatasi;0
+DR046;Daun labu siam, segar;Sayuran;Tunggal/Single;34.0;4.0;0.4;4.7;3.5;16.0;sayur;100;tidak_dibatasi;0
+DR047;Daun labu waluh/kuning, segar;Sayuran;Tunggal/Single;34.0;3.6;0.6;4.5;2.9;16.0;sayur;100;tidak_dibatasi;0
+DR048;Daun lamtoro, segar;Sayuran;Tunggal/Single;87.0;8.3;1.8;14.4;3.3;10.0;sayur;100;tidak_dibatasi;0
+DR049;Daun leilem, segar;Sayuran;Tunggal/Single;76.0;2.8;0.2;15.8;3.1;6.0;sayur;100;tidak_dibatasi;0
+DR050;Daun leunca, segar;Sayuran;Tunggal/Single;49.0;4.7;0.5;8.1;0.0;0.0;sayur;100;tidak_dibatasi;0
+DR051;Daun lobak, segar;Sayuran;Tunggal/Single;30.0;2.3;0.4;5.8;3.2;16.0;sayur;100;tidak_dibatasi;0
+DR052;Daun lompong talas, segar;Sayuran;Tunggal/Single;44.0;3.0;0.8;7.4;3.3;3.0;sayur;100;tidak_dibatasi;0
+DR053;Daun mangkokan, segar;Sayuran;Tunggal/Single;57.0;3.7;0.3;11.8;0.0;0.0;sayur;100;tidak_dibatasi;0
+DR054;Daun matel ambon, segar;Sayuran;Tunggal/Single;71.0;6.8;1.6;11.5;4.6;0.0;sayur;100;tidak_dibatasi;0
+DR055;Daun melinjo, segar;Sayuran;Tunggal/Single;104.0;5.0;1.3;21.3;10.3;12.0;sayur;100;tidak_dibatasi;0
+DR056;Daun mengkudu, segar;Sayuran;Tunggal/Single;65.0;4.0;1.7;11.4;3.9;0.0;sayur;100;tidak_dibatasi;0
+DR057;Daun ndusuk, segar;Sayuran;Tunggal/Single;166.0;1.7;0.5;38.8;10.7;40.0;sayur;100;tidak_dibatasi;0
+DR058;Daun oyong, segar;Sayuran;Tunggal/Single;22.0;1.0;0.1;5.3;2.0;40.0;sayur;100;tidak_dibatasi;0
+DR059;Daun pakis, segar;Sayuran;Tunggal/Single;39.0;4.5;0.4;6.9;2.0;20.0;sayur;100;tidak_dibatasi;0
+DR060;Daun pakis longgiho, segar;Sayuran;Tunggal/Single;54.0;2.2;3.6;3.1;2.1;70.0;sayur;100;tidak_dibatasi;0
+DR061;Daun pakis wambateu, segar;Sayuran;Tunggal/Single;53.0;3.4;1.2;7.2;4.8;20.0;sayur;100;tidak_dibatasi;0
+DR062;Daun paku, segar;Sayuran;Tunggal/Single;29.0;3.4;0.1;6.5;4.3;19.0;sayur;100;tidak_dibatasi;0
+DR063;Daun pangi,segar;Sayuran;Tunggal/Single;104.0;3.9;0.6;17.9;8.3;4.0;sayur;100;tidak_dibatasi;0
+DR064;Daun pare, segar;Sayuran;Tunggal/Single;49.0;2.7;1.0;8.4;3.0;7.0;sayur;100;tidak_dibatasi;0
+DR065;Daun pepaya, segar;Sayuran;Tunggal/Single;87.0;8.0;2.0;11.9;1.5;4.0;sayur;100;tidak_dibatasi;0
+DR066;Daun pohpohan, segar;Sayuran;Tunggal/Single;37.0;2.5;0.8;6.9;2.6;0.0;sayur;100;tidak_dibatasi;0
+DR067;Daun selasih, segar;Sayuran;Tunggal/Single;62.0;4.0;0.5;10.5;5.3;3.0;sayur;100;tidak_dibatasi;0
+DR068;Daun semanggi, segar;Sayuran;Tunggal/Single;45.0;4.4;0.5;8.5;1.9;64.0;sayur;100;tidak_dibatasi;0
+DR069;Daun simpur, segar;Sayuran;Tunggal/Single;53.0;3.2;2.5;7.6;1.6;0.0;sayur;100;tidak_dibatasi;0
+DR070;Daun singkil, segar;Sayuran;Tunggal/Single;68.0;2.0;1.0;15.2;3.3;0.0;sayur;100;tidak_dibatasi;0
+DR071;Daun singkong, segar;Sayuran;Tunggal/Single;50.0;6.2;1.1;7.1;2.4;17.0;sayur;100;tidak_dibatasi;0
+DR072;Daun singkong ambon, segar;Sayuran;Tunggal/Single;144.0;12.7;1.2;25.2;10.2;44.0;sayur;100;tidak_dibatasi;0
+DR073;Daun singkong ampenan, segar;Sayuran;Tunggal/Single;50.0;6.2;1.1;7.1;2.4;49.0;sayur;100;tidak_dibatasi;0
+DR074;Daun singkong kopang, segar;Sayuran;Tunggal/Single;74.0;6.3;0.7;10.7;4.6;32.0;sayur;100;tidak_dibatasi;0
+DR075;Daun sintrong, segar;Sayuran;Tunggal/Single;36.0;2.6;0.9;6.1;1.7;64.0;sayur;100;tidak_dibatasi;0
+DR076;Daun talas, segar;Sayuran;Tunggal/Single;59.0;3.0;0.4;13.5;3.0;4.0;sayur;100;tidak_dibatasi;0
+DR077;Daun tespong, segar;Sayuran;Tunggal/Single;70.0;2.9;0.3;13.9;2.3;72.0;sayur;100;tidak_dibatasi;0
+DR078;Daun ubi kuning, segar;Sayuran;Tunggal/Single;62.0;3.7;0.3;11.1;6.4;10.0;sayur;100;tidak_dibatasi;0
+DR079;Daun ubi merah, segar;Sayuran;Tunggal/Single;48.0;3.0;0.3;10.8;1.4;33.0;sayur;100;tidak_dibatasi;0
+DR080;Daun ubi putih, segar;Sayuran;Tunggal/Single;46.0;2.8;0.2;8.2;4.8;10.0;sayur;100;tidak_dibatasi;0
+DR081;Daun ubi tinta, segar;Sayuran;Tunggal/Single;55.0;1.7;0.1;11.9;7.6;10.0;sayur;100;tidak_dibatasi;0
+DR082;Eceng, segar;Sayuran;Tunggal/Single;19.0;1.0;0.2;3.8;1.8;45.0;sayur;100;tidak_dibatasi;0
+DR083;Gambas (oyong), segar;Sayuran;Tunggal/Single;19.0;0.8;0.2;4.1;1.3;23.0;sayur;100;tidak_dibatasi;0
+DR084;Genjer, segar;Sayuran;Tunggal/Single;35.0;1.7;0.2;7.7;2.5;64.0;sayur;100;tidak_dibatasi;0
+DR085;Jagung muda / semi, segar;Sayuran;Tunggal/Single;35.0;2.2;0.1;7.4;1.9;353.0;sayur;100;tidak_dibatasi;0
+DR086;Jamur encik;Sayuran;Tunggal/Single;296.0;9.4;1.1;62.0;0.0;2.0;sayur;100;tidak_dibatasi;0
+DR087;Jamur kuping, kering;Sayuran;Tunggal/Single;294.0;16.0;0.9;64.6;46.5;174.0;sayur;100;tidak_dibatasi;0
+DR088;Jamur kuping, segar;Sayuran;Tunggal/Single;21.0;3.8;0.6;0.9;5.1;17.0;sayur;100;tidak_dibatasi;0
+DR089;Jamur merang, segar;Sayuran;Tunggal/Single;30.0;3.5;0.2;4.0;2.4;6.0;sayur;100;tidak_dibatasi;0
+DR090;Jamur tiram, segar;Sayuran;Tunggal/Single;30.0;1.9;0.1;5.5;3.6;22.0;sayur;100;tidak_dibatasi;0
+DR091;Jamur sagu;Sayuran;Tunggal/Single;48.0;1.9;3.2;2.8;1.0;100.0;sayur;100;tidak_dibatasi;0
+DR092;Jantung pisang, segar;Sayuran;Tunggal/Single;32.0;1.2;0.3;7.1;3.2;3.0;sayur;100;tidak_dibatasi;0
+DR093;Jengkol, segar;Sayuran;Tunggal/Single;192.0;5.4;0.3;40.7;1.5;60.0;sayur;100;tidak_dibatasi;0
+DR094;Jotang, segar;Sayuran;Tunggal/Single;34.0;1.9;0.3;7.1;3.5;59.0;sayur;100;tidak_dibatasi;0
+DR095;Kabau, segar;Sayuran;Tunggal/Single;130.0;6.7;0.3;25.2;2.9;1.0;sayur;100;tidak_dibatasi;0
+DR096;Kacang mekah, polong, segar;Sayuran;Tunggal/Single;22.0;1.1;1.0;3.4;1.1;2.0;sayur;100;tidak_dibatasi;0
+DR097;Kacang panjang, segar;Sayuran;Tunggal/Single;31.0;2.3;0.1;5.3;2.7;30.0;sayur;100;tidak_dibatasi;0
+DR098;Kacang ranti polong;Sayuran;Tunggal/Single;37.0;3.1;0.2;7.9;2.5;0.0;sayur;100;tidak_dibatasi;0
+DR099;Kalakai, segar;Sayuran;Tunggal/Single;38.0;2.4;0.2;6.6;5.8;7.0;sayur;100;tidak_dibatasi;0
+DR100;Kangkung, segar;Sayuran;Tunggal/Single;28.0;3.4;0.7;3.9;2.0;65.0;sayur;100;tidak_dibatasi;0
+DR101;Kangkung tondano;Sayuran;Tunggal/Single;43.0;1.8;0.2;8.4;4.3;30.0;sayur;100;tidak_dibatasi;0
+DR102;Kapri muda, segar;Sayuran;Tunggal/Single;45.0;3.3;0.2;9.0;1.8;2.0;sayur;100;tidak_dibatasi;0
+DR103;Karawila;Sayuran;Tunggal/Single;25.0;2.3;0.2;3.5;2.1;8.0;sayur;100;tidak_dibatasi;0
+DR104;Kecipir muda, segar;Sayuran;Tunggal/Single;32.0;2.9;0.2;5.8;5.5;3.0;sayur;100;tidak_dibatasi;0
+DR105;Kecombrang, segar;Sayuran;Tunggal/Single;34.0;0.9;1.0;6.7;2.6;47.0;sayur;100;tidak_dibatasi;0
+DR106;Kelawi,kluwih, segar;Sayuran;Tunggal/Single;118.0;1.5;0.3;27.2;5.0;2.0;sayur;100;tidak_dibatasi;0
+DR107;Kembang turi, segar;Sayuran;Tunggal/Single;51.0;1.8;0.6;9.6;5.0;22.0;sayur;100;tidak_dibatasi;0
+DR108;Kerokot, segar;Sayuran;Tunggal/Single;26.0;1.7;0.4;3.8;1.0;4.0;sayur;100;tidak_dibatasi;0
+DR109;Ketimun, segar;Sayuran;Tunggal/Single;8.0;0.2;0.2;1.4;0.3;2.0;sayur;100;tidak_dibatasi;0
+DR110;Ketimun krai, segar;Sayuran;Tunggal/Single;10.0;0.5;0.2;2.0;0.6;10.0;sayur;100;tidak_dibatasi;0
+DR111;Ketimun madura, segar;Sayuran;Tunggal/Single;9.0;0.5;0.1;1.9;0.7;2.0;sayur;100;tidak_dibatasi;0
+DR112;Komak, segar;Sayuran;Tunggal/Single;99.0;3.3;0.1;21.2;10.3;15.0;sayur;100;tidak_dibatasi;0
+DR113;Kool kembang;Sayuran;Tunggal/Single;25.0;2.4;0.2;4.9;1.6;47.0;sayur;100;tidak_dibatasi;0
+DR114;Kool merah,kool putih;Sayuran;Tunggal/Single;29.0;1.4;0.2;5.3;1.9;28.0;sayur;100;tidak_dibatasi;0
+DR115;Koro kerupuk, polong;Sayuran;Tunggal/Single;128.0;8.3;0.7;22.1;0.0;0.0;sayur;100;tidak_dibatasi;0
+DR116;Koro wedus, polong;Sayuran;Tunggal/Single;46.0;3.0;0.3;7.9;3.3;2.0;sayur;100;tidak_dibatasi;0
+DR117;Kucai, segar;Sayuran;Tunggal/Single;45.0;2.2;0.3;10.3;4.8;21.0;sayur;100;tidak_dibatasi;0
+DR118;Kucai muda (Lokio), segar;Sayuran;Tunggal/Single;42.0;3.8;0.6;7.8;4.9;22.0;sayur;100;tidak_dibatasi;0
+DR119;Kulit melinjo;Sayuran;Tunggal/Single;111.0;4.5;1.1;20.7;5.0;0.0;sayur;100;tidak_dibatasi;0
+DR120;Kundur, segar;Sayuran;Tunggal/Single;22.0;0.4;0.2;4.7;1.3;2.0;sayur;100;tidak_dibatasi;0
+DR121;Labu air, segar;Sayuran;Tunggal/Single;19.0;0.6;0.2;3.8;0.6;2.0;sayur;100;tidak_dibatasi;0
+DR122;Labu kuning, segar;Sayuran;Tunggal/Single;51.0;1.7;0.5;10.0;2.7;280.0;sayur;100;tidak_dibatasi;0
+DR123;Labu siam, segar;Sayuran;Tunggal/Single;30.0;0.6;0.1;6.7;6.2;3.0;sayur;100;tidak_dibatasi;0
+DR124;Labu waluh, segar;Sayuran;Tunggal/Single;32.0;1.1;0.1;6.6;0.5;1.0;sayur;100;tidak_dibatasi;0
+DR125;Lantar, segar;Sayuran;Tunggal/Single;34.0;2.2;0.3;5.5;2.9;3.0;sayur;100;tidak_dibatasi;0
+DR126;Lobak, segar;Sayuran;Tunggal/Single;21.0;0.9;0.1;4.2;1.4;49.0;sayur;100;tidak_dibatasi;0
+DR127;Lumai/Leunca, segar;Sayuran;Tunggal/Single;38.0;1.1;0.3;7.6;2.0;2.0;sayur;100;tidak_dibatasi;0
+DR128;Melinjo, segar;Sayuran;Tunggal/Single;66.0;5.0;0.7;13.3;0.0;0.0;sayur;100;tidak_dibatasi;0
+DR129;Mostarda metan -sawi;Sayuran;Tunggal/Single;33.0;2.3;0.5;4.7;1.8;20.0;sayur;100;tidak_dibatasi;0
+DR130;Nangka muda, segar;Sayuran;Tunggal/Single;57.0;2.0;0.4;11.3;8.3;1.0;sayur;100;tidak_dibatasi;0
+DR131;Paria putih, segar;Sayuran;Tunggal/Single;19.0;1.0;0.4;3.6;1.3;5.0;sayur;100;tidak_dibatasi;0
+DR132;Pepare ular, segar;Sayuran;Tunggal/Single;19.0;0.6;0.1;3.9;1.0;130.0;sayur;100;tidak_dibatasi;0
+DR133;Pepaya muda, segar;Sayuran;Tunggal/Single;29.0;2.1;0.1;4.9;2.1;22.0;sayur;100;tidak_dibatasi;0
+DR134;Petai, segar;Sayuran;Tunggal/Single;92.0;5.4;1.1;15.2;2.0;55.0;sayur;100;tidak_dibatasi;0
+DR135;Peterseli, segar;Sayuran;Tunggal/Single;53.0;3.7;1.0;9.0;0.0;18.0;sayur;100;tidak_dibatasi;0
+DR136;Pucuk lumai/daun leunca, segar;Sayuran;Tunggal/Single;33.0;4.5;0.4;2.8;0.0;2.0;sayur;100;tidak_dibatasi;0
+DR137;Putri malu, segar;Sayuran;Tunggal/Single;76.0;3.6;0.3;14.6;7.1;1.0;sayur;100;tidak_dibatasi;0
+DR138;Rebung, segar;Sayuran;Tunggal/Single;25.0;0.8;0.1;5.3;9.7;3.0;sayur;100;tidak_dibatasi;0
+DR139;Rimbang, segar;Sayuran;Tunggal/Single;75.0;1.6;0.6;15.8;10.0;20.0;sayur;100;tidak_dibatasi;0
+DR140;Rumput laut;Sayuran;Tunggal/Single;41.0;1.4;0.3;8.1;2.2;250.0;sayur;100;tidak_dibatasi;0
+DR141;Sawi, segar;Sayuran;Tunggal/Single;28.0;2.3;0.3;4.0;2.5;22.0;sayur;100;tidak_dibatasi;0
+DR142;Sawi putih / pecai, segar;Sayuran;Tunggal/Single;9.0;1.0;0.1;1.7;0.8;5.0;sayur;100;tidak_dibatasi;0
+DR143;Sawi taiwan, segar;Sayuran;Tunggal/Single;30.0;1.9;0.5;4.4;2.7;27.0;sayur;100;tidak_dibatasi;0
+DR144;Sawi tanah, segar;Sayuran;Tunggal/Single;19.0;1.3;0.2;2.9;2.2;17.0;sayur;100;tidak_dibatasi;0
+DR145;Selada, segar;Sayuran;Tunggal/Single;18.0;1.2;0.2;2.9;1.8;19.0;sayur;100;tidak_dibatasi;0
+DR146;Selada air, segar;Sayuran;Tunggal/Single;17.0;3.1;0.2;2.2;0.7;65.0;sayur;100;tidak_dibatasi;0
+DR147;Seledri, segar;Sayuran;Tunggal/Single;23.0;1.0;0.1;4.6;2.0;64.0;sayur;100;tidak_dibatasi;0
+DR148;Taoge, segar;Sayuran;Tunggal/Single;34.0;3.7;1.2;4.3;1.1;19.0;sayur;100;tidak_dibatasi;0
+DR149;Taoge kacang kedelai, segar;Sayuran;Tunggal/Single;76.0;9.0;2.6;6.4;0.7;5.0;sayur;100;tidak_dibatasi;0
+DR150;Taoge kacang tunggak, segar;Sayuran;Tunggal/Single;40.0;5.0;0.2;5.8;2.6;2.0;sayur;100;tidak_dibatasi;0
+DR151;Tebu terubuk (lilin), segar;Sayuran;Tunggal/Single;30.0;4.6;0.4;3.0;0.8;699.0;sayur;100;tidak_dibatasi;0
+DR152;Tekokak, segar;Sayuran;Tunggal/Single;34.0;2.0;0.1;7.9;4.9;3.0;sayur;100;tidak_dibatasi;0
+DR153;Tekokak, kering;Sayuran;Tunggal/Single;302.0;8.3;1.7;72.6;21.2;9.0;sayur;100;tidak_dibatasi;0
+DR154;Terong, segar;Sayuran;Tunggal/Single;28.0;1.1;0.2;5.5;2.1;9.0;sayur;100;tidak_dibatasi;0
+DR155;Terong asam, segar;Sayuran;Tunggal/Single;37.0;2.0;0.4;6.3;3.2;3.0;sayur;100;tidak_dibatasi;0
+DR156;Terung belanda, segar;Sayuran;Tunggal/Single;52.0;2.1;1.1;8.6;1.4;0.0;sayur;100;tidak_dibatasi;0
+DR157;Terung bengkulu, segar;Sayuran;Tunggal/Single;52.0;1.1;0.4;11.2;3.2;14.0;sayur;100;tidak_dibatasi;0
+DR158;Terong hintalo, segar;Sayuran;Tunggal/Single;45.0;1.9;0.8;7.5;5.1;167.0;sayur;100;tidak_dibatasi;0
+DR159;Terung panjang;Sayuran;Tunggal/Single;25.0;2.1;0.1;5.3;0.5;9.0;sayur;100;tidak_dibatasi;0
+DR160;Tomat, air (sari), segar;Sayuran;Tunggal/Single;20.0;1.0;0.2;3.5;0.4;10.0;sayur;100;tidak_dibatasi;0
+DR161;Tomat merah, segar;Sayuran;Tunggal/Single;24.0;1.3;0.5;4.7;1.5;10.0;sayur;100;tidak_dibatasi;0
+DR162;Tomat muda, segar;Sayuran;Tunggal/Single;24.0;2.0;0.7;3.3;1.8;10.0;sayur;100;tidak_dibatasi;0
+DR163;Uceng/ bunga melinjo, segar;Sayuran;Tunggal/Single;82.0;5.8;1.3;11.7;4.8;0.0;sayur;100;tidak_dibatasi;0
+DR164;Umbut kelapa, segar;Sayuran;Tunggal/Single;39.0;2.0;0.2;7.2;2.5;4.0;sayur;100;tidak_dibatasi;0
+DR165;Umbut rotan;Sayuran;Tunggal/Single;34.0;2.4;0.3;5.5;2.2;8.0;sayur;100;tidak_dibatasi;0
+DR166;Wortel, segar;Sayuran;Tunggal/Single;36.0;1.0;0.6;7.9;1.0;70.0;sayur;100;tidak_dibatasi;0
+ER001;Alpukat;Buah;Tunggal/Single;85.0;0.9;6.5;7.7;0.0;2.0;buah;100;dibatasi;1
+ER002;Anggur;Buah;Tunggal/Single;30.0;0.5;0.2;6.8;1.2;0.0;buah;100;dibatasi;1
+ER003;Apel malang;Buah;Tunggal/Single;57.0;0.5;0.4;12.8;0.8;3.6;buah;100;tidak_dibatasi;1
+ER004;Apel;Buah;Tunggal/Single;58.0;0.3;0.4;14.9;2.6;2.0;buah;100;tidak_dibatasi;1
+ER005;Arbai;Buah;Tunggal/Single;37.0;0.8;0.5;8.3;0.0;2.0;buah;100;dibatasi;1
+ER006;Belimbing;Buah;Tunggal/Single;36.0;0.4;0.4;8.8;3.2;4.0;buah;100;tidak_dibatasi;1
+ER007;Biwah;Buah;Tunggal/Single;51.0;0.3;0.1;12.1;0.7;1.0;buah;100;dibatasi;1
+ER008;Buah atung;Buah;Tunggal/Single;23.0;0.8;0.2;5.2;0.0;0.0;buah;100;dibatasi;1
+ER009;Buah kelenting;Buah;Tunggal/Single;110.0;1.4;2.1;21.4;0.0;2.0;buah;100;dibatasi;1
+ER010;Buah kom;Buah;Tunggal/Single;264.0;4.0;1.1;59.6;9.0;0.0;buah;100;dibatasi;1
+ER011;Buah mentega (Bisbul);Buah;Tunggal/Single;39.0;0.7;0.2;9.7;2.0;1.0;buah;100;dibatasi;1
+ER012;Buah Naga Merah;Buah;Tunggal/Single;71.0;1.7;3.1;9.1;3.2;10.0;buah;100;tidak_dibatasi;1
+ER013;Buah Naga Putih;Buah;Tunggal/Single;56.0;0.8;1.0;10.9;3.2;7.0;buah;100;tidak_dibatasi;1
+ER014;Buah negri;Buah;Tunggal/Single;55.0;1.2;0.1;12.2;5.2;10.0;buah;100;dibatasi;1
+ER015;Buah nona;Buah;Tunggal/Single;101.0;1.7;0.6;25.2;2.8;5.0;buah;100;dibatasi;1
+ER016;Buah rotan;Buah;Tunggal/Single;78.0;0.6;0.3;18.2;0.0;7.0;buah;100;dibatasi;1
+ER017;Buah rukam;Buah;Tunggal/Single;113.0;0.8;0.3;26.8;7.7;2.0;buah;100;dibatasi;1
+ER018;Buah ruruhi;Buah;Tunggal/Single;29.0;2.1;0.7;3.6;2.6;36.0;buah;100;dibatasi;1
+ER019;Buah tuppa;Buah;Tunggal/Single;67.0;0.4;0.2;15.9;0.0;2.0;buah;100;dibatasi;1
+ER020;Carica papaya;Buah;Tunggal/Single;24.0;1.9;0.2;3.7;1.0;0.0;buah;100;dibatasi;1
+ER021;Cempedak;Buah;Tunggal/Single;116.0;3.0;0.4;28.6;3.4;25.0;buah;100;dibatasi;1
+ER022;Duku;Buah;Tunggal/Single;63.0;1.0;0.2;16.1;4.3;2.0;buah;100;tidak_dibatasi;1
+ER023;Durian;Buah;Tunggal/Single;134.0;2.5;3.0;28.0;3.5;1.0;buah;100;dibatasi;1
+ER024;Duwet;Buah;Tunggal/Single;80.0;0.5;0.6;18.2;0.9;16.0;buah;100;dibatasi;1
+ER025;Embacang;Buah;Tunggal/Single;98.0;1.4;0.2;25.4;1.9;3.0;buah;100;dibatasi;1
+ER026;Encung asam;Buah;Tunggal/Single;122.0;3.5;4.5;17.5;9.3;0.0;buah;100;dibatasi;1
+ER027;Erbis;Buah;Tunggal/Single;70.0;0.6;0.0;18.9;7.7;21.0;buah;100;tidak_dibatasi;0
+ER028;Gandaria masak;Buah;Tunggal/Single;68.0;0.7;0.1;18.0;2.2;3.0;buah;100;dibatasi;1
+ER029;Gatep;Buah;Tunggal/Single;191.0;4.5;1.5;39.7;13.4;17.0;buah;100;dibatasi;1
+ER030;Jambu air;Buah;Tunggal/Single;46.0;0.6;0.2;11.8;2.1;11.0;buah;100;tidak_dibatasi;1
+ER031;Jambu biji;Buah;Tunggal/Single;49.0;0.9;0.3;12.2;2.4;10.0;buah;100;tidak_dibatasi;1
+ER032;Jambu putih;Buah;Tunggal/Single;61.0;0.9;0.3;15.4;4.5;20.0;buah;100;tidak_dibatasi;1
+ER033;Jambu bol;Buah;Tunggal/Single;49.0;2.3;0.2;9.6;3.5;1.0;buah;100;dibatasi;1
+ER034;Jambu monyet;Buah;Tunggal/Single;64.0;0.7;0.6;15.8;1.2;12.0;buah;100;tidak_dibatasi;1
+ER035;Jeruk bali;Buah;Tunggal/Single;48.0;0.6;0.2;12.4;0.8;21.0;buah;100;tidak_dibatasi;1
+ER036;Jeruk banjar;Buah;Tunggal/Single;61.0;0.8;0.2;14.1;5.4;3.0;buah;100;dibatasi;1
+ER037;Jeruk garut-keprok;Buah;Tunggal/Single;44.0;0.8;0.3;10.9;1.6;5.0;buah;100;dibatasi;1
+ER038;Jeruk Kalamansi;Buah;Tunggal/Single;39.0;0.3;0.3;8.9;2.3;3.0;buah;100;dibatasi;1
+ER039;Jeruk manis;Buah;Tunggal/Single;45.0;0.9;0.2;11.2;1.4;4.0;buah;100;tidak_dibatasi;1
+ER040;Jeruk nipis;Buah;Tunggal/Single;44.0;0.5;0.2;10.0;0.4;3.0;buah;100;tidak_dibatasi;1
+ER041;Jeruk ragi;Buah;Tunggal/Single;49.0;0.7;0.2;11.1;0.5;4.0;buah;100;dibatasi;1
+ER042;Kawista;Buah;Tunggal/Single;120.0;3.5;2.5;20.8;4.6;9.0;buah;100;dibatasi;1
+ER043;Kedondong masak;Buah;Tunggal/Single;46.0;1.0;0.1;10.3;2.6;2.0;buah;100;tidak_dibatasi;1
+ER044;Kedondong;Buah;Tunggal/Single;47.0;0.5;0.2;10.4;2.7;2.0;buah;100;tidak_dibatasi;1
+ER045;Kelapa hutan;Buah;Tunggal/Single;623.0;2.0;52.0;36.5;15.3;100.0;buah;100;dibatasi;1
+ER046;Daging kelapa muda;Buah;Tunggal/Single;68.0;1.0;0.9;14.0;0.0;17.9;buah;100;tidak_dibatasi;1
+ER047;Kemang;Buah;Tunggal/Single;48.0;1.0;0.2;11.9;1.7;2.0;buah;100;dibatasi;1
+ER048;Kesemek;Buah;Tunggal/Single;78.0;0.8;0.4;20.0;0.6;0.0;buah;100;dibatasi;1
+ER049;Kokosan;Buah;Tunggal/Single;86.0;1.6;0.2;13.0;1.4;2.0;buah;100;dibatasi;1
+ER050;Kranji;Buah;Tunggal/Single;315.0;2.1;1.4;73.5;3.6;0.0;buah;100;dibatasi;1
+ER051;Langsat;Buah;Tunggal/Single;56.0;0.9;0.2;14.3;1.4;1.0;buah;100;tidak_dibatasi;1
+ER052;Lemon;Buah;Tunggal/Single;34.0;0.5;0.8;6.2;0.1;31.0;buah;100;tidak_dibatasi;1
+ER053;Lontar;Buah;Tunggal/Single;27.0;0.4;0.2;6.0;1.6;0.0;buah;100;dibatasi;1
+ER054;Mangga;Buah;Tunggal/Single;52.0;0.7;0.0;12.3;1.6;3.0;buah;100;tidak_dibatasi;0
+ER055;Mangga benggala;Buah;Tunggal/Single;63.0;2.4;0.4;12.4;5.8;3.0;buah;100;dibatasi;1
+ER056;Mangga gedung;Buah;Tunggal/Single;44.0;0.7;0.2;11.2;1.6;2.0;buah;100;dibatasi;1
+ER057;Mangga golek;Buah;Tunggal/Single;63.0;0.5;0.2;16.7;2.3;3.0;buah;100;dibatasi;1
+ER058;Mangga harumanis;Buah;Tunggal/Single;46.0;0.4;0.2;11.9;1.7;2.0;buah;100;dibatasi;1
+ER059;Mangga indramayu;Buah;Tunggal/Single;72.0;0.8;0.2;18.7;2.5;3.0;buah;100;dibatasi;1
+ER060;Mangga kopek;Buah;Tunggal/Single;56.0;0.4;0.2;14.6;2.0;2.0;buah;100;dibatasi;1
+ER061;Mangga kwini;Buah;Tunggal/Single;86.0;0.7;0.5;19.8;6.5;1.0;buah;100;dibatasi;1
+ER062;Mangga manalagi;Buah;Tunggal/Single;133.0;1.0;0.1;32.1;11.8;70.0;buah;100;dibatasi;1
+ER063;Mangga muda;Buah;Tunggal/Single;59.0;0.5;0.4;15.1;0.0;2.0;buah;100;dibatasi;1
+ER064;Manggis;Buah;Tunggal/Single;63.0;0.6;0.6;15.6;1.5;10.0;buah;100;tidak_dibatasi;1
+ER065;Markisa;Buah;Tunggal/Single;144.0;3.5;1.2;29.8;11.4;37.0;buah;100;tidak_dibatasi;1
+ER066;Matoa;Buah;Tunggal/Single;90.0;1.2;0.1;21.1;0.5;10.0;buah;100;tidak_dibatasi;1
+ER067;Melon;Buah;Tunggal/Single;37.0;0.6;0.4;7.8;1.0;27.0;buah;100;tidak_dibatasi;1
+ER068;Menteng;Buah;Tunggal/Single;65.0;1.7;0.3;16.1;0.0;0.0;buah;100;dibatasi;1
+ER069;Nanas palembang;Buah;Tunggal/Single;58.0;0.7;0.2;13.3;1.6;7.0;buah;100;dibatasi;1
+ER070;Nanas;Buah;Tunggal/Single;40.0;0.6;0.3;9.9;0.6;18.0;buah;100;dibatasi;1
+ER071;Nangka;Buah;Tunggal/Single;106.0;1.2;0.3;27.6;3.7;2.0;buah;100;tidak_dibatasi;1
+ER072;Pala;Buah;Tunggal/Single;42.0;0.3;0.2;10.9;0.5;0.0;buah;100;dibatasi;1
+ER073;Pepaya;Buah;Tunggal/Single;46.0;0.5;12.0;12.2;1.6;4.0;buah;100;tidak_dibatasi;1
+ER074;Pisang ambon;Buah;Tunggal/Single;108.0;1.0;0.8;24.3;1.9;10.0;buah;100;dibatasi;1
+ER075;Pisang angleng (pisang ampyang);Buah;Tunggal/Single;68.0;1.3;0.2;17.2;0.8;23.0;buah;100;dibatasi;1
+ER076;Pisang ayam;Buah;Tunggal/Single;120.0;1.1;0.2;26.8;4.1;6.0;buah;100;dibatasi;1
+ER077;Pisang gapi;Buah;Tunggal/Single;131.0;1.6;0.1;31.1;11.7;6.0;buah;100;dibatasi;1
+ER078;Pisang goroho;Buah;Tunggal/Single;119.0;1.5;0.2;27.9;4.6;36.0;buah;100;dibatasi;1
+ER079;Pisang hijau;Buah;Tunggal/Single;121.0;1.0;0.1;28.9;0.4;31.0;buah;100;dibatasi;1
+ER080;Pisang kayu;Buah;Tunggal/Single;100.0;1.4;0.5;23.6;2.6;1.0;buah;100;dibatasi;1
+ER081;Pisang kepok;Buah;Tunggal/Single;109.0;0.8;0.5;26.3;5.7;10.0;buah;100;dibatasi;1
+ER082;Pisang ketip;Buah;Tunggal/Single;145.0;1.1;0.3;34.5;6.6;4.0;buah;100;dibatasi;1
+ER083;Pisang kidang;Buah;Tunggal/Single;96.0;1.0;0.2;22.5;0.6;6.0;buah;100;dibatasi;1
+ER084;Pisang lampung;Buah;Tunggal/Single;99.0;1.3;0.2;25.6;4.3;28.0;buah;100;dibatasi;1
+ER085;Pisang mas bali ampenan;Buah;Tunggal/Single;92.0;1.4;0.2;21.0;3.7;32.0;buah;100;dibatasi;1
+ER086;Pisang mas bali kopang;Buah;Tunggal/Single;127.0;1.4;0.2;31.8;3.7;43.0;buah;100;dibatasi;1
+ER087;Pisang mas;Buah;Tunggal/Single;127.0;1.4;0.2;33.6;1.4;42.0;buah;100;dibatasi;1
+ER088;Pisang raja sereh;Buah;Tunggal/Single;108.0;1.3;0.3;28.2;0.7;31.0;buah;100;dibatasi;1
+ER089;Pisang raja;Buah;Tunggal/Single;120.0;1.2;0.2;31.8;5.3;35.0;buah;100;dibatasi;1
+ER090;Pisang rotan;Buah;Tunggal/Single;98.0;1.3;1.2;20.5;1.0;24.0;buah;100;dibatasi;1
+ER091;Pisang talas;Buah;Tunggal/Single;113.0;1.2;0.2;26.7;4.4;29.0;buah;100;dibatasi;1
+ER092;Pisang tujuh bulan;Buah;Tunggal/Single;94.0;0.6;0.2;22.5;3.7;0.0;buah;100;dibatasi;1
+ER093;Pisang ua;Buah;Tunggal/Single;128.0;0.8;0.5;30.2;8.1;33.0;buah;100;dibatasi;1
+ER094;Pisang uli;Buah;Tunggal/Single;134.0;1.1;0.5;35.5;1.4;39.0;buah;100;dibatasi;1
+ER095;Purut;Buah;Tunggal/Single;76.0;4.1;1.1;15.2;1.7;10.0;buah;100;dibatasi;1
+ER096;Rambutan binjai;Buah;Tunggal/Single;76.0;0.5;0.2;18.0;3.8;22.0;buah;100;tidak_dibatasi;1
+ER097;Rambutan;Buah;Tunggal/Single;69.0;0.9;0.1;18.1;0.8;16.0;buah;100;tidak_dibatasi;1
+ER098;Salak bali;Buah;Tunggal/Single;57.0;0.5;0.1;13.6;1.3;0.0;buah;100;tidak_dibatasi;1
+ER099;Salak medan;Buah;Tunggal/Single;55.0;0.4;0.2;12.8;3.2;39.0;buah;100;tidak_dibatasi;1
+ER100;Salak pondoh;Buah;Tunggal/Single;87.0;0.8;0.4;20.1;0.0;0.0;buah;100;tidak_dibatasi;1
+ER101;Salak;Buah;Tunggal/Single;77.0;0.4;0.0;20.9;0.0;0.0;buah;100;tidak_dibatasi;0
+ER102;Sawo duren;Buah;Tunggal/Single;64.0;1.0;3.1;8.0;0.8;13.0;buah;100;dibatasi;1
+ER103;Sawo kecik;Buah;Tunggal/Single;111.0;0.9;2.3;21.6;1.0;28.0;buah;100;dibatasi;1
+ER104;Sawo Manila;Buah;Tunggal/Single;92.0;0.5;1.1;22.4;9.5;26.0;buah;100;dibatasi;1
+ER105;Semangka;Buah;Tunggal/Single;28.0;0.5;0.2;6.9;0.4;7.0;buah;100;dibatasi;1
+ER106;Sirsak;Buah;Tunggal/Single;65.0;1.0;0.3;16.3;3.2;2.0;buah;100;dibatasi;1
+ER107;Sowa;Buah;Tunggal/Single;48.0;1.6;0.6;9.1;45.0;9.0;buah;100;dibatasi;1
+ER108;Srikaya;Buah;Tunggal/Single;63.0;1.1;0.5;13.9;2.1;0.0;buah;100;tidak_dibatasi;1
+ER109;Sukun muda;Buah;Tunggal/Single;119.0;1.4;0.2;28.1;1.4;24.0;buah;100;dibatasi;1
+ER110;Sukun tua;Buah;Tunggal/Single;126.0;1.6;0.2;24.5;1.5;25.0;buah;100;dibatasi;1
+ER111;Vigus;Buah;Tunggal/Single;44.0;2.4;0.1;8.3;0.0;2.0;buah;100;dibatasi;1
+ER112;Wani;Buah;Tunggal/Single;74.0;0.8;0.3;17.1;3.1;0.0;buah;100;dibatasi;1
+FR001;Anak sapi, daging, gemuk, segar;Daging, Unggas;Tunggal/Single;184.0;18.8;14.0;0.0;0.0;118.0;sumber_protein;100;tidak_dibatasi;0
+FR002;Anak sapi, daging, kurus, segar;Daging, Unggas;Tunggal/Single;174.0;19.6;10.0;0.0;0.0;96.0;sumber_protein;100;tidak_dibatasi;0
+FR003;Anak sapi, daging, sedang, segar;Daging, Unggas;Tunggal/Single;190.0;19.1;12.0;0.0;0.0;99.0;sumber_protein;100;tidak_dibatasi;0
+FR004;Angsa, daging, segar;Daging, Unggas;Tunggal/Single;349.0;16.4;31.5;0.0;0.0;71.0;sumber_protein;100;tidak_dibatasi;0
+FR005;Ayam, daging, segar;Daging, Unggas;Tunggal/Single;298.0;18.2;25.0;0.0;0.0;109.0;sumber_protein;100;tidak_dibatasi;0
+FR006;Ayam, dideh/darah, segar;Daging, Unggas;Tunggal/Single;75.0;13.8;1.9;0.7;0.0;337.0;sumber_protein;100;tidak_dibatasi;0
+FR007;Ayam, hati, segar;Daging, Unggas;Tunggal/Single;261.0;27.4;16.1;1.6;0.0;1068.0;sumber_protein;100;hewani_olahan;0
+FR008;Babi, daging, gemuk,segar;Daging, Unggas;Tunggal/Single;453.0;11.9;45.0;0.0;0.0;112.0;sumber_protein;100;tidak_dibatasi;0
+FR009;Babi, daging, kurus, segar;Daging, Unggas;Tunggal/Single;371.0;14.1;35.0;0.0;0.0;97.0;sumber_protein;100;tidak_dibatasi;0
+FR010;Babi, ginjal, segar;Daging, Unggas;Tunggal/Single;110.0;16.3;4.6;0.8;0.0;139.0;sumber_protein;100;tidak_dibatasi;0
+FR011;Babi, hati, segar;Daging, Unggas;Tunggal/Single;129.0;19.7;4.8;1.7;0.0;110.0;sumber_protein;100;hewani_olahan;0
+FR012;Bebek (itik), daging, segar;Daging, Unggas;Tunggal/Single;321.0;16.0;28.6;0.0;0.0;54.0;sumber_protein;100;tidak_dibatasi;0
+FR013;Bebek alabio, daging, segar;Daging, Unggas;Tunggal/Single;303.0;11.3;27.0;3.7;0.0;50.0;sumber_protein;100;tidak_dibatasi;0
+FR014;Belibis, daging, segar;Daging, Unggas;Tunggal/Single;131.0;20.2;4.3;2.8;0.0;46.0;sumber_protein;100;tidak_dibatasi;0
+FR015;Burung, sarang, segar;Daging, Unggas;Tunggal/Single;281.0;37.5;0.3;32.1;0.0;0.0;sumber_protein;100;tidak_dibatasi;0
+FR016;Domba, daging, gemuk segar;Daging, Unggas;Tunggal/Single;317.0;15.7;27.7;0.0;0.0;64.0;sumber_protein;100;tidak_dibatasi;0
+FR017;Domba, daging, kurus, segar;Daging, Unggas;Tunggal/Single;202.0;17.1;14.8;0.0;0.0;90.0;sumber_protein;100;tidak_dibatasi;0
+FR018;Domba, ginjal, segar;Daging, Unggas;Tunggal/Single;100.0;16.6;3.3;1.0;0.0;155.0;sumber_protein;100;tidak_dibatasi;0
+FR019;Kambing, daging, segar;Daging, Unggas;Tunggal/Single;149.0;16.6;9.2;0.0;0.0;96.0;sumber_protein;100;tidak_dibatasi;0
+FR020;Kelinci, daging, segar;Daging, Unggas;Tunggal/Single;142.0;16.9;7.8;0.0;0.0;49.0;sumber_protein;100;tidak_dibatasi;0
+FR021;Kerbau, daging, segar;Daging, Unggas;Tunggal/Single;79.0;18.7;0.5;0.0;0.0;91.0;sumber_protein;100;tidak_dibatasi;0
+FR022;Kuda, daging, segar;Daging, Unggas;Tunggal/Single;113.0;18.1;4.1;0.9;0.0;46.0;sumber_protein;100;tidak_dibatasi;0
+FR023;Sapi, babat, segar;Daging, Unggas;Tunggal/Single;108.0;17.6;4.2;0.0;0.0;147.0;sumber_protein;100;hewani_olahan;0
+FR024;Sapi, daging, gemuk, segar;Daging, Unggas;Tunggal/Single;273.0;17.5;22.0;0.0;0.0;93.0;sumber_protein;100;tidak_dibatasi;0
+FR025;Sapi, daging, kurus, segar;Daging, Unggas;Tunggal/Single;174.0;19.6;10.0;0.0;0.0;83.0;sumber_protein;100;tidak_dibatasi;0
+FR026;Sapi, daging, lemak sedang, segar;Daging, Unggas;Tunggal/Single;201.0;18.8;14.0;0.0;0.0;105.0;sumber_protein;100;tidak_dibatasi;0
+FR027;Sapi, daleman, segar;Daging, Unggas;Tunggal/Single;183.0;12.0;14.4;1.4;0.0;277.0;sumber_protein;100;tidak_dibatasi;0
+FR028;Sapi, dideh/darah;Daging, Unggas;Tunggal/Single;98.0;21.9;1.1;0.0;0.0;150.0;sumber_protein;100;tidak_dibatasi;0
+FR029;Sapi, ginjal, segar;Daging, Unggas;Tunggal/Single;137.0;15.0;8.1;0.9;0.0;200.0;sumber_protein;100;tidak_dibatasi;0
+FR030;Sapi, keleponan, segar;Daging, Unggas;Tunggal/Single;84.0;10.5;4.6;0.2;0.0;73.0;sumber_protein;100;tidak_dibatasi;0
+FR031;Sapi, liver, segar;Daging, Unggas;Tunggal/Single;132.0;19.7;3.2;6.0;0.0;110.0;sumber_protein;100;tidak_dibatasi;0
+FR032;Sapi, otak, segar;Daging, Unggas;Tunggal/Single;123.0;10.4;8.6;0.8;0.0;112.0;sumber_protein;100;hewani_olahan;0
+FR033;Sapi, usus, segar;Daging, Unggas;Tunggal/Single;126.0;14.0;7.2;1.5;0.0;0.0;sumber_protein;100;hewani_olahan;0
+FR034;Ulat sagu segar;Daging, Unggas;Tunggal/Single;241.0;5.8;21.6;5.8;2.8;210.0;sumber_protein;100;tidak_dibatasi;0
+GR001;Belut, segar;Ikan, Kerang, Udang;Tunggal/Single;70.0;14.6;0.8;1.0;0.0;55.0;sumber_protein;100;tidak_dibatasi;0
+GR002;Belut,laut, segar;Ikan, Kerang, Udang;Tunggal/Single;93.0;12.8;1.5;6.1;0.0;33.0;sumber_protein;100;tidak_dibatasi;0
+GR003;Cumi-cumi, segar;Ikan, Kerang, Udang;Tunggal/Single;75.0;16.1;0.7;0.1;0.0;37.0;sumber_protein;100;tidak_dibatasi;0
+GR004;Ikan bader, segar;Ikan, Kerang, Udang;Tunggal/Single;193.0;19.0;13.0;0.0;0.0;118.0;sumber_protein;100;tidak_dibatasi;0
+GR005;Ikan balong, segar;Ikan, Kerang, Udang;Tunggal/Single;107.0;16.5;3.9;1.5;0.0;86.0;sumber_protein;100;tidak_dibatasi;0
+GR006;Ikan bambangan, segar;Ikan, Kerang, Udang;Tunggal/Single;112.0;20.0;1.3;3.7;0.0;148.0;sumber_protein;100;tidak_dibatasi;0
+GR007;Ikan bandeng, segar;Ikan, Kerang, Udang;Tunggal/Single;123.0;20.0;4.8;0.0;0.0;67.0;sumber_protein;100;tidak_dibatasi;0
+GR008;Ikan banjar, segar;Ikan, Kerang, Udang;Tunggal/Single;111.0;19.4;0.9;4.8;0.0;99.0;sumber_protein;100;tidak_dibatasi;0
+GR009;Ikan baronang, segar;Ikan, Kerang, Udang;Tunggal/Single;78.0;14.5;0.6;3.7;0.0;26.0;sumber_protein;100;tidak_dibatasi;0
+GR010;Ikan batung, segar;Ikan, Kerang, Udang;Tunggal/Single;115.0;14.5;4.6;4.2;0.0;42.0;sumber_protein;100;tidak_dibatasi;0
+GR011;Ikan baung, segar;Ikan, Kerang, Udang;Tunggal/Single;123.0;15.1;5.5;3.3;0.0;32.0;sumber_protein;100;tidak_dibatasi;0
+GR012;Ikan bawal, segar;Ikan, Kerang, Udang;Tunggal/Single;91.0;19.0;1.7;0.0;0.0;129.0;sumber_protein;100;tidak_dibatasi;0
+GR013;Ikan Belida, segar;Ikan, Kerang, Udang;Tunggal/Single;80.0;14.7;1.4;2.2;0.0;41.0;sumber_protein;100;tidak_dibatasi;0
+GR014;Ikan beunteur, segar;Ikan, Kerang, Udang;Tunggal/Single;109.0;17.0;4.0;0.0;0.0;109.0;sumber_protein;100;tidak_dibatasi;0
+GR015;Ikan biawan, segar;Ikan, Kerang, Udang;Tunggal/Single;90.0;14.9;2.5;2.1;0.0;35.0;sumber_protein;100;tidak_dibatasi;0
+GR016;Ikan bili, segar;Ikan, Kerang, Udang;Tunggal/Single;88.0;14.2;0.7;6.2;0.0;217.0;sumber_protein;100;tidak_dibatasi;0
+GR017;Ikan bubara, segar;Ikan, Kerang, Udang;Tunggal/Single;100.0;14.7;2.4;4.9;0.0;390.0;sumber_protein;100;tidak_dibatasi;0
+GR018;Ikan bulan-bulan, segar;Ikan, Kerang, Udang;Tunggal/Single;134.0;25.5;1.3;5.0;0.0;197.0;sumber_protein;100;tidak_dibatasi;0
+GR019;Ikan cakalang, segar;Ikan, Kerang, Udang;Tunggal/Single;107.0;19.6;0.7;5.5;0.0;66.0;sumber_protein;100;tidak_dibatasi;0
+GR020;Ikan cakalang, hati, segar;Ikan, Kerang, Udang;Tunggal/Single;120.0;11.3;3.9;10.0;0.0;420.0;sumber_protein;100;hewani_olahan;0
+GR021;Ikan cakalang, jantung, segar;Ikan, Kerang, Udang;Tunggal/Single;116.0;11.2;1.2;10.2;0.0;360.0;sumber_protein;100;tidak_dibatasi;0
+GR022;Ikan cakalang, perut, segar;Ikan, Kerang, Udang;Tunggal/Single;86.0;10.2;1.1;8.7;0.0;230.0;sumber_protein;100;tidak_dibatasi;0
+GR023;Ikan daun, segar;Ikan, Kerang, Udang;Tunggal/Single;101.0;11.5;4.1;4.6;0.0;120.0;sumber_protein;100;tidak_dibatasi;0
+GR024;Ikan ekor kuning, segar;Ikan, Kerang, Udang;Tunggal/Single;108.0;22.3;1.2;2.1;0.0;50.0;sumber_protein;100;tidak_dibatasi;0
+GR025;Ikan gabus, segar;Ikan, Kerang, Udang;Tunggal/Single;80.0;16.2;0.5;2.6;0.0;65.0;sumber_protein;100;tidak_dibatasi;0
+GR026;Ikan heu, segar;Ikan, Kerang, Udang;Tunggal/Single;81.0;10.0;1.6;6.6;0.0;240.0;sumber_protein;100;tidak_dibatasi;0
+GR027;Ikan hitam, segar;Ikan, Kerang, Udang;Tunggal/Single;101.0;10.3;3.7;6.7;0.0;70.0;sumber_protein;100;tidak_dibatasi;0
+GR028;Ikan hiu, segar;Ikan, Kerang, Udang;Tunggal/Single;57.0;10.7;0.3;2.2;0.0;0.0;sumber_protein;100;tidak_dibatasi;0
+GR029;Ikan kacangan, segar;Ikan, Kerang, Udang;Tunggal/Single;77.0;15.6;0.9;1.6;0.0;0.0;sumber_protein;100;tidak_dibatasi;0
+GR030;Ikan kakap, segar;Ikan, Kerang, Udang;Tunggal/Single;92.0;20.0;0.7;0.0;0.0;0.0;sumber_protein;100;tidak_dibatasi;0
+GR031;Ikan kakatua, segar;Ikan, Kerang, Udang;Tunggal/Single;82.0;11.4;1.2;6.4;0.0;90.0;sumber_protein;100;tidak_dibatasi;0
+GR032;Ikan kalaban, segar;Ikan, Kerang, Udang;Tunggal/Single;77.0;16.4;0.7;1.3;0.0;40.0;sumber_protein;100;tidak_dibatasi;0
+GR033;Ikan kamera (kakap merah), segar;Ikan, Kerang, Udang;Tunggal/Single;86.0;19.7;0.8;0.0;0.0;90.0;sumber_protein;100;tidak_dibatasi;0
+GR034;Ikan kapar, segar;Ikan, Kerang, Udang;Tunggal/Single;132.0;17.0;6.7;0.8;0.0;78.0;sumber_protein;100;tidak_dibatasi;0
+GR035;Ikan kawalinya, segar;Ikan, Kerang, Udang;Tunggal/Single;110.0;12.6;4.2;5.4;0.0;340.0;sumber_protein;100;tidak_dibatasi;0
+GR036;Ikan keru-keru, segar;Ikan, Kerang, Udang;Tunggal/Single;93.0;16.5;2.1;0.8;0.0;137.0;sumber_protein;100;tidak_dibatasi;0
+GR037;Ikan kima, segar;Ikan, Kerang, Udang;Tunggal/Single;70.0;10.8;0.7;5.2;0.0;342.0;sumber_protein;100;tidak_dibatasi;0
+GR038;Ikan lais, segar;Ikan, Kerang, Udang;Tunggal/Single;161.0;11.9;11.5;2.4;0.0;0.0;sumber_protein;100;tidak_dibatasi;0
+GR039;Ikan layang, segar;Ikan, Kerang, Udang;Tunggal/Single;109.0;22.0;1.7;0.0;0.0;0.0;sumber_protein;100;tidak_dibatasi;0
+GR040;Ikan layur, segar;Ikan, Kerang, Udang;Tunggal/Single;82.0;18.0;1.0;0.4;0.0;0.0;sumber_protein;100;tidak_dibatasi;0
+GR041;Ikan lehoma, segar;Ikan, Kerang, Udang;Tunggal/Single;90.0;20.4;0.9;0.0;0.0;56.0;sumber_protein;100;tidak_dibatasi;0
+GR042;Ikan lemuru, segar;Ikan, Kerang, Udang;Tunggal/Single;112.0;20.0;3.0;0.0;0.0;0.0;sumber_protein;100;tidak_dibatasi;0
+GR043;Ikan lidah, segar;Ikan, Kerang, Udang;Tunggal/Single;104.0;15.6;3.2;2.0;0.0;0.0;sumber_protein;100;tidak_dibatasi;0
+GR044;Ikan malalugis, segar;Ikan, Kerang, Udang;Tunggal/Single;99.0;20.6;1.4;0.9;0.0;76.0;sumber_protein;100;tidak_dibatasi;0
+GR045;Ikan mamar merah, segar;Ikan, Kerang, Udang;Tunggal/Single;115.0;15.3;4.0;4.4;0.0;120.0;sumber_protein;100;tidak_dibatasi;0
+GR046;Ikan mas, segar;Ikan, Kerang, Udang;Tunggal/Single;86.0;16.0;2.0;0.0;0.0;65.0;sumber_protein;100;tidak_dibatasi;0
+GR047;Ikan mayong, segar;Ikan, Kerang, Udang;Tunggal/Single;97.0;17.9;2.0;0.4;0.0;0.0;sumber_protein;100;tidak_dibatasi;0
+GR048;Ikan mujahir, segar;Ikan, Kerang, Udang;Tunggal/Single;89.0;18.7;1.0;0.0;0.0;51.0;sumber_protein;100;tidak_dibatasi;0
+GR049;Ikan nasu metti, segar;Ikan, Kerang, Udang;Tunggal/Single;154.0;16.8;5.0;10.5;0.0;421.0;sumber_protein;100;tidak_dibatasi;0
+GR050;Ikan oci, kembung, segar;Ikan, Kerang, Udang;Tunggal/Single;125.0;21.3;3.4;2.2;0.0;214.0;sumber_protein;100;tidak_dibatasi;0
+GR051;Ikan paling, segar;Ikan, Kerang, Udang;Tunggal/Single;303.0;14.0;27.0;0.0;0.0;43.0;sumber_protein;100;tidak_dibatasi;0
+GR052;Ikan papuyu/ betok, segar;Ikan, Kerang, Udang;Tunggal/Single;120.0;14.3;4.9;4.6;0.0;240.0;sumber_protein;100;tidak_dibatasi;0
+GR053;Ikan patin, segar;Ikan, Kerang, Udang;Tunggal/Single;132.0;17.0;6.6;1.1;0.0;77.0;sumber_protein;100;tidak_dibatasi;0
+GR054;Ikan pomo, segar;Ikan, Kerang, Udang;Tunggal/Single;147.0;22.5;5.2;2.6;0.0;0.0;sumber_protein;100;tidak_dibatasi;0
+GR055;Ikan puntin, segar;Ikan, Kerang, Udang;Tunggal/Single;76.0;14.4;1.1;2.2;0.0;0.0;sumber_protein;100;tidak_dibatasi;0
+GR056;Ikan saluang, segar;Ikan, Kerang, Udang;Tunggal/Single;113.0;13.9;4.9;3.4;0.0;51.0;sumber_protein;100;tidak_dibatasi;0
+GR057;Ikan sarden, segar;Ikan, Kerang, Udang;Tunggal/Single;109.0;19.9;1.8;3.4;0.0;266.0;sumber_protein;100;hewani_olahan;0
+GR058;Ikan selar, segar;Ikan, Kerang, Udang;Tunggal/Single;100.0;18.8;2.2;0.0;0.0;43.0;sumber_protein;100;tidak_dibatasi;0
+GR059;Ikan sepat, segar;Ikan, Kerang, Udang;Tunggal/Single;84.0;15.2;0.6;4.7;0.0;211.0;sumber_protein;100;tidak_dibatasi;0
+GR060;Ikan sidat, segar;Ikan, Kerang, Udang;Tunggal/Single;81.0;11.4;1.9;3.8;0.0;46.0;sumber_protein;100;tidak_dibatasi;0
+GR061;Ikan sunu, segar;Ikan, Kerang, Udang;Tunggal/Single;111.0;13.3;3.4;6.7;0.0;91.0;sumber_protein;100;tidak_dibatasi;0
+GR062;Ikan tahuman, segar;Ikan, Kerang, Udang;Tunggal/Single;88.0;15.9;0.9;4.1;0.0;24.0;sumber_protein;100;tidak_dibatasi;0
+GR063;Ikan tarmon, segar;Ikan, Kerang, Udang;Tunggal/Single;96.0;19.5;1.1;2.0;0.0;43.0;sumber_protein;100;tidak_dibatasi;0
+GR064;Ikan telan, segar;Ikan, Kerang, Udang;Tunggal/Single;95.0;15.8;0.7;6.5;0.0;58.0;sumber_protein;100;tidak_dibatasi;0
+GR065;Ikan tembang, segar;Ikan, Kerang, Udang;Tunggal/Single;204.0;16.0;15.0;0.0;0.0;341.0;sumber_protein;100;tidak_dibatasi;0
+GR066;Ikan tempahas, segar;Ikan, Kerang, Udang;Tunggal/Single;101.0;15.1;4.1;1.0;0.0;50.0;sumber_protein;100;tidak_dibatasi;0
+GR067;Ikan terbang, segar;Ikan, Kerang, Udang;Tunggal/Single;98.0;19.6;1.7;1.0;0.0;90.0;sumber_protein;100;tidak_dibatasi;0
+GR068;Ikan teri, segar;Ikan, Kerang, Udang;Tunggal/Single;74.0;10.3;1.4;4.1;0.0;554.0;sumber_protein;100;tidak_dibatasi;0
+GR069;Ikan titang, segar;Ikan, Kerang, Udang;Tunggal/Single;82.0;17.4;0.4;2.3;0.0;110.0;sumber_protein;100;tidak_dibatasi;0
+GR070;Ikan tongkol, segar;Ikan, Kerang, Udang;Tunggal/Single;100.0;13.7;1.5;8.0;0.0;202.0;sumber_protein;100;tidak_dibatasi;0
+GR071;Ikan turi, segar;Ikan, Kerang, Udang;Tunggal/Single;96.0;19.2;2.0;0.2;0.0;370.0;sumber_protein;100;tidak_dibatasi;0
+GR072;Keong, segar;Ikan, Kerang, Udang;Tunggal/Single;64.0;12.0;1.0;2.0;0.0;231.0;sumber_protein;100;tidak_dibatasi;0
+GR073;Kepiting, segar;Ikan, Kerang, Udang;Tunggal/Single;151.0;13.8;3.8;14.1;0.0;0.0;sumber_protein;100;tidak_dibatasi;0
+GR074;Kerang, segar;Ikan, Kerang, Udang;Tunggal/Single;101.0;14.4;2.6;3.9;0.0;0.0;sumber_protein;100;tidak_dibatasi;0
+GR075;Kodok, segar;Ikan, Kerang, Udang;Tunggal/Single;73.0;16.4;0.3;0.0;0.0;0.0;sumber_protein;100;tidak_dibatasi;0
+GR076;Kura-kura, segar;Ikan, Kerang, Udang;Tunggal/Single;83.0;19.1;0.2;0.0;0.0;0.0;sumber_protein;100;tidak_dibatasi;0
+GR077;Kuro, segar;Ikan, Kerang, Udang;Tunggal/Single;87.0;16.0;2.2;1.0;0.0;0.0;sumber_protein;100;tidak_dibatasi;0
+GR078;Lokan, segar;Ikan, Kerang, Udang;Tunggal/Single;217.0;11.0;1.7;5.1;0.0;3.0;sumber_protein;100;tidak_dibatasi;0
+GR079;Rajungan, segar;Ikan, Kerang, Udang;Tunggal/Single;76.0;12.1;2.0;2.4;0.0;69.0;sumber_protein;100;tidak_dibatasi;0
+GR080;Rebon, udang kecil, segar;Ikan, Kerang, Udang;Tunggal/Single;81.0;16.2;1.2;0.7;0.0;169.0;sumber_protein;100;tidak_dibatasi;0
+GR081;Rusip;Ikan, Kerang, Udang;Tunggal/Single;110.0;11.5;2.0;11.7;0.0;0.0;sumber_protein;100;tidak_dibatasi;0
+GR082;Udang galah, segar;Ikan, Kerang, Udang;Tunggal/Single;81.0;16.5;0.3;3.0;0.0;95.0;sumber_protein;100;tidak_dibatasi;0
+GR083;Udang, besar, segar;Ikan, Kerang, Udang;Tunggal/Single;56.0;11.4;0.6;1.2;0.0;190.0;sumber_protein;100;tidak_dibatasi;0
+GR084;Udang, segar;Ikan, Kerang, Udang;Tunggal/Single;91.0;21.0;0.2;0.1;0.0;178.0;sumber_protein;100;tidak_dibatasi;0
+HR001;Telur ayam kampung, segar;Telur;Tunggal/Single;174.0;10.8;14.0;1.2;0.0;190.0;sumber_protein;100;tidak_dibatasi;0
+HR002;Telur ayam ras, segar;Telur;Tunggal/Single;154.0;12.4;10.8;0.7;0.0;142.0;sumber_protein;100;tidak_dibatasi;0
+HR003;Telur ayam ras, bagian kuning, segar;Telur;Tunggal/Single;355.0;16.3;31.9;0.7;0.0;111.0;sumber_protein;100;tidak_dibatasi;0
+HR004;Telur Ayam ras, bagian putih, segar;Telur;Tunggal/Single;50.0;10.8;0.0;0.8;0.0;164.0;sumber_protein;100;tidak_dibatasi;0
+HR005;Telur bebek alabio, segar;Telur;Tunggal/Single;187.0;11.8;14.2;3.0;0.0;115.0;sumber_protein;100;tidak_dibatasi;0
+HR006;Telur bebek, bagian  kuning, segar;Telur;Tunggal/Single;386.0;17.0;35.0;0.8;0.0;106.0;sumber_protein;100;tidak_dibatasi;0
+HR007;Telur bebek, bagian putih, segar;Telur;Tunggal/Single;54.0;11.0;0.0;0.8;0.0;184.0;sumber_protein;100;tidak_dibatasi;0
+HR008;Telur bebek tambak, segar;Telur;Tunggal/Single;187.0;10.9;12.4;7.9;0.0;209.0;sumber_protein;100;tidak_dibatasi;0
+HR009;Telur burung maleo, segar;Telur;Tunggal/Single;436.0;26.5;36.3;0.4;0.0;77.0;sumber_protein;100;tidak_dibatasi;0
+HR010;Telur penyu, segar;Telur;Tunggal/Single;136.0;8.6;10.1;2.7;0.0;478.0;sumber_protein;100;tidak_dibatasi;0
+HR011;Telur burung puyuh, segar;Telur;Tunggal/Single;116.0;10.7;7.0;1.6;0.0;111.0;sumber_protein;100;tidak_dibatasi;0
+JR001;Kepala susu - krim, segar;Susu;Tunggal/Single;204.0;2.6;20.0;4.0;0.0;0.0;;100;tidak_dibatasi;0
+JR002;Susu ibu - ASI;Susu;Tunggal/Single;62.0;1.5;3.2;7.0;0.0;15.0;;100;tidak_dibatasi;0
+JR003;Susu kambing, segar;Susu;Tunggal/Single;64.0;4.3;2.3;6.6;0.0;35.0;;100;tidak_dibatasi;0
+JR004;Susu kerbau, segar;Susu;Tunggal/Single;160.0;6.3;12.0;7.1;0.0;82.0;;100;tidak_dibatasi;0
+JR005;Susu kuda, segar;Susu;Tunggal/Single;40.0;2.0;1.1;5.4;0.0;0.0;;100;tidak_dibatasi;0
+JR006;Susu sapi, segar;Susu;Tunggal/Single;61.0;3.2;3.5;4.3;0.0;36.0;;100;tidak_dibatasi;0
+KP001;Margarin;Lemak Dan Minyak;Tunggal/Single;720.0;0.6;81.0;0.4;0.0;760.0;;100;tidak_dibatasi;0
+KP002;Mentega;Lemak Dan Minyak;Tunggal/Single;742.0;0.5;81.6;1.4;0.0;653.0;;100;tidak_dibatasi;0
+KP003;Santan (dengan air);Lemak Dan Minyak;Tunggal/Single;122.0;2.0;10.0;7.6;1.4;9.0;;100;bumbu_tinggi_lemak_natrium;0
+KP004;Santan murni;Lemak Dan Minyak;Tunggal/Single;324.0;4.2;34.3;5.6;0.0;18.0;;100;bumbu_tinggi_lemak_natrium;0
+KR001;Kelapa setengah tua, daging, segar;Lemak Dan Minyak;Tunggal/Single;180.0;4.0;15.0;10.0;2.4;4.0;;100;tidak_dibatasi;0
+KR002;Kelapa tua, daging, segar;Lemak Dan Minyak;Tunggal/Single;359.0;3.4;34.7;14.0;4.7;3.0;;100;tidak_dibatasi;0
+KR003;Lemak babi (lard);Lemak Dan Minyak;Tunggal/Single;902.0;0.0;100.0;0.0;0.0;0.0;;100;tidak_dibatasi;0
+KR004;Lemak babi (bacon);Lemak Dan Minyak;Tunggal/Single;626.0;9.1;65.0;1.1;0.0;0.0;;100;tidak_dibatasi;0
+KR005;Lemak ikan;Lemak Dan Minyak;Tunggal/Single;372.0;12.0;29.4;14.4;0.0;60.0;;100;tidak_dibatasi;0
+KR006;Lemak kerbau (lemak sapi);Lemak Dan Minyak;Tunggal/Single;818.0;1.5;90.0;0.0;0.0;29.0;;100;tidak_dibatasi;0
+KR007;Minyak hiu, hati;Lemak Dan Minyak;Tunggal/Single;902.0;0.0;100.0;0.0;0.0;0.0;;100;hewani_olahan;0
+KR008;Minyak ikan;Lemak Dan Minyak;Tunggal/Single;902.0;0.0;100.0;0.0;0.0;0.0;;100;tidak_dibatasi;0
+KR009;Minyak kacang tanah;Lemak Dan Minyak;Tunggal/Single;902.0;0.0;100.0;0.0;0.0;0.0;;100;tidak_dibatasi;0
+KR010;Minyak kedelai;Lemak Dan Minyak;Tunggal/Single;883.0;0.0;99.9;0.0;0.0;0.0;;100;tidak_dibatasi;0
+KR011;Minyak kelapa;Lemak Dan Minyak;Tunggal/Single;870.0;1.0;98.0;0.0;0.0;0.0;;100;tidak_dibatasi;0
+KR012;Minyak kelapa sawit;Lemak Dan Minyak;Tunggal/Single;884.0;0.0;100.0;0.0;0.0;0.0;;100;tidak_dibatasi;0
+KR013;Minyak wijen;Lemak Dan Minyak;Tunggal/Single;881.0;0.2;99.7;0.0;0.0;2.0;;100;tidak_dibatasi;0
+KR014;Minyak zaitun;Lemak Dan Minyak;Tunggal/Single;884.0;0.0;100.0;0.0;0.0;7.0;;100;tidak_dibatasi;0
+MP001;Coklat manis, batang;Gula, Sirup;Tunggal/Single;527.0;2.0;29.8;62.7;6.5;6.0;camilan;100;gula_manis;0
+MP002;Coklat pahit,batang;Gula, Sirup;Tunggal/Single;615.0;5.5;42.6;29.2;10.8;20.0;camilan;100;gula_manis;0
+MP003;Coklat susu, batang;Gula, Sirup;Tunggal/Single;565.0;9.0;35.0;53.6;3.4;100.0;camilan;100;gula_manis;0
+MP004;Coklat bubuk;Gula, Sirup;Tunggal/Single;311.0;8.0;4.0;48.9;32.6;0.0;;100;gula_manis;0
+MP005;Gula aren;Gula, Sirup;Tunggal/Single;368.0;0.0;0.0;92.0;0.0;15.0;;100;gula_manis;0
+MP006;Gula kelapa;Gula, Sirup;Tunggal/Single;386.0;3.0;10.0;76.0;0.0;2.0;;100;gula_manis;0
+MP007;Gula putih;Gula, Sirup;Tunggal/Single;394.0;0.0;0.0;94.0;0.0;1.0;;100;gula_manis;0
+MP008;Jam, selai;Gula, Sirup;Tunggal/Single;239.0;0.5;0.6;64.5;1.0;30.0;;100;gula_manis;0
+MP009;Kopi bubuk instant;Gula, Sirup;Tunggal/Single;129.0;12.3;0.5;35.0;0.0;72.0;;100;tidak_dibatasi;0
+MP010;Madu;Gula, Sirup;Tunggal/Single;294.0;0.3;0.0;79.5;0.2;6.0;;100;gula_manis;0
+MP011;Markisa squash;Gula, Sirup;Tunggal/Single;217.0;2.5;1.0;49.6;0.0;14.0;;100;tidak_dibatasi;0
+MP012;Markisa squash, BD;Gula, Sirup;Tunggal/Single;104.0;1.2;0.5;23.7;0.0;40.0;;100;tidak_dibatasi;0
+MP013;Melase;Gula, Sirup;Tunggal/Single;276.0;0.0;0.1;71.0;0.0;14.0;;100;tidak_dibatasi;0
+MP014;Sirup;Gula, Sirup;Tunggal/Single;213.0;0.0;0.0;55.0;0.0;3.0;;100;gula_manis;0
+MP015;Sirup pirous;Gula, Sirup;Tunggal/Single;228.0;0.2;0.4;55.9;0.0;3.0;;100;gula_manis;0
+MP016;Teh hijau daun kering;Gula, Sirup;Tunggal/Single;300.0;28.3;4.8;53.6;9.6;60.0;;100;tidak_dibatasi;0
+MP017;Teh hitam daun kering;Gula, Sirup;Tunggal/Single;293.0;24.5;2.8;58.8;8.7;50.0;;100;tidak_dibatasi;0
+MP018;Teh melati daun kering;Gula, Sirup;Tunggal/Single;299.0;24.1;3.5;59.0;9.7;70.0;;100;tidak_dibatasi;0
+NR001;Asam arang coklat, segar;Bumbu;Tunggal/Single;130.0;0.5;1.1;30.9;1.5;13.0;;100;tidak_dibatasi;0
+NR002;Asam arang merah, segar;Bumbu;Tunggal/Single;99.0;0.8;1.6;20.3;2.8;2.0;;100;tidak_dibatasi;0
+NR003;Asan kandis, kering;Bumbu;Tunggal/Single;261.0;0.9;1.6;63.3;5.0;26.0;;100;tidak_dibatasi;0
+NR004;Asam kandis, segar;Bumbu;Tunggal/Single;75.0;0.2;1.1;16.1;3.4;93.0;;100;tidak_dibatasi;0
+NR005;Asam masak pohon, segar;Bumbu;Tunggal/Single;267.0;2.8;0.6;62.5;1.2;9.0;;100;tidak_dibatasi;0
+NR006;Asam payak, segar;Bumbu;Tunggal/Single;135.0;0.8;0.4;32.1;10.0;0.0;;100;tidak_dibatasi;0
+NR007;Bawang merah, segar;Bumbu;Tunggal/Single;46.0;1.5;0.3;9.2;1.7;7.0;;100;tidak_dibatasi;0
+NR008;Bawang putih, segar;Bumbu;Tunggal/Single;112.0;4.5;0.2;23.1;0.6;46.0;;100;tidak_dibatasi;0
+NR009;Boros kunci, segar;Bumbu;Tunggal/Single;40.0;1.0;0.8;7.2;1.0;33.0;;100;tidak_dibatasi;0
+NR010;Boros laja (lengkuas), segar;Bumbu;Tunggal/Single;26.0;1.0;0.3;4.7;1.1;24.0;;100;tidak_dibatasi;0
+NR011;Cabai gembor merah, segar;Bumbu;Tunggal/Single;38.0;1.6;0.8;6.3;1.6;7.0;;100;tidak_dibatasi;0
+NR012;Cabai hijau, segar;Bumbu;Tunggal/Single;26.0;0.7;0.3;5.2;2.6;7.0;;100;tidak_dibatasi;0
+NR013;Cabai merah, kering;Bumbu;Tunggal/Single;367.0;15.9;6.2;61.8;26.9;25.0;;100;tidak_dibatasi;0
+NR014;Cabai merah, segar;Bumbu;Tunggal/Single;36.0;1.0;0.3;7.3;1.4;23.0;;100;tidak_dibatasi;0
+NR015;Cabai rawit, segar;Bumbu;Tunggal/Single;120.0;4.7;2.4;19.9;15.2;34.0;;100;tidak_dibatasi;0
+NR016;Cengkeh, kering;Bumbu;Tunggal/Single;330.0;5.2;8.9;57.4;10.0;282.0;;100;tidak_dibatasi;0
+NR017;Daun salam, bubuk;Bumbu;Tunggal/Single;301.0;14.2;10.9;49.0;9.4;180.0;;100;tidak_dibatasi;0
+NR018;Jahe, segar;Bumbu;Tunggal/Single;51.0;1.5;1.0;10.1;12.0;12.0;;100;tidak_dibatasi;0
+NR019;Kemiri;Bumbu;Tunggal/Single;675.0;19.0;63.0;8.0;3.0;25.0;;100;tidak_dibatasi;0
+NR020;Ketumbar, kering;Bumbu;Tunggal/Single;418.0;14.1;16.1;54.2;12.3;91.0;;100;tidak_dibatasi;0
+NR021;Kluwek;Bumbu;Tunggal/Single;310.0;10.0;24.0;13.5;0.0;0.0;;100;tidak_dibatasi;0
+NR022;Kunyit, segar;Bumbu;Tunggal/Single;69.0;2.0;2.7;9.1;0.6;6.0;;100;tidak_dibatasi;0
+NR023;Merica, kering;Bumbu;Tunggal/Single;365.0;11.5;6.8;64.4;1.0;4.0;;100;tidak_dibatasi;0
+NR024;Pala, biji, kering;Bumbu;Tunggal/Single;518.0;7.5;36.4;40.1;3.5;2.0;;100;tidak_dibatasi;0
+QR001;Kelapa muda, air, segar;Minuman;Tunggal/Single;17.0;0.2;0.1;3.8;0.0;1.0;;100;tidak_dibatasi;0
